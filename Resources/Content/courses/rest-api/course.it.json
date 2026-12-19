@@ -1,0 +1,26 @@
+{
+  "title": "REST APIs",
+  "summary": "Progettare e usare API HTTP: metodi, codici di stato e header, URL orientati alle risorse con filtri e paginazione, validazione e gestione degli errori, autenticazione e buone pratiche. Ogni esempio parla con l'API di pratica locale di Dev Playground (senza bisogno di internet) — da JavaScript, Python e dal playground API.",
+  "modules": {
+    "rest-m1": {"title": "Parlare HTTP", "summary": "Richieste, risposte e risorse."},
+    "rest-m2": {"title": "API robuste", "summary": "Errori, autenticazione e convenzioni."}
+  },
+  "lessons": {
+    "rest-http": {"title": "Richieste, risposte e codici di stato", "objectives": ["Leggere una richiesta e una risposta HTTP", "Usare GET, POST, PUT, PATCH e DELETE", "Interpretare le classi dei codici di stato"]},
+    "rest-design": {"title": "Progettare le risorse", "objectives": ["Modellare risorse e collezioni", "Filtrare, ordinare e paginare", "Annidare le risorse collegate"]},
+    "rest-errors": {"title": "Validazione, errori e idempotenza", "objectives": ["Restituire e gestire errori 4xx/5xx", "Distinguere PUT da PATCH", "Riprovare in sicurezza con i metodi idempotenti"]},
+    "rest-auth": {"title": "Autenticazione e buone pratiche", "objectives": ["Autenticarsi con i bearer token", "Spiegare CORS e la limitazione della frequenza", "Documentare le API con OpenAPI"]}
+  },
+  "skills": {
+    "rest-http": "Fondamenti di HTTP",
+    "rest-design": "Progettazione delle risorse",
+    "rest-errors": "Validazione ed errori",
+    "rest-auth": "Autenticazione e buone pratiche"
+  },
+  "flashcards": {
+    "rest-fc-201": {"front": "Lo stato per un POST riuscito che ha creato una risorsa?", "back": "201 Created, di solito con un header Location che punta alla nuova risorsa."},
+    "rest-fc-put": {"front": "PUT contro PATCH?", "back": "PUT sostituisce l'intera risorsa; PATCH cambia solo i campi che invii."},
+    "rest-fc-idempotent": {"front": "Quali metodi sono idempotenti?", "back": "GET, PUT, DELETE (e HEAD/OPTIONS): ripeterli ha lo stesso effetto di eseguirli una volta. POST no."},
+    "rest-fc-401": {"front": "401 contro 403?", "back": "401: non autenticato (credenziali mancanti/non valide). 403: autenticato ma non autorizzato."}
+  }
+}

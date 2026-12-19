@@ -1,0 +1,126 @@
+name: DevPlayground
+options:
+  bundleIdPrefix: it.mar7yyy
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+  developmentLanguage: en
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    CODE_SIGN_IDENTITY: "-"
+    CODE_SIGN_STYLE: Manual
+    DEVELOPMENT_TEAM: ""
+    ENABLE_HARDENED_RUNTIME: NO
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEAD_CODE_STRIPPING: YES
+  configs:
+    Release:
+      ARCHS: "arm64 x86_64"
+      ONLY_ACTIVE_ARCH: NO
+
+targets:
+  DevPlayground:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources
+      - path: Resources/Content
+        type: folder
+        buildPhase: resources
+      - path: Resources/Editor
+        type: folder
+        buildPhase: resources
+      - path: Resources/Datasets
+        type: folder
+        buildPhase: resources
+      - path: Resources/WebLibs
+        type: folder
+        buildPhase: resources
+      - path: Resources/Terminal
+        type: folder
+        buildPhase: resources
+      - path: Resources/Assets.xcassets
+      - path: Resources/Localizable.xcstrings
+        buildPhase: resources
+    dependencies:
+      - sdk: libsqlite3.tbd
+      - sdk: WebKit.framework
+    info:
+      path: Sources/App/Info.plist
+      properties:
+        CFBundleDisplayName: Dev Playground
+        CFBundleName: Dev Playground
+        LSApplicationCategoryType: public.app-category.developer-tools
+        NSHumanReadableCopyright: Personal learning environment. Local-only.
+        LSMinimumSystemVersion: "14.0"
+        CFBundleLocalizations: [en, it]
+        CFBundleDevelopmentRegion: en
+        # The app makes no requests of its own; the API playground sends what the learner types (http included),
+        # and previews/learner code talk to the local practice server on 127.0.0.1.
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+          NSAllowsLocalNetworking: true
+    settings:
+      base:
+        PRODUCT_NAME: Dev Playground
+        PRODUCT_MODULE_NAME: DevPlayground
+        PRODUCT_BUNDLE_IDENTIFIER: it.mar7yyy.devplayground
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        ENABLE_APP_SANDBOX: NO
+        COMBINE_HIDPI_IMAGES: YES
+        SWIFT_EMIT_LOC_STRINGS: YES
+        LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+
+  # Core logic is compiled straight into the test bundle: no host app, no UI launch, no real user data touched.
+  DevPlaygroundTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Sources/Core
+      - path: Tests
+    dependencies:
+      - sdk: libsqlite3.tbd
+      - sdk: WebKit.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: it.mar7yyy.devplayground.tests
+        GENERATE_INFOPLIST_FILE: YES
+
+  # Smoke tests that drive the real app (run with the DevPlaygroundUITests scheme; macOS asks once for permission).
+  DevPlaygroundUITests:
+    type: bundle.ui-testing
+    platform: macOS
+    sources:
+      - path: UITests
+    dependencies:
+      - target: DevPlayground
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: it.mar7yyy.devplayground.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: DevPlayground
+
+schemes:
+  DevPlaygroundUITests:
+    build:
+      targets:
+        DevPlayground: all
+        DevPlaygroundUITests: [test]
+    test:
+      targets:
+        - DevPlaygroundUITests
+  DevPlayground:
+    build:
+      targets:
+        DevPlayground: all
+        DevPlaygroundTests: [test]
+    test:
+      targets:
+        - DevPlaygroundTests
+    run:
+      config: Debug

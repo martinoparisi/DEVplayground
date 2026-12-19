@@ -1,0 +1,7 @@
+{
+  "title": "Prevedere i prezzi delle case",
+  "summary": "Un progetto di machine learning dall'inizio alla fine su un dataset piccolo e disordinato: pulirlo con pandas, addestrare e valutare una regressione lineare, poi confrontare i modelli in modo equo con la cross-validation e interpretare ciò che il modello ha imparato.",
+  "objectives": ["Pulire dati reali: valori mancanti, righe non valide, etichette incoerenti", "Codificare le categorie e tenere separate feature e target", "Valutare su dati che il modello non ha visto", "Confrontare i modelli con la cross-validation rispetto a una baseline"],
+  "requirements": ["La pulizia non modifica mai il DataFrame originale", "La divisione addestramento/test è riproducibile", "Ogni modello viene confrontato con gli stessi fold", "I risultati sono riportati con metriche oneste (MAE, R²)"],
+  "review": ["Nessuna informazione del test set filtra nell'addestramento", "La baseline fa parte di ogni confronto", "Ogni passo di pulizia ha un motivo che sai spiegare", "I numeri vengono arrotondati solo quando vengono stampati"]
+}

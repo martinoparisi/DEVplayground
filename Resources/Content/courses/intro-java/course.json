@@ -1,0 +1,128 @@
+{
+  "id": "java-introduction",
+  "technology": "java",
+  "title": "Java Programming",
+  "level": "beginner",
+  "status": "complete",
+  "summary": "Java from the first class to objects, interfaces, records, collections, generics, streams and exceptions — run for real with the JDK's source launcher.",
+  "skills": [
+    {
+      "id": "java-basics",
+      "name": "Java basics"
+    },
+    {
+      "id": "java-oop",
+      "name": "Classes, interfaces and records"
+    },
+    {
+      "id": "java-collections",
+      "name": "Collections and generics"
+    },
+    {
+      "id": "java-streams",
+      "name": "Lambdas, streams and exceptions"
+    },
+    {
+      "id": "java-project",
+      "name": "Building a command-line app"
+    }
+  ],
+  "modules": [
+    {
+      "id": "java-m1",
+      "title": "First programs",
+      "summary": "Run Java and write methods.",
+      "lessons": [
+        {
+          "id": "java-intro",
+          "title": "Classes, main and methods",
+          "file": "lessons/01-intro.md",
+          "minutes": 20,
+          "skills": [
+            "java-basics"
+          ],
+          "objectives": [
+            "Explain the structure of a Java program",
+            "Use static types, Strings and arrays",
+            "Write static methods with parameters and return values"
+          ]
+        },
+        {
+          "id": "java-oop",
+          "title": "Objects, interfaces and records",
+          "file": "lessons/02-oop.md",
+          "minutes": 30,
+          "skills": [
+            "java-oop"
+          ],
+          "objectives": [
+            "Encapsulate state in classes",
+            "Program to interfaces",
+            "Use records for immutable data"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "java-m2",
+      "title": "Working with data",
+      "summary": "Collections, generics, streams and exceptions.",
+      "lessons": [
+        {
+          "id": "java-collections",
+          "title": "Collections and generics",
+          "file": "lessons/03-collections.md",
+          "minutes": 25,
+          "skills": [
+            "java-collections"
+          ],
+          "objectives": [
+            "Choose between List, Set and Map",
+            "Use generic types",
+            "Iterate and sort collections"
+          ]
+        },
+        {
+          "id": "java-streams",
+          "title": "Lambdas, streams and exceptions",
+          "file": "lessons/04-streams.md",
+          "minutes": 30,
+          "skills": [
+            "java-streams"
+          ],
+          "objectives": [
+            "Write lambdas and method references",
+            "Transform data with streams",
+            "Throw and catch exceptions"
+          ]
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "java-fc-main",
+      "lesson": "java-intro",
+      "front": "Signature of Java's entry point?",
+      "back": "`public static void main(String[] args)`"
+    },
+    {
+      "id": "java-fc-record",
+      "lesson": "java-oop",
+      "front": "What does `record Point(int x, int y) {}` generate?",
+      "back": "A final immutable class with private final fields, a constructor, accessors x()/y(), equals, hashCode and toString."
+    },
+    {
+      "id": "java-fc-map",
+      "lesson": "java-collections",
+      "front": "Count occurrences with a Map in one call?",
+      "back": "`counts.merge(key, 1, Integer::sum);`"
+    },
+    {
+      "id": "java-fc-checked",
+      "lesson": "java-streams",
+      "front": "Checked vs unchecked exceptions?",
+      "back": "Checked (e.g. IOException) must be caught or declared with throws; unchecked (RuntimeException subclasses) need not."
+    }
+  ]
+}

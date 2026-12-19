@@ -1,0 +1,176 @@
+{
+  "id": "css-essentials",
+  "technology": "css",
+  "title": "CSS Essentials",
+  "summary": "Style and lay out pages with confidence: selectors and the cascade, the box model, typography and colour, Flexbox, Grid, responsive design, custom properties and transitions.",
+  "level": "beginner",
+  "status": "complete",
+  "skills": [
+    {
+      "id": "css-cascade",
+      "name": "Selectors & cascade"
+    },
+    {
+      "id": "css-box",
+      "name": "Box model"
+    },
+    {
+      "id": "css-type",
+      "name": "Typography, colour & units"
+    },
+    {
+      "id": "css-flex",
+      "name": "Flexbox"
+    },
+    {
+      "id": "css-grid",
+      "name": "Grid"
+    },
+    {
+      "id": "css-responsive",
+      "name": "Responsive & modern CSS"
+    },
+    {
+      "id": "web-project",
+      "name": "Building a complete website"
+    }
+  ],
+  "modules": [
+    {
+      "id": "css-m1",
+      "title": "How CSS works",
+      "summary": "Rules, the cascade and boxes.",
+      "lessons": [
+        {
+          "id": "css-selectors",
+          "title": "Selectors, the cascade and specificity",
+          "file": "lessons/01-selectors.md",
+          "minutes": 20,
+          "skills": [
+            "css-cascade"
+          ],
+          "objectives": [
+            "Write type, class, id, attribute and combinator selectors",
+            "Predict which rule wins using specificity and source order",
+            "Explain inheritance"
+          ]
+        },
+        {
+          "id": "css-box-model",
+          "title": "The box model",
+          "file": "lessons/02-box-model.md",
+          "minutes": 18,
+          "skills": [
+            "css-box"
+          ],
+          "objectives": [
+            "Describe content, padding, border and margin",
+            "Use `box-sizing: border-box`",
+            "Distinguish block and inline elements"
+          ]
+        },
+        {
+          "id": "css-typography",
+          "title": "Units, colour and typography",
+          "file": "lessons/03-typography.md",
+          "minutes": 18,
+          "skills": [
+            "css-type"
+          ],
+          "objectives": [
+            "Choose between px, rem, em, % and viewport units",
+            "Specify colours and check contrast",
+            "Set readable typography"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "css-m2",
+      "title": "Layout",
+      "summary": "Flexbox, Grid and responsive design.",
+      "lessons": [
+        {
+          "id": "css-flexbox",
+          "title": "Flexbox",
+          "file": "lessons/04-flexbox.md",
+          "minutes": 22,
+          "skills": [
+            "css-flex"
+          ],
+          "objectives": [
+            "Lay out items in a row or column",
+            "Align with `justify-content` and `align-items`",
+            "Control growth with `flex`"
+          ]
+        },
+        {
+          "id": "css-grid",
+          "title": "Grid",
+          "file": "lessons/05-grid.md",
+          "minutes": 22,
+          "skills": [
+            "css-grid"
+          ],
+          "objectives": [
+            "Define columns and rows with `grid-template-*`",
+            "Use `fr`, `repeat()` and `minmax()`",
+            "Place items across tracks"
+          ]
+        },
+        {
+          "id": "css-responsive",
+          "title": "Responsive design, variables and transitions",
+          "file": "lessons/06-responsive.md",
+          "minutes": 22,
+          "skills": [
+            "css-responsive"
+          ],
+          "objectives": [
+            "Write mobile-first media queries",
+            "Use custom properties for themes",
+            "Animate with transitions while respecting reduced motion"
+          ]
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "css-fc-specificity",
+      "lesson": "css-selectors",
+      "front": "Rank by specificity: `.btn`, `#save`, `button`",
+      "back": "`#save` (1,0,0) > `.btn` (0,1,0) > `button` (0,0,1)."
+    },
+    {
+      "id": "css-fc-boxsizing",
+      "lesson": "css-box-model",
+      "front": "What does `box-sizing: border-box` change?",
+      "back": "`width`/`height` include padding and border, so a 200px box stays 200px wide."
+    },
+    {
+      "id": "css-fc-rem",
+      "lesson": "css-typography",
+      "front": "`rem` vs `em`?",
+      "back": "`rem` is relative to the **root** font size; `em` to the element's own (inherited) font size."
+    },
+    {
+      "id": "css-fc-flex",
+      "lesson": "css-flexbox",
+      "front": "Center a child horizontally and vertically with Flexbox?",
+      "back": "Parent: `display: flex; justify-content: center; align-items: center;`"
+    },
+    {
+      "id": "css-fc-grid",
+      "lesson": "css-grid",
+      "front": "Responsive cards without media queries?",
+      "back": "`grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));`"
+    },
+    {
+      "id": "css-fc-mq",
+      "lesson": "css-responsive",
+      "front": "Mobile-first media query for screens ≥ 768px?",
+      "back": "`@media (min-width: 768px) { … }` — base styles target small screens."
+    }
+  ]
+}

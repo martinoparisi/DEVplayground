@@ -1,0 +1,31 @@
+{
+  "id": "asm-arm64", "technology": "assembly", "title": "AArch64 Assembly", "level": "advanced", "status": "complete",
+  "summary": "What the CPU actually runs: registers, instructions, branches, the stack and the calling convention on Apple Silicon (arm64), assembled with clang and linked against the C library.",
+  "skills": [
+    {"id": "asm-registers", "name": "Registers and instructions"},
+    {"id": "asm-control", "name": "Branches and loops"},
+    {"id": "asm-memory", "name": "Memory and the stack"},
+    {"id": "asm-functions", "name": "Functions and the calling convention"}
+  ],
+  "modules": [
+    {"id": "asm-m1", "title": "The machine", "summary": "Registers, arithmetic and control flow.",
+     "lessons": [
+       {"id": "asm-registers", "title": "Registers and instructions", "file": "lessons/01-registers.md", "minutes": 25, "skills": ["asm-registers"],
+        "objectives": ["Name the general-purpose registers", "Use mov, add, sub, mul", "Print a value through printf"]},
+       {"id": "asm-control", "title": "Comparisons, branches and loops", "file": "lessons/02-control.md", "minutes": 25, "skills": ["asm-control"],
+        "objectives": ["Set flags with cmp", "Branch with b.cond", "Translate a C loop into assembly"]}
+     ]},
+    {"id": "asm-m2", "title": "Memory and functions", "summary": "Loads, stores, the stack and calls.",
+     "lessons": [
+       {"id": "asm-memory", "title": "Loads, stores and arrays", "file": "lessons/03-memory.md", "minutes": 30, "skills": ["asm-memory"],
+        "objectives": ["Load and store with ldr/str", "Address array elements", "Use the data section"]},
+       {"id": "asm-functions", "title": "Functions and the stack", "file": "lessons/04-functions.md", "minutes": 30, "skills": ["asm-functions"],
+        "objectives": ["Follow the AAPCS64 calling convention", "Save the frame and link registers", "Write a recursive function"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "asm-fc-args", "lesson": "asm-functions", "front": "Where do the first integer arguments and the return value go on arm64?", "back": "Arguments in x0–x7, return value in x0."},
+    {"id": "asm-fc-lr", "lesson": "asm-functions", "front": "What does `bl` store in x30?", "back": "The return address (link register), which `ret` jumps back to."},
+    {"id": "asm-fc-flags", "lesson": "asm-control", "front": "What does `cmp x0, x1` do?", "back": "Computes x0 − x1, discards the result and sets the condition flags (N, Z, C, V) for a following b.cond."}
+  ]
+}

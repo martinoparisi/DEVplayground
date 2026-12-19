@@ -1,0 +1,25 @@
+{
+  "title": "Electron Essentials",
+  "summary": "App desktop con le tecnologie web: il modello dei processi main/renderer, l'IPC attraverso un ponte nel preload, le impostazioni di sicurezza che contano, e l'impacchettamento con gli aggiornamenti automatici. Gli esercizi implementano in Node la logica di ogni pezzo (instradamento IPC, verifiche di sicurezza, controllo degli aggiornamenti); eseguire una vera app Electron richiede npm (lezione 4).",
+  "modules": {
+    "el-m1": {"title": "Come funziona Electron", "summary": "Processi e comunicazione."},
+    "el-m2": {"title": "Produzione", "summary": "Sicurezza e distribuzione."}
+  },
+  "lessons": {
+    "el-architecture": {"title": "Processi main e renderer", "objectives": ["Spiegare la divisione tra main e renderer", "Creare finestre con BrowserWindow", "Gestire il ciclo di vita dell'app"]},
+    "el-ipc": {"title": "IPC e contextBridge", "objectives": ["Esporre un'API ristretta con contextBridge", "Usare invoke/handle per l'IPC richiesta-risposta", "Validare i messaggi nel processo main"]},
+    "el-security": {"title": "Lista di controllo per la sicurezza", "objectives": ["Tenere attivi contextIsolation e sandbox", "Evitare i rischi di nodeIntegration e dei contenuti remoti", "Aggiungere una Content Security Policy"]},
+    "el-shipping": {"title": "Impacchettamento e aggiornamenti automatici", "objectives": ["Impacchettare e firmare le app", "Confrontare le versioni per gli aggiornamenti", "Creare un progetto con Electron Forge"]}
+  },
+  "skills": {
+    "el-architecture": "Processi e finestre",
+    "el-ipc": "IPC e il ponte del preload",
+    "el-security": "Sicurezza",
+    "el-shipping": "Impacchettamento e aggiornamenti"
+  },
+  "flashcards": {
+    "el-fc-processes": {"front": "Quale processo può usare le API di Node.js come fs?", "back": "Il processo main (e lo script di preload). I renderer sono pagine web e non dovrebbero avere accesso a Node."},
+    "el-fc-invoke": {"front": "La coppia IPC richiesta/risposta?", "back": "Renderer: `ipcRenderer.invoke(channel, ...args)`; main: `ipcMain.handle(channel, handler)` che restituisce un valore o una promise."},
+    "el-fc-isolation": {"front": "Perché tenere attivo contextIsolation?", "back": "Esegue il preload in un mondo JavaScript separato, così gli script della pagina non possono manomettere il ponte né raggiungere le API di Node."}
+  }
+}

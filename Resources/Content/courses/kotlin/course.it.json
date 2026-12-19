@@ -1,0 +1,25 @@
+{
+  "title": "Kotlin Essentials",
+  "summary": "Kotlin conciso e sicuro rispetto ai null sulla JVM: valori e funzioni, sicurezza dei null, collezioni con le lambda, data class e sealed class — compilato con kotlinc (Homebrew o il download facoltativo).",
+  "modules": {
+    "kt-m1": {"title": "Basi del linguaggio", "summary": "Valori, funzioni e sicurezza dei null."},
+    "kt-m2": {"title": "Modellare i dati", "summary": "Collezioni, lambda e classi."}
+  },
+  "lessons": {
+    "kt-basics": {"title": "val, var e funzioni", "objectives": ["Preferire val a var", "Scrivere funzioni a espressione con argomenti predefiniti", "Usare when e i template di stringa"]},
+    "kt-null": {"title": "Sicurezza dei null", "objectives": ["Distinguere String e String?", "Usare ?., ?: e let", "Evitare !!"]},
+    "kt-collections": {"title": "Collezioni e lambda", "objectives": ["Trasformare liste con map/filter", "Raggruppare e aggregare dati", "Scrivere lambda con it"]},
+    "kt-classes": {"title": "Data class e gerarchie sealed", "objectives": ["Creare data class e copiarle", "Modellare stati con sealed class e when esaustivi"]}
+  },
+  "skills": {
+    "kt-basics": "Sintassi di Kotlin",
+    "kt-null": "Sicurezza dei null",
+    "kt-collections": "Collezioni e lambda",
+    "kt-classes": "Classi, data class e tipi sealed"
+  },
+  "flashcards": {
+    "kt-fc-val": {"front": "val contro var?", "back": "`val` è di sola lettura (assegnato una volta), `var` si può riassegnare. Preferisci `val`."},
+    "kt-fc-elvis": {"front": "Quanto vale `name ?: \"anonymous\"`?", "back": "`name` se non è null, altrimenti \"anonymous\" (l'operatore Elvis)."},
+    "kt-fc-data": {"front": "Che cosa genera `data class`?", "back": "equals/hashCode, toString, copy() e componentN() per la destrutturazione, a partire dalle proprietà del costruttore primario."}
+  }
+}

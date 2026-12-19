@@ -1,0 +1,54 @@
+{
+  "id": "javascript-essentials",
+  "technology": "javascript",
+  "title": "JavaScript Essentials",
+  "summary": "Modern JavaScript from the ground up: values and types, functions and closures, arrays and objects, asynchronous code with promises and async/await, and updating web pages through the DOM.",
+  "level": "beginner",
+  "status": "complete",
+  "skills": [
+    {"id": "js-basics", "name": "Syntax & types"},
+    {"id": "js-functions", "name": "Functions"},
+    {"id": "js-scope", "name": "Scope & closures"},
+    {"id": "js-arrays", "name": "Arrays"},
+    {"id": "js-objects", "name": "Objects & classes"},
+    {"id": "js-async", "name": "Asynchronous code"},
+    {"id": "js-dom", "name": "DOM & events"}
+  ],
+  "modules": [
+    {"id": "js-m1", "title": "The language", "summary": "Values, types and functions.",
+     "lessons": [
+       {"id": "js-intro", "title": "Running JavaScript", "file": "lessons/01-intro.md", "minutes": 12, "skills": ["js-basics"],
+        "objectives": ["Run JavaScript with Node.js and in the browser", "Print with `console.log`", "Write statements and comments"]},
+       {"id": "js-values", "title": "Variables, types and equality", "file": "lessons/02-values.md", "minutes": 18, "skills": ["js-basics"],
+        "objectives": ["Choose between `const` and `let`", "Name JavaScript's primitive types", "Explain why `===` is preferred over `==`", "Build strings with template literals"]},
+       {"id": "js-functions", "title": "Functions", "file": "lessons/03-functions.md", "minutes": 18, "skills": ["js-functions"],
+        "objectives": ["Write function declarations and arrow functions", "Use default parameters", "Pass functions as values"]},
+       {"id": "js-scope", "title": "Scope and closures", "file": "lessons/04-scope.md", "minutes": 18, "skills": ["js-scope"],
+        "objectives": ["Explain block scope", "Describe what a closure captures", "Use closures to keep private state"]}
+     ]},
+    {"id": "js-m2", "title": "Data", "summary": "Arrays, objects and classes.",
+     "lessons": [
+       {"id": "js-arrays", "title": "Arrays and their methods", "file": "lessons/05-arrays.md", "minutes": 20, "skills": ["js-arrays"],
+        "objectives": ["Transform arrays with `map`, `filter` and `reduce`", "Search with `find` and `includes`", "Use spread and destructuring"]},
+       {"id": "js-objects", "title": "Objects, JSON and classes", "file": "lessons/06-objects.md", "minutes": 20, "skills": ["js-objects"],
+        "objectives": ["Create and update object literals", "Convert objects to and from JSON", "Define a class with a constructor and methods"]}
+     ]},
+    {"id": "js-m3", "title": "Asynchronous JavaScript and the browser", "summary": "Waiting without blocking, and making pages interactive.",
+     "lessons": [
+       {"id": "js-async", "title": "Promises and async/await", "file": "lessons/07-async.md", "minutes": 25, "skills": ["js-async"],
+        "objectives": ["Describe the event loop at a high level", "Create and consume promises", "Write async functions with `await` and `try`/`catch`"]},
+       {"id": "js-dom", "title": "The DOM and events", "file": "lessons/08-dom.md", "minutes": 22, "skills": ["js-dom"],
+        "objectives": ["Select elements with `querySelector`", "Change text, attributes and classes", "React to user events with `addEventListener`"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "js-fc-const", "lesson": "js-values", "front": "`const` vs `let`?", "back": "`const` can't be **reassigned** (but the object it holds can still change); `let` can. Default to `const`."},
+    {"id": "js-fc-eq", "lesson": "js-values", "front": "Why use `===` instead of `==`?", "back": "`==` converts types before comparing (`\"0\" == 0` is true). `===` compares value **and** type."},
+    {"id": "js-fc-arrow", "lesson": "js-functions", "front": "Arrow function that doubles a number?", "back": "`const double = n => n * 2;`"},
+    {"id": "js-fc-closure", "lesson": "js-scope", "front": "What is a closure?", "back": "A function together with the variables from the scope where it was **created**, which it keeps access to after that scope has finished."},
+    {"id": "js-fc-map", "lesson": "js-arrays", "front": "`map` vs `filter` vs `reduce`?", "back": "`map` transforms each item (same length), `filter` keeps some items, `reduce` folds all items into one value."},
+    {"id": "js-fc-json", "lesson": "js-objects", "front": "Object → JSON text → object?", "back": "`JSON.stringify(obj)` and `JSON.parse(text)`."},
+    {"id": "js-fc-await", "lesson": "js-async", "front": "What does `await` do?", "back": "Pauses the **async function** until the promise settles, without blocking the rest of the program; it returns the resolved value or throws the rejection."},
+    {"id": "js-fc-listener", "lesson": "js-dom", "front": "Run code when a button is clicked?", "back": "`button.addEventListener(\"click\", () => { ... })`"}
+  ]
+}

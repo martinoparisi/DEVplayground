@@ -1,0 +1,26 @@
+{
+  "title": "Deep Learning Essentials",
+  "summary": "Che cosa succede dentro le reti neurali: neuroni e attivazioni, la backpropagation scritta a mano, generalizzazione e regolarizzazione, e le architetture dietro visione e linguaggio — convoluzione, ricorrenza e attention. Le basi girano in Python semplice; le dimostrazioni delle architetture usano il pacchetto PyTorch facoltativo.",
+  "modules": {
+    "dl-m1": {"title": "Come imparano le reti", "summary": "Neuroni, loss e backpropagation."},
+    "dl-m2": {"title": "Farle funzionare", "summary": "Regolarizzazione e architetture."}
+  },
+  "lessons": {
+    "dl-neurons": {"title": "Neuroni, strati e attivazioni", "objectives": ["Calcolare l'output di un neurone", "Spiegare perché contano le attivazioni non lineari", "Trasformare i punteggi in probabilità con la softmax"]},
+    "dl-backprop": {"title": "Backpropagation a mano", "objectives": ["Applicare la regola della catena attraverso una rete", "Addestrare una rete a due strati senza framework"]},
+    "dl-generalisation": {"title": "Generalizzazione e regolarizzazione", "objectives": ["Riconoscere l'overfitting nelle curve di apprendimento", "Usare dropout, weight decay ed early stopping", "Sapere perché la normalizzazione aiuta"]},
+    "dl-architectures": {"title": "Convoluzione, ricorrenza e attention", "objectives": ["Calcolare le forme dell'output delle convoluzioni", "Spiegare che cosa modellano le RNN e l'attention", "Implementare la scaled dot-product attention"]}
+  },
+  "skills": {
+    "dl-neurons": "Neuroni e attivazioni",
+    "dl-backprop": "Backpropagation",
+    "dl-generalisation": "Generalizzazione e regolarizzazione",
+    "dl-architectures": "CNN, RNN e attention"
+  },
+  "flashcards": {
+    "dl-fc-relu": {"front": "ReLU(x)?", "back": "max(0, x)"},
+    "dl-fc-chain": {"front": "La backpropagation in una frase?", "back": "La regola della catena applicata dalla loss all'indietro, riusando le derivate locali di ogni strato per ottenere il gradiente di ogni parametro."},
+    "dl-fc-dropout": {"front": "Che cosa fa il dropout durante l'addestramento?", "back": "Azzera a caso una frazione delle attivazioni, così la rete non può contare su un singolo neurone — un regolarizzatore."},
+    "dl-fc-conv": {"front": "La dimensione dell'output di una convoluzione?", "back": "floor((input + 2·padding − kernel) / stride) + 1"}
+  }
+}

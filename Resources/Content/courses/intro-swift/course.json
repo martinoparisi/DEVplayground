@@ -1,0 +1,32 @@
+{
+  "id": "swift-introduction", "technology": "swift", "title": "Swift Programming", "level": "beginner", "status": "complete",
+  "summary": "Swift from let/var and optionals to collections and closures, structs, enums and protocols, errors and generics — compiled with swiftc and run for real.",
+  "skills": [
+    {"id": "swift-basics", "name": "Swift basics"},
+    {"id": "swift-collections", "name": "Collections and closures"},
+    {"id": "swift-types", "name": "Structs, enums and protocols"},
+    {"id": "swift-errors", "name": "Errors and generics"}
+  ],
+  "modules": [
+    {"id": "swift-m1", "title": "First programs", "summary": "Values, optionals, collections and closures.",
+     "lessons": [
+       {"id": "swift-intro", "title": "Values, optionals and functions", "file": "lessons/01-intro.md", "minutes": 22, "skills": ["swift-basics"],
+        "objectives": ["Choose between let and var", "Unwrap optionals safely with if let, guard and ??", "Write functions with argument labels"]},
+       {"id": "swift-collections", "title": "Collections and closures", "file": "lessons/02-collections.md", "minutes": 25, "skills": ["swift-collections"],
+        "objectives": ["Use arrays, dictionaries and sets", "Transform data with map, filter and reduce", "Write closures with shorthand syntax"]}
+     ]},
+    {"id": "swift-m2", "title": "Designing types", "summary": "Value and reference types, protocols, errors and generics.",
+     "lessons": [
+       {"id": "swift-types", "title": "Structs, enums and protocols", "file": "lessons/03-types.md", "minutes": 30, "skills": ["swift-types"],
+        "objectives": ["Model data with structs and enums with associated values", "Explain value vs reference semantics", "Adopt protocols and extensions"]},
+       {"id": "swift-errors", "title": "Errors and generics", "file": "lessons/04-errors.md", "minutes": 25, "skills": ["swift-errors"],
+        "objectives": ["Throw and catch typed errors", "Write generic functions with constraints"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "swift-fc-optional", "lesson": "swift-intro", "front": "Safely use an `Int?` named `age`, defaulting to 0?", "back": "`let value = age ?? 0` — or `if let age { … }` to run code only when present."},
+    {"id": "swift-fc-closure", "lesson": "swift-collections", "front": "Shorthand for `numbers.map { (n: Int) -> Int in return n * 2 }`?", "back": "`numbers.map { $0 * 2 }`"},
+    {"id": "swift-fc-struct", "lesson": "swift-types", "front": "struct vs class?", "back": "Structs are value types (copied on assignment); classes are reference types (shared). Prefer structs."},
+    {"id": "swift-fc-try", "lesson": "swift-errors", "front": "`try?` vs `try!`?", "back": "`try?` turns an error into nil; `try!` crashes if an error is thrown."}
+  ]
+}

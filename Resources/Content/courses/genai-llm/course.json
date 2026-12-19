@@ -1,0 +1,32 @@
+{
+  "id": "genai-essentials", "technology": "genai-llm", "title": "Generative AI and LLMs", "level": "intermediate", "status": "complete",
+  "summary": "How large language models work and how to build with them: tokens, embeddings and similarity, next-token generation and sampling, and retrieval-augmented generation. Every mechanism is implemented in small, runnable Python; calling hosted model APIs is shown as code for your own projects (the sandbox has no internet).",
+  "skills": [
+    {"id": "llm-tokens", "name": "Tokens and next-token prediction"},
+    {"id": "llm-embeddings", "name": "Embeddings and similarity"},
+    {"id": "llm-sampling", "name": "Generation and sampling"},
+    {"id": "llm-rag", "name": "Prompting and retrieval"}
+  ],
+  "modules": [
+    {"id": "llm-m1", "title": "Inside a language model", "summary": "Tokens, embeddings and generation.",
+     "lessons": [
+       {"id": "llm-tokens", "title": "Tokens and next-token prediction", "file": "lessons/01-tokens.md", "minutes": 25, "skills": ["llm-tokens"],
+        "objectives": ["Explain what an LLM predicts", "Tokenize text with byte-pair encoding", "Relate tokens to context windows and cost"]},
+       {"id": "llm-embeddings", "title": "Embeddings and similarity", "file": "lessons/02-embeddings.md", "minutes": 25, "skills": ["llm-embeddings"],
+        "objectives": ["Represent text as vectors", "Compare vectors with cosine similarity", "Build a tiny semantic search"]}
+     ]},
+    {"id": "llm-m2", "title": "Building with LLMs", "summary": "Sampling, prompting and RAG.",
+     "lessons": [
+       {"id": "llm-sampling", "title": "Generation, temperature and top-k", "file": "lessons/03-sampling.md", "minutes": 25, "skills": ["llm-sampling"],
+        "objectives": ["Generate text from a probability model", "Control randomness with temperature and top-k"]},
+       {"id": "llm-rag", "title": "Prompting, RAG and responsible use", "file": "lessons/04-rag.md", "minutes": 30, "skills": ["llm-rag"],
+        "objectives": ["Write structured prompts", "Ground answers with retrieval-augmented generation", "Call an LLM API safely and evaluate outputs"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "llm-fc-next", "lesson": "llm-tokens", "front": "What does a language model compute at each step?", "back": "A probability distribution over the next token, given all previous tokens in its context."},
+    {"id": "llm-fc-cosine", "lesson": "llm-embeddings", "front": "Cosine similarity of vectors a and b?", "back": "a·b / (‖a‖·‖b‖): 1 = same direction, 0 = unrelated, −1 = opposite."},
+    {"id": "llm-fc-temp", "lesson": "llm-sampling", "front": "Effect of a low temperature?", "back": "Sharpens the distribution: the model picks likely tokens more often (more deterministic)."},
+    {"id": "llm-fc-rag", "lesson": "llm-rag", "front": "What is RAG?", "back": "Retrieval-augmented generation: fetch relevant documents and put them in the prompt so the model answers from them."}
+  ]
+}

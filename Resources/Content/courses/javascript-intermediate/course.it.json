@@ -1,0 +1,44 @@
+{
+  "title": "JavaScript Intermediate",
+  "summary": "Oltre le basi: destrutturazione e accesso sicuro alle proprietà, Map e Set, funzioni di ordine superiore e immutabilità, classi con campi privati, come funziona davvero this, l'event loop, combinatori di promise e timeout, iterazione asincrona, errori personalizzati e test con node:assert.",
+  "modules": {
+    "js2-m1": {"title": "Sintassi e dati moderni", "summary": "Scrivere meno codice per leggere i dati in sicurezza, e scegliere la collezione giusta."},
+    "js2-m2": {"title": "Funzioni e oggetti in profondità", "summary": "Le funzioni come mattoni, classi robuste e le regole di this."},
+    "js2-m3": {"title": "JavaScript asincrono in profondità", "summary": "Che cosa succede davvero quando il codice aspetta, e come coordinare molti compiti."},
+    "js2-m4": {"title": "Programmi robusti", "summary": "Errori che portano significato, e test che dimostrano che il codice funziona."}
+  },
+  "lessons": {
+    "js2-destructuring": {"title": "Destrutturazione, spread e accesso sicuro", "objectives": ["Destrutturare oggetti e array con default e rinomina", "Copiare e unire con lo spread, raccogliere con il rest", "Leggere in sicurezza dati annidati con ?. e ??"]},
+    "js2-collections": {"title": "Map, Set e iterazione", "objectives": ["Preferire Map agli oggetti semplici per le chiavi dinamiche", "Togliere i duplicati e verificare l'appartenenza con Set", "Rendere iterabili i tuoi oggetti con i generatori"]},
+    "js2-functional": {"title": "Funzioni di ordine superiore e immutabilità", "objectives": ["Comporre piccole funzioni in pipeline", "Memoizzare funzioni pure con le closure", "Aggiornare i dati senza modificarli"]},
+    "js2-classes": {"title": "Le classi in profondità", "objectives": ["Nascondere lo stato con i campi privati", "Esporre valori calcolati con getter e setter", "Estendere classi e usare membri statici"]},
+    "js2-this": {"title": "Come funziona this", "objectives": ["Prevedere il valore di this in ogni tipo di chiamata", "Mantenere this con le arrow function e bind", "Evitare il bug del metodo perso nelle callback"]},
+    "js2-event-loop": {"title": "L'event loop", "objectives": ["Spiegare stack delle chiamate, coda dei task e coda dei microtask", "Prevedere l'ordine di codice sincrono, promise e timer", "Avvolgere i timer a callback nelle promise"]},
+    "js2-promises": {"title": "Combinare le promise", "objectives": ["Eseguire compiti in parallelo con Promise.all", "Raccogliere ogni esito con Promise.allSettled", "Mettere in gara un compito contro un timeout"]},
+    "js2-async-iteration": {"title": "Iterazione asincrona", "objectives": ["Consumare sorgenti asincrone con for await", "Scrivere generatori asincroni", "Elaborare in modo pigro dati paginati"]},
+    "js2-errors": {"title": "Errori personalizzati e test", "objectives": ["Definire sottoclassi di Error con dati aggiuntivi", "Concatenare errori con cause", "Verificare il comportamento con node:assert"]}
+  },
+  "skills": {
+    "js2-syntax": "Sintassi moderna",
+    "js2-collections": "Map, Set e iterabili",
+    "js2-functional": "Funzioni di ordine superiore",
+    "js2-classes": "Le classi in profondità",
+    "js2-this": "this e binding",
+    "js2-event-loop": "L'event loop",
+    "js2-promises": "Combinatori di promise",
+    "js2-async-iteration": "Iterazione asincrona",
+    "js2-errors": "Errori e test"
+  },
+  "flashcards": {
+    "js2-fc-nullish": {"front": "`a || b` contro `a ?? b`?", "back": "`||` ripiega per **qualsiasi valore falsy** (0, \"\", false, null, undefined); `??` solo per `null` e `undefined`, quindi `0 ?? 5` vale 0."},
+    "js2-fc-optional": {"front": "Che cosa restituisce `user?.address?.city` quando manca `address`?", "back": "`undefined` — l'optional chaining si ferma al primo `null`/`undefined` invece di lanciare un TypeError."},
+    "js2-fc-map": {"front": "Perché usare una `Map` invece di un oggetto come dizionario?", "back": "Chiavi di qualsiasi tipo (non solo stringhe), ordine di inserimento garantito, `size`, nessuna chiave ereditata come `toString`, e aggiunte/rimozioni frequenti veloci."},
+    "js2-fc-reduce": {"front": "Quali sono i due argomenti di `array.reduce`?", "back": "Una callback `(accumulatore, elemento) => nuovoAccumulatore` e il **valore iniziale** dell'accumulatore (passalo sempre)."},
+    "js2-fc-private": {"front": "Come crei un campo davvero privato in una classe?", "back": "Mettigli il prefisso `#` (`#balance`): si può leggere solo dentro il corpo della classe; l'accesso dall'esterno è un SyntaxError."},
+    "js2-fc-this": {"front": "Che cosa decide il valore di `this` in una funzione normale?", "back": "**Come viene chiamata**: `obj.method()` → `obj`; una chiamata semplice → `undefined` (modalità strict); `new` → il nuovo oggetto. Le arrow function usano il `this` del punto in cui sono state definite."},
+    "js2-fc-microtask": {"front": "Che cosa viene eseguito prima: il `.then` di una promise risolta o un `setTimeout(…, 0)`?", "back": "La callback della promise: i microtask vengono eseguiti appena termina il codice corrente, prima che venga preso dalla coda il task successivo (il timer)."},
+    "js2-fc-allsettled": {"front": "`Promise.all` contro `Promise.allSettled`?", "back": "`all` viene rifiutata appena una promise viene rifiutata; `allSettled` aspetta ogni promise e riporta ciascuna come `{status: 'fulfilled', value}` o `{status: 'rejected', reason}`."},
+    "js2-fc-forawait": {"front": "Che cosa richiede `for await (const x of source)` a `source`?", "back": "Un iterabile asincrono: un oggetto con `[Symbol.asyncIterator]`, come il risultato di un generatore `async function*`."},
+    "js2-fc-cause": {"front": "Come conservi l'errore originale quando ne lanci uno nuovo?", "back": "`throw new Error(\"messaggio\", { cause: err })` — l'originale è disponibile come `error.cause`."}
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "title": "SQL Foundations",
+  "summary": "Interrogare e modificare dati relazionali: SELECT, filtri e ordinamento, aggregazioni, join, progettazione delle tabelle con vincoli, modifiche sicure, subquery e indici — su un database SQLite integrato di un negozio.",
+  "modules": {
+    "sql-m1": {"title": "Leggere i dati", "summary": "Fare domande a un database."},
+    "sql-m2": {"title": "Progettare e modificare i dati", "summary": "Creare tabelle e modificarle in sicurezza."}
+  },
+  "lessons": {
+    "sql-select": {"title": "Tabelle e SELECT", "objectives": ["Descrivere tabelle, righe, colonne e chiavi", "Selezionare colonne ed espressioni calcolate", "Rinominare colonne con gli alias e togliere i duplicati con DISTINCT"]},
+    "sql-filtering": {"title": "Filtrare e ordinare", "objectives": ["Filtrare righe con WHERE, AND/OR, IN, BETWEEN e LIKE", "Gestire correttamente il NULL", "Ordinare e limitare i risultati"]},
+    "sql-aggregates": {"title": "Aggregazioni e GROUP BY", "objectives": ["Riassumere con COUNT, SUM, AVG, MIN e MAX", "Raggruppare le righe con GROUP BY", "Filtrare i gruppi con HAVING"]},
+    "sql-joins": {"title": "Unire le tabelle", "objectives": ["Combinare tabelle con INNER JOIN", "Mantenere le righe senza corrispondenza con LEFT JOIN", "Unire tre o più tabelle"]},
+    "sql-design": {"title": "Progettare tabelle", "objectives": ["Creare tabelle con tipi appropriati", "Far rispettare le regole con PRIMARY KEY, FOREIGN KEY, NOT NULL, UNIQUE e CHECK", "Spiegare perché i dati sono divisi in più tabelle"]},
+    "sql-modify": {"title": "INSERT, UPDATE, DELETE e transazioni", "objectives": ["Inserire, aggiornare e cancellare righe", "Delimitare sempre UPDATE e DELETE con un WHERE", "Raggruppare le modifiche in una transazione"]},
+    "sql-subqueries": {"title": "Subquery, CTE e indici", "objectives": ["Usare subquery in WHERE e FROM", "Dare un nome ai risultati intermedi con WITH", "Spiegare cosa velocizza un indice e quanto costa"]}
+  },
+  "skills": {
+    "sql-select": "Selezionare dati",
+    "sql-filter": "Filtrare e ordinare",
+    "sql-aggregate": "Aggregazione",
+    "sql-join": "Join",
+    "sql-design": "Progettazione delle tabelle",
+    "sql-modify": "Modificare i dati",
+    "sql-advanced": "Subquery e indici"
+  },
+  "flashcards": {
+    "sql-fc-order": {"front": "In che ordine si scrivono le clausole di una SELECT?", "back": "`SELECT … FROM … WHERE … GROUP BY … HAVING … ORDER BY … LIMIT …`"},
+    "sql-fc-null": {"front": "Come trovi le righe in cui manca `city`?", "back": "`WHERE city IS NULL` — `= NULL` non è mai vero."},
+    "sql-fc-having": {"front": "WHERE contro HAVING?", "back": "WHERE filtra le **righe** prima del raggruppamento; HAVING filtra i **gruppi** dopo l'aggregazione."},
+    "sql-fc-left": {"front": "Trovare i clienti senza ordini?", "back": "`LEFT JOIN orders o ON o.customer_id = c.id WHERE o.id IS NULL`"},
+    "sql-fc-fk": {"front": "Che cosa garantisce una FOREIGN KEY?", "back": "Ogni valore si riferisce a una riga esistente nella tabella referenziata (integrità referenziale)."},
+    "sql-fc-where": {"front": "Che cosa succede con `UPDATE products SET price = 0;`?", "back": "Viene aggiornata **ogni** riga. Controlla sempre la clausola WHERE (e usa una transazione)."},
+    "sql-fc-index": {"front": "Il costo di un indice?", "back": "Spazio in più e INSERT/UPDATE/DELETE più lenti, in cambio di ricerche più veloci sulle colonne indicizzate."}
+  }
+}

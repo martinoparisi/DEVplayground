@@ -1,0 +1,7 @@
+{
+  "title": "Calcolatrice da riga di comando",
+  "summary": "Costruisci una calcolatrice che legge espressioni come “3 * 4”, gestisce con eleganza l'input sbagliato e continua a funzionare finché non scrivi quit.",
+  "objectives": ["Interpretare un input testuale strutturato", "Trasformare ogni possibile errore in un messaggio chiaro", "Strutturare un programma con funzioni e un ciclo principale"],
+  "requirements": ["Supporta `+`, `-`, `*` e `/` su interi e decimali", "Stampa i risultati interi senza decimali e gli altri arrotondati a 2 decimali", "Non va mai in crash con un input non valido", "Termina con `quit` mostrando un riepilogo"],
+  "review": ["Ogni funzione fa un solo lavoro (interpretare, calcolare, formattare)", "Niente `except:` senza tipo: si catturano solo eccezioni specifiche", "I nomi spiegano l'intenzione (`operator`, `left`, `right`)", "Il ciclo principale è breve e leggibile"]
+}

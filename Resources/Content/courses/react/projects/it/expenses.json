@@ -1,0 +1,7 @@
+{
+  "title": "Gestore delle spese in React",
+  "summary": "Costruisci un piccolo gestore delle spese: componenti che mostrano una tabella a partire dai dati, un form controllato con validazione, poi filtri, un riepilogo per categoria ricavato dallo stato e il salvataggio in localStorage.",
+  "objectives": ["Dividere una UI in componenti che ricevono props", "Tenere input dei form e liste nello stato e aggiornarli in modo immutabile", "Ricavare i valori durante il render invece di memorizzarli", "Sincronizzare lo stato con il mondo esterno in un effetto"],
+  "requirements": ["Le spese sono mostrate in una tabella con importi formattati e un totale", "Un input non valido mostra un errore chiaro e non cambia nulla", "Filtro per categoria e riepilogo ordinato per spesa", "Le spese sopravvivono al ricaricamento"],
+  "review": ["Nessun valore calcolabile dallo stato viene memorizzato nello stato", "Ogni elemento di lista ha una key stabile", "Gli aggiornamenti di stato non modificano mai array o oggetti", "Gli effetti sincronizzano soltanto, non calcolano"]
+}

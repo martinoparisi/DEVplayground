@@ -1,0 +1,25 @@
+{
+  "title": "AArch64 Assembly",
+  "summary": "Che cosa esegue davvero la CPU: registri, istruzioni, salti, lo stack e la convenzione di chiamata su Apple Silicon (arm64), assemblato con clang e collegato alla libreria C.",
+  "modules": {
+    "asm-m1": {"title": "La macchina", "summary": "Registri, aritmetica e controllo del flusso."},
+    "asm-m2": {"title": "Memoria e funzioni", "summary": "Load, store, lo stack e le chiamate."}
+  },
+  "lessons": {
+    "asm-registers": {"title": "Registri e istruzioni", "objectives": ["Nominare i registri di uso generale", "Usare mov, add, sub, mul", "Stampare un valore tramite printf"]},
+    "asm-control": {"title": "Confronti, salti e cicli", "objectives": ["Impostare i flag con cmp", "Saltare con b.cond", "Tradurre un ciclo C in assembly"]},
+    "asm-memory": {"title": "Load, store e array", "objectives": ["Caricare e memorizzare con ldr/str", "Indirizzare gli elementi di un array", "Usare la sezione dati"]},
+    "asm-functions": {"title": "Funzioni e lo stack", "objectives": ["Seguire la convenzione di chiamata AAPCS64", "Salvare i registri frame e link", "Scrivere una funzione ricorsiva"]}
+  },
+  "skills": {
+    "asm-registers": "Registri e istruzioni",
+    "asm-control": "Salti e cicli",
+    "asm-memory": "Memoria e stack",
+    "asm-functions": "Funzioni e convenzione di chiamata"
+  },
+  "flashcards": {
+    "asm-fc-args": {"front": "Dove vanno su arm64 i primi argomenti interi e il valore di ritorno?", "back": "Gli argomenti in x0–x7, il valore di ritorno in x0."},
+    "asm-fc-lr": {"front": "Che cosa memorizza `bl` in x30?", "back": "L'indirizzo di ritorno (link register), a cui torna `ret`."},
+    "asm-fc-flags": {"front": "Che cosa fa `cmp x0, x1`?", "back": "Calcola x0 − x1, scarta il risultato e imposta i flag di condizione (N, Z, C, V) per un b.cond successivo."}
+  }
+}

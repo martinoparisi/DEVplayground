@@ -1,0 +1,7 @@
+{
+  "title": "Indice di frequenza delle parole in C",
+  "summary": "Costruisci le strutture dati che gli altri linguaggi ti danno gratis: un array di stringhe che cresce, una hash map con concatenamento separato e un programma che le usa entrambe per trovare le parole più frequenti di un testo — gestendo da solo ogni byte di memoria.",
+  "objectives": ["Implementare un array dinamico con aggiunta in O(1) ammortizzato", "Implementare una hash map con concatenamento", "Combinare strutture dati in un programma completo senza leak"],
+  "requirements": ["L'array raddoppia la capacità quando è pieno e possiede copie delle sue stringhe", "La map calcola l'hash delle chiavi con djb2 e risolve le collisioni con liste concatenate", "Ogni malloc ha la sua free corrispondente", "Il programma stampa le 5 parole più frequenti, parità in ordine alfabetico"],
+  "review": ["La proprietà di ogni allocazione è chiara (chi la libera?)", "I risultati di malloc/realloc vengono controllati", "Nessun buffer di dimensione fissa che possa traboccare", "Le funzioni sono piccole e hanno il nome di ciò che fanno"]
+}

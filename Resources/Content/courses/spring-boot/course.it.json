@@ -1,0 +1,25 @@
+{
+  "title": "Spring Boot Essentials",
+  "summary": "Come sono costruite le app Spring Boot — il container IoC e la dependency injection, i controller REST, i repository e la validazione — implementando ogni meccanismo in Java semplice (reflection e annotazioni, eseguito con il JDK). Generare ed eseguire un vero progetto Spring Boot richiede Maven/Gradle e internet (lezione 4).",
+  "modules": {
+    "sb-m1": {"title": "Il modello di Spring", "summary": "Bean, iniezione e controller."},
+    "sb-m2": {"title": "Dati e robustezza", "summary": "Repository, validazione, configurazione."}
+  },
+  "lessons": {
+    "sb-di": {"title": "Bean e dependency injection", "objectives": ["Spiegare l'inversione del controllo", "Dichiarare bean con gli stereotipi", "Usare l'iniezione nel costruttore"]},
+    "sb-web": {"title": "Controller REST", "objectives": ["Associare le richieste HTTP con le annotazioni", "Legare variabili di percorso e corpi delle richieste", "Restituire ResponseEntity con i codici di stato"]},
+    "sb-data": {"title": "Repository e Spring Data", "objectives": ["Modellare entità e repository", "Usare Optional, ordinamento e paginazione", "Leggere i nomi dei metodi di query derivata"]},
+    "sb-validation": {"title": "Validazione, errori ed esecuzione dell'app", "objectives": ["Validare l'input con le annotazioni di Bean Validation", "Associare le eccezioni alle risposte HTTP", "Creare, configurare ed eseguire un progetto"]}
+  },
+  "skills": {
+    "sb-di": "Container IoC e bean",
+    "sb-web": "Controller REST",
+    "sb-data": "Repository e dati",
+    "sb-validation": "Validazione e gestione degli errori"
+  },
+  "flashcards": {
+    "sb-fc-ioc": {"front": "L'inversione del controllo in una frase?", "back": "Gli oggetti non creano le proprie dipendenze; è il container a crearle e collegarle, e a consegnarle (di solito tramite il costruttore)."},
+    "sb-fc-mapping": {"front": "L'annotazione per GET /users/{id} con l'id come parametro del metodo?", "back": "`@GetMapping(\"/users/{id}\") User get(@PathVariable long id)`"},
+    "sb-fc-advice": {"front": "Dove trasformi le eccezioni in risposte d'errore HTTP per tutti i controller?", "back": "In una classe `@RestControllerAdvice` con metodi `@ExceptionHandler`."}
+  }
+}

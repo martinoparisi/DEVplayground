@@ -1,0 +1,32 @@
+{
+  "id": "websockets-essentials", "technology": "websockets", "title": "WebSockets Essentials", "level": "intermediate", "status": "complete",
+  "summary": "Real-time, two-way communication: how the WebSocket handshake and frames work, browser and Node.js clients, message protocols, and production concerns like reconnection, heartbeats, scaling and security. Clients connect to the local practice server (PRACTICE_WS), which broadcasts every message to every connected client.",
+  "skills": [
+    {"id": "ws-protocol", "name": "The WebSocket protocol"},
+    {"id": "ws-browser", "name": "Browser clients"},
+    {"id": "ws-node", "name": "Node.js clients and message design"},
+    {"id": "ws-production", "name": "Reliability and security"}
+  ],
+  "modules": [
+    {"id": "ws-m1", "title": "How it works", "summary": "Handshake, frames and the browser API.",
+     "lessons": [
+       {"id": "ws-protocol", "title": "From HTTP to WebSocket", "file": "lessons/01-protocol.md", "minutes": 25, "skills": ["ws-protocol"],
+        "objectives": ["Explain when WebSockets beat polling", "Follow the upgrade handshake", "Describe frames and opcodes"]},
+       {"id": "ws-browser", "title": "The browser WebSocket API", "file": "lessons/02-browser.md", "minutes": 25, "skills": ["ws-browser"],
+        "objectives": ["Open, send, receive and close", "Handle connection states and errors", "Build a small chat UI"]}
+     ]},
+    {"id": "ws-m2", "title": "Building real-time apps", "summary": "Protocols, Node clients and production.",
+     "lessons": [
+       {"id": "ws-node", "title": "Message protocols and Node.js clients", "file": "lessons/03-node.md", "minutes": 25, "skills": ["ws-node"],
+        "objectives": ["Design typed JSON messages", "Use WebSocket from Node.js", "Correlate requests and responses"]},
+       {"id": "ws-production", "title": "Reconnection, heartbeats, scaling and security", "file": "lessons/04-production.md", "minutes": 25, "skills": ["ws-production"],
+        "objectives": ["Reconnect with exponential backoff", "Detect dead connections", "Scale and secure WebSocket servers"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "ws-fc-101", "lesson": "ws-protocol", "front": "Status code of a successful WebSocket handshake?", "back": "101 Switching Protocols"},
+    {"id": "ws-fc-states", "lesson": "ws-browser", "front": "WebSocket readyState values?", "back": "0 CONNECTING, 1 OPEN, 2 CLOSING, 3 CLOSED"},
+    {"id": "ws-fc-type", "lesson": "ws-node", "front": "Why include a `type` field in every message?", "back": "So both sides can route messages to the right handler and evolve the protocol safely."},
+    {"id": "ws-fc-backoff", "lesson": "ws-production", "front": "Why exponential backoff with jitter when reconnecting?", "back": "To avoid thousands of clients hammering a recovering server at the same moment."}
+  ]
+}

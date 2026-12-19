@@ -1,0 +1,106 @@
+{
+  "id": "python-foundations",
+  "technology": "python",
+  "title": "Python Foundations",
+  "summary": "From your first print() to classes: values and types, decisions, loops, functions, collections, strings, errors, files and objects — with runnable examples, knowledge checks and automatically graded exercises.",
+  "level": "beginner",
+  "status": "complete",
+  "skills": [
+    {"id": "py-basics", "name": "Program structure"},
+    {"id": "py-variables", "name": "Variables & types"},
+    {"id": "py-operators", "name": "Operators & expressions"},
+    {"id": "py-io", "name": "Input & output"},
+    {"id": "py-control", "name": "Conditionals"},
+    {"id": "py-loops", "name": "Loops"},
+    {"id": "py-functions", "name": "Functions"},
+    {"id": "py-collections", "name": "Lists, tuples & sets"},
+    {"id": "py-dicts", "name": "Dictionaries"},
+    {"id": "py-strings", "name": "Strings"},
+    {"id": "py-errors", "name": "Error handling"},
+    {"id": "py-comprehensions", "name": "Comprehensions"},
+    {"id": "py-files", "name": "Modules & files"},
+    {"id": "py-oop", "name": "Object-oriented programming"}
+  ],
+  "modules": [
+    {
+      "id": "py-m1", "title": "Getting started", "summary": "Run code, store values and combine them.",
+      "lessons": [
+        {"id": "py-intro", "title": "Your first Python program", "file": "lessons/01-intro.md", "minutes": 12, "skills": ["py-basics"],
+         "objectives": ["Run a Python program and read its output", "Explain what the interpreter does with each line", "Recognise a SyntaxError and fix it"]},
+        {"id": "py-variables", "title": "Variables and assignment", "file": "lessons/02-variables.md", "minutes": 15, "skills": ["py-variables"],
+         "objectives": ["Bind names to values with `=`", "Predict a variable's value after reassignment", "Choose clear, valid variable names"]},
+        {"id": "py-types", "title": "Numbers, strings and booleans", "file": "lessons/03-types.md", "minutes": 15, "skills": ["py-variables"],
+         "objectives": ["Distinguish `int`, `float`, `str` and `bool`", "Convert between types with `int()`, `float()` and `str()`", "Explain why `0.1 + 0.2` is not exactly `0.3`"]},
+        {"id": "py-operators", "title": "Operators and expressions", "file": "lessons/04-operators.md", "minutes": 15, "skills": ["py-operators"],
+         "objectives": ["Use arithmetic operators including `//`, `%` and `**`", "Predict results using operator precedence", "Combine conditions with `and`, `or` and `not`"]},
+        {"id": "py-io", "title": "Input and output", "file": "lessons/05-io.md", "minutes": 15, "skills": ["py-io"],
+         "objectives": ["Read text with `input()` and convert it", "Format output with f-strings", "Control `print()` with `sep` and `end`"]}
+      ]
+    },
+    {
+      "id": "py-m2", "title": "Decisions and repetition", "summary": "Make programs react to data and repeat work.",
+      "lessons": [
+        {"id": "py-conditionals", "title": "if, elif and else", "file": "lessons/06-conditionals.md", "minutes": 18, "skills": ["py-control"],
+         "objectives": ["Write conditional blocks with correct indentation", "Order `elif` branches so the right one runs", "Use truthiness deliberately"]},
+        {"id": "py-loops", "title": "while and for loops", "file": "lessons/07-loops.md", "minutes": 20, "skills": ["py-loops"],
+         "objectives": ["Repeat work with `for` and `range()`", "Use `while` when the number of repetitions is unknown", "Control loops with `break` and `continue`", "Apply the accumulator pattern"]}
+      ]
+    },
+    {
+      "id": "py-m3", "title": "Functions", "summary": "Name, reuse and test pieces of logic.",
+      "lessons": [
+        {"id": "py-functions", "title": "Defining functions", "file": "lessons/08-functions.md", "minutes": 22, "skills": ["py-functions"],
+         "objectives": ["Define functions with parameters and return values", "Explain the difference between `return` and `print`", "Use default and keyword arguments", "Reason about local scope"]}
+      ]
+    },
+    {
+      "id": "py-m4", "title": "Collections and text", "summary": "Store many values and work with text.",
+      "lessons": [
+        {"id": "py-lists", "title": "Lists", "file": "lessons/09-lists.md", "minutes": 22, "skills": ["py-collections"],
+         "objectives": ["Index and slice lists", "Add, remove and sort items", "Avoid the aliasing trap when copying lists"]},
+        {"id": "py-tuples-sets", "title": "Tuples and sets", "file": "lessons/10-tuples-sets.md", "minutes": 15, "skills": ["py-collections"],
+         "objectives": ["Use tuples for fixed records and unpacking", "Remove duplicates and test membership with sets", "Combine sets with union, intersection and difference"]},
+        {"id": "py-dicts", "title": "Dictionaries", "file": "lessons/11-dicts.md", "minutes": 20, "skills": ["py-dicts"],
+         "objectives": ["Store and look up values by key", "Iterate over keys, values and items", "Count occurrences with a dictionary"]},
+        {"id": "py-strings", "title": "Working with strings", "file": "lessons/12-strings.md", "minutes": 18, "skills": ["py-strings"],
+         "objectives": ["Slice and search strings", "Clean and split text with string methods", "Explain why strings are immutable"]}
+      ]
+    },
+    {
+      "id": "py-m5", "title": "Robust programs", "summary": "Handle mistakes, transform data concisely and use the standard library.",
+      "lessons": [
+        {"id": "py-errors", "title": "Errors and exceptions", "file": "lessons/13-errors.md", "minutes": 20, "skills": ["py-errors"],
+         "objectives": ["Read a traceback from the bottom up", "Catch specific exceptions with `try`/`except`", "Raise exceptions to reject invalid input"]},
+        {"id": "py-comprehensions", "title": "Comprehensions", "file": "lessons/14-comprehensions.md", "minutes": 15, "skills": ["py-comprehensions"],
+         "objectives": ["Build lists, sets and dicts with comprehensions", "Filter while transforming", "Know when a regular loop is clearer"]},
+        {"id": "py-modules-files", "title": "Modules and files", "file": "lessons/15-modules-files.md", "minutes": 20, "skills": ["py-files"],
+         "objectives": ["Import from the standard library", "Read and write text files with `with open(...)`", "Split a program into modules"]}
+      ]
+    },
+    {
+      "id": "py-m6", "title": "Objects", "summary": "Bundle data and behaviour together.",
+      "lessons": [
+        {"id": "py-classes", "title": "Classes and objects", "file": "lessons/16-classes.md", "minutes": 25, "skills": ["py-oop"],
+         "objectives": ["Define a class with `__init__` and methods", "Explain what `self` refers to", "Give objects a readable `__str__`", "Protect invariants by validating in methods"]}
+      ]
+    }
+  ],
+  "flashcards": [
+    {"id": "py-fc-print", "lesson": "py-intro", "front": "What does the Python interpreter do with a `.py` file?", "back": "It reads the source, checks the syntax, compiles it to bytecode and executes the statements **top to bottom**, one at a time."},
+    {"id": "py-fc-assign", "lesson": "py-variables", "front": "In `x = x + 1`, which side is evaluated first?", "back": "The **right side**: Python computes `x + 1` using the old value, then binds the name `x` to the result."},
+    {"id": "py-fc-types", "lesson": "py-types", "front": "What is `type(input())`?", "back": "Always `str`. Convert with `int()` or `float()` before doing arithmetic."},
+    {"id": "py-fc-floordiv", "lesson": "py-operators", "front": "`17 // 5` and `17 % 5`?", "back": "`3` and `2` — floor division gives the quotient, `%` the remainder."},
+    {"id": "py-fc-fstring", "lesson": "py-io", "front": "Format `price = 3.5` as `3.50 €` with an f-string.", "back": "`f\"{price:.2f} €\"`"},
+    {"id": "py-fc-elif", "lesson": "py-conditionals", "front": "In an `if`/`elif` chain, how many branches can run?", "back": "At most **one**: the first whose condition is true. Order matters."},
+    {"id": "py-fc-range", "lesson": "py-loops", "front": "Which numbers does `range(2, 10, 3)` produce?", "back": "`2, 5, 8` — the stop value 10 is excluded."},
+    {"id": "py-fc-return", "lesson": "py-functions", "front": "What does a function return if it has no `return` statement?", "back": "`None`."},
+    {"id": "py-fc-alias", "lesson": "py-lists", "front": "After `b = a` where `a` is a list, what happens when you `b.append(1)`?", "back": "`a` changes too: both names refer to the **same** list. Copy with `a.copy()` or `a[:]`."},
+    {"id": "py-fc-set", "lesson": "py-tuples-sets", "front": "Fastest way to remove duplicates from a list when order doesn't matter?", "back": "`set(items)` — sets keep only unique, hashable values."},
+    {"id": "py-fc-get", "lesson": "py-dicts", "front": "How do you read a dict key that may be missing, without an exception?", "back": "`d.get(key, default)`."},
+    {"id": "py-fc-immutable", "lesson": "py-strings", "front": "Why does `s.upper()` not change `s`?", "back": "Strings are immutable: methods return a **new** string. Reassign: `s = s.upper()`."},
+    {"id": "py-fc-except", "lesson": "py-errors", "front": "Why prefer `except ValueError:` over a bare `except:`?", "back": "A bare `except` also hides bugs (typos, KeyboardInterrupt). Catch only the errors you can actually handle."},
+    {"id": "py-fc-comp", "lesson": "py-comprehensions", "front": "Write the squares of the even numbers in `nums` as a list comprehension.", "back": "`[n * n for n in nums if n % 2 == 0]`"},
+    {"id": "py-fc-with", "lesson": "py-modules-files", "front": "What does `with open(path) as f:` guarantee?", "back": "The file is closed when the block ends — even if an exception is raised inside."},
+    {"id": "py-fc-self", "lesson": "py-classes", "front": "What is `self` in a method?", "back": "The object the method was called on: `acct.deposit(5)` runs `deposit(acct, 5)`."}
+  ]
+}

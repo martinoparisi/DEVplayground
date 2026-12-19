@@ -1,0 +1,25 @@
+{
+  "title": "React Native Essentials",
+  "summary": "App mobili native con React: componenti principali, StyleSheet e Flexbox, liste e gestione del tocco, navigazione e API del dispositivo. Esempi ed esercizi eseguono la vera API dei componenti di React Native tramite React Native for Web nell'anteprima; compilare per iOS/Android richiede Expo o le toolchain native (lezione 4).",
+  "modules": {
+    "rn-m1": {"title": "I mattoni", "summary": "Componenti e layout."},
+    "rn-m2": {"title": "App", "summary": "Liste, tocco, navigazione e pubblicazione."}
+  },
+  "lessons": {
+    "rn-components": {"title": "Componenti principali", "objectives": ["Usare View, Text, Image, TextInput e ScrollView", "Spiegare come RN mostra le view native"]},
+    "rn-layout": {"title": "StyleSheet e Flexbox", "objectives": ["Dare stile con StyleSheet.create", "Impaginare con flex (colonna per default)", "Gestire le dimensioni dello schermo"]},
+    "rn-lists": {"title": "Liste e tocco", "objectives": ["Mostrare liste lunghe con FlatList", "Gestire i tocchi con Pressable", "Costruire TextInput controllati"]},
+    "rn-apps": {"title": "Navigazione, API del dispositivo e pubblicazione", "objectives": ["Strutturare le schermate con un navigatore", "Usare codice specifico per piattaforma", "Eseguire le app con Expo e pubblicarle"]}
+  },
+  "skills": {
+    "rn-components": "Componenti principali",
+    "rn-layout": "StyleSheet e Flexbox",
+    "rn-lists": "Liste e tocco",
+    "rn-apps": "Navigazione e API del dispositivo"
+  },
+  "flashcards": {
+    "rn-fc-text": {"front": "Puoi mettere una stringa grezza direttamente dentro una <View>?", "back": "No. Tutto il testo deve stare dentro un componente <Text>."},
+    "rn-fc-flex": {"front": "Il flexDirection predefinito in React Native?", "back": "column (sul web è row)."},
+    "rn-fc-flatlist": {"front": "Perché FlatList invece di map dentro una ScrollView?", "back": "FlatList mostra solo le righe visibili (virtualizzazione), quindi le liste lunghe restano veloci e usano poca memoria."}
+  }
+}

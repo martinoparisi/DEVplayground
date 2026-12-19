@@ -1,0 +1,229 @@
+{
+  "id": "sql-intermediate",
+  "technology": "sql",
+  "title": "SQL Intermediate",
+  "summary": "Analytical SQL on real questions: CASE and NULL handling, window functions for rankings and running totals, recursive CTEs, EXISTS and set operations, dates and text, then views, upserts, RETURNING, triggers and constraints that keep data correct.",
+  "level": "intermediate",
+  "status": "complete",
+  "skills": [
+    {
+      "id": "sql2-case",
+      "name": "CASE and NULL handling"
+    },
+    {
+      "id": "sql2-windows",
+      "name": "Window functions"
+    },
+    {
+      "id": "sql2-cte",
+      "name": "Recursive CTEs"
+    },
+    {
+      "id": "sql2-exists",
+      "name": "EXISTS and set operations"
+    },
+    {
+      "id": "sql2-functions",
+      "name": "Dates and text"
+    },
+    {
+      "id": "sql2-modify",
+      "name": "Views, upserts and RETURNING"
+    },
+    {
+      "id": "sql2-integrity",
+      "name": "Constraints and triggers"
+    }
+  ],
+  "modules": [
+    {
+      "id": "sql2-m1",
+      "title": "Analytical queries",
+      "summary": "Answer business questions in a single query.",
+      "lessons": [
+        {
+          "id": "sql2-case",
+          "title": "CASE, NULLs and conditional aggregation",
+          "file": "lessons/01-case.md",
+          "minutes": 18,
+          "skills": [
+            "sql2-case"
+          ],
+          "objectives": [
+            "Classify rows with CASE",
+            "Handle missing values with COALESCE and NULLIF",
+            "Count and sum per condition in one GROUP BY"
+          ]
+        },
+        {
+          "id": "sql2-ranking",
+          "title": "Window functions: ranking",
+          "file": "lessons/02-ranking.md",
+          "minutes": 20,
+          "skills": [
+            "sql2-windows"
+          ],
+          "objectives": [
+            "Compute values over a window without collapsing rows",
+            "Rank rows with ROW_NUMBER, RANK and DENSE_RANK",
+            "Restart numbering per group with PARTITION BY"
+          ]
+        },
+        {
+          "id": "sql2-running",
+          "title": "Running totals, LAG and LEAD",
+          "file": "lessons/03-running.md",
+          "minutes": 20,
+          "skills": [
+            "sql2-windows"
+          ],
+          "objectives": [
+            "Accumulate values with SUM() OVER (ORDER BY …)",
+            "Compare a row with the previous one using LAG",
+            "Control the window with frames"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sql2-m2",
+      "title": "Structuring complex queries",
+      "summary": "Generate data, test existence and combine result sets.",
+      "lessons": [
+        {
+          "id": "sql2-recursive",
+          "title": "Recursive CTEs",
+          "file": "lessons/04-recursive.md",
+          "minutes": 18,
+          "skills": [
+            "sql2-cte"
+          ],
+          "objectives": [
+            "Chain several CTEs to build a query step by step",
+            "Generate sequences with WITH RECURSIVE",
+            "Fill gaps in reports with a generated calendar"
+          ]
+        },
+        {
+          "id": "sql2-exists",
+          "title": "EXISTS, anti-joins and set operations",
+          "file": "lessons/05-exists.md",
+          "minutes": 18,
+          "skills": [
+            "sql2-exists"
+          ],
+          "objectives": [
+            "Filter with correlated EXISTS and NOT EXISTS",
+            "Find missing matches with an anti-join",
+            "Combine results with UNION, INTERSECT and EXCEPT"
+          ]
+        },
+        {
+          "id": "sql2-dates",
+          "title": "Dates and text",
+          "file": "lessons/06-dates.md",
+          "minutes": 16,
+          "skills": [
+            "sql2-functions"
+          ],
+          "objectives": [
+            "Format and compute dates with strftime and date()",
+            "Group by month and measure intervals",
+            "Clean and search text with string functions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sql2-m3",
+      "title": "Changing data safely",
+      "summary": "Reusable queries and data that stays correct.",
+      "lessons": [
+        {
+          "id": "sql2-upsert",
+          "title": "Views, upserts and RETURNING",
+          "file": "lessons/07-upsert.md",
+          "minutes": 18,
+          "skills": [
+            "sql2-modify"
+          ],
+          "objectives": [
+            "Save a query as a view",
+            "Insert or update in one statement with ON CONFLICT",
+            "Read back changed rows with RETURNING"
+          ]
+        },
+        {
+          "id": "sql2-integrity",
+          "title": "Constraints and triggers",
+          "file": "lessons/08-integrity.md",
+          "minutes": 18,
+          "skills": [
+            "sql2-integrity"
+          ],
+          "objectives": [
+            "Enforce rules with CHECK, UNIQUE and foreign keys",
+            "Cascade deletes deliberately",
+            "Keep an audit log with a trigger"
+          ]
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "sql2-fc-null",
+      "lesson": "sql2-case",
+      "front": "Why does `WHERE city = NULL` return no rows?",
+      "back": "Any comparison with NULL is **unknown**, never true. Use `city IS NULL` (or `IS NOT NULL`)."
+    },
+    {
+      "id": "sql2-fc-condagg",
+      "lesson": "sql2-case",
+      "front": "How do you count only delivered orders inside a GROUP BY?",
+      "back": "Conditional aggregation: `SUM(CASE WHEN status = 'delivered' THEN 1 ELSE 0 END)` (or `COUNT(*) FILTER (WHERE …)`)."
+    },
+    {
+      "id": "sql2-fc-window",
+      "lesson": "sql2-ranking",
+      "front": "GROUP BY vs window function?",
+      "back": "GROUP BY collapses rows into one per group; a window function computes over related rows but **keeps every row**."
+    },
+    {
+      "id": "sql2-fc-rank",
+      "lesson": "sql2-ranking",
+      "front": "ROW_NUMBER vs RANK vs DENSE_RANK on ties?",
+      "back": "ROW_NUMBER: 1,2,3 (ties broken arbitrarily). RANK: 1,1,3 (gaps). DENSE_RANK: 1,1,2 (no gaps)."
+    },
+    {
+      "id": "sql2-fc-lag",
+      "lesson": "sql2-running",
+      "front": "What does `LAG(revenue) OVER (ORDER BY month)` return?",
+      "back": "The previous row's revenue in month order — NULL for the first row."
+    },
+    {
+      "id": "sql2-fc-recursive",
+      "lesson": "sql2-recursive",
+      "front": "What are the two parts of a recursive CTE?",
+      "back": "An **anchor** query (the starting rows) `UNION ALL` a **recursive** query that refers to the CTE itself, with a condition that eventually stops it."
+    },
+    {
+      "id": "sql2-fc-antijoin",
+      "lesson": "sql2-exists",
+      "front": "Why prefer NOT EXISTS over NOT IN with a subquery?",
+      "back": "If the subquery returns a NULL, `NOT IN` yields unknown for every row and returns nothing. `NOT EXISTS` is not affected by NULLs."
+    },
+    {
+      "id": "sql2-fc-upsert",
+      "lesson": "sql2-upsert",
+      "front": "What does `excluded.stock` mean in `ON CONFLICT … DO UPDATE`?",
+      "back": "The value from the row you **tried** to insert; the plain column name refers to the existing row."
+    },
+    {
+      "id": "sql2-fc-trigger",
+      "lesson": "sql2-integrity",
+      "front": "In an `AFTER UPDATE` trigger, what are `OLD` and `NEW`?",
+      "back": "The row before and after the update. INSERT triggers only have NEW, DELETE triggers only OLD."
+    }
+  ]
+}

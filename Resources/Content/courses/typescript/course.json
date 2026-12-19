@@ -1,0 +1,40 @@
+{
+  "id": "typescript-foundations",
+  "technology": "typescript",
+  "title": "TypeScript Foundations",
+  "summary": "Add a type system to JavaScript: annotations and inference, object types, unions and narrowing, generics and utility types. Examples are type-checked for real with Deno.",
+  "level": "intermediate",
+  "status": "complete",
+  "skills": [
+    {"id": "ts-basics", "name": "Types & inference"},
+    {"id": "ts-objects", "name": "Object types"},
+    {"id": "ts-unions", "name": "Unions & narrowing"},
+    {"id": "ts-generics", "name": "Generics"},
+    {"id": "ts-utility", "name": "Utility types"}
+  ],
+  "modules": [
+    {"id": "ts-m1", "title": "Typing values", "summary": "Types for variables, functions and objects.",
+     "lessons": [
+       {"id": "ts-types", "title": "Types, annotations and inference", "file": "lessons/01-types.md", "minutes": 18, "skills": ["ts-basics"],
+        "objectives": ["Explain what static type checking catches", "Annotate variables and functions", "Rely on inference where it is clear", "Prefer `unknown` over `any`"]},
+       {"id": "ts-objects", "title": "Interfaces and type aliases", "file": "lessons/02-objects.md", "minutes": 18, "skills": ["ts-objects"],
+        "objectives": ["Describe object shapes with interfaces and type aliases", "Use optional and readonly properties", "Explain structural typing"]}
+     ]},
+    {"id": "ts-m2", "title": "Precise and reusable types", "summary": "Unions, narrowing, generics and utility types.",
+     "lessons": [
+       {"id": "ts-unions", "title": "Unions, literal types and narrowing", "file": "lessons/03-unions.md", "minutes": 22, "skills": ["ts-unions"],
+        "objectives": ["Model alternatives with union and literal types", "Narrow with typeof, in and discriminants", "Check exhaustiveness with never"]},
+       {"id": "ts-generics", "title": "Generics", "file": "lessons/04-generics.md", "minutes": 20, "skills": ["ts-generics"],
+        "objectives": ["Write generic functions", "Constrain type parameters with extends", "Read generic types in libraries"]},
+       {"id": "ts-utility", "title": "Utility types and const assertions", "file": "lessons/05-utility.md", "minutes": 18, "skills": ["ts-utility"],
+        "objectives": ["Derive types with Partial, Pick, Omit, Record and Readonly", "Prefer literal unions or `as const` over enums", "Use `keyof` and indexed access types"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "ts-fc-unknown", "lesson": "ts-types", "front": "`any` vs `unknown`?", "back": "`any` turns type checking off. `unknown` accepts any value but forces you to narrow it before use."},
+    {"id": "ts-fc-structural", "lesson": "ts-objects", "front": "What is structural typing?", "back": "Compatibility depends on the **shape** (properties and their types), not on the declared name."},
+    {"id": "ts-fc-discriminant", "lesson": "ts-unions", "front": "What makes a discriminated union?", "back": "Each member has a common literal property (e.g. `kind: \"circle\"`) that `switch`/`if` can narrow on."},
+    {"id": "ts-fc-generic", "lesson": "ts-generics", "front": "Signature of a generic identity function?", "back": "`function identity<T>(value: T): T`"},
+    {"id": "ts-fc-partial", "lesson": "ts-utility", "front": "Type for an update object where every field of `User` is optional?", "back": "`Partial<User>`"}
+  ]
+}

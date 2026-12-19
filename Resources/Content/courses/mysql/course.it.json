@@ -1,0 +1,25 @@
+{
+  "title": "MySQL Essentials",
+  "summary": "MySQL 8 in pratica: i suoi tipi e AUTO_INCREMENT, funzioni specifiche di MySQL per i report, transazioni e indici InnoDB, upsert, JSON e funzioni finestra — eseguito su un vero server MySQL 8.4 in Docker (facoltativo; attivalo in Impostazioni › Runtime).",
+  "modules": {
+    "my-m1": {"title": "Lavorare con MySQL", "summary": "Tipi e query per i report."},
+    "my-m2": {"title": "Funzionalità per la produzione", "summary": "InnoDB, upsert, JSON e finestre."}
+  },
+  "lessons": {
+    "my-basics": {"title": "Tipi, AUTO_INCREMENT ed ENUM", "objectives": ["Creare tabelle con i tipi di MySQL", "Usare AUTO_INCREMENT ed ENUM", "Esaminare le tabelle con SHOW e DESCRIBE"]},
+    "my-reporting": {"title": "Report con le funzioni di MySQL", "objectives": ["Raggruppare con GROUP_CONCAT e aggregazioni condizionali", "Formattare date e numeri", "Usare IF e CASE"]},
+    "my-innodb": {"title": "InnoDB, indici e transazioni", "objectives": ["Usare chiavi esterne e transazioni con InnoDB", "Aggiungere indici e leggere EXPLAIN", "Capire utenti e privilegi"]},
+    "my-modern": {"title": "Upsert, JSON e funzioni finestra", "objectives": ["Fare upsert con ON DUPLICATE KEY UPDATE", "Interrogare colonne JSON", "Classificare righe con le funzioni finestra"]}
+  },
+  "skills": {
+    "my-basics": "Tipi e tabelle",
+    "my-reporting": "Funzioni per i report",
+    "my-innodb": "InnoDB, indici e transazioni",
+    "my-modern": "Upsert, JSON e funzioni finestra"
+  },
+  "flashcards": {
+    "my-fc-ai": {"front": "Come ottieni l'id generato dall'ultimo INSERT?", "back": "`SELECT LAST_INSERT_ID();`"},
+    "my-fc-gc": {"front": "Unire i valori di un gruppo in un'unica stringa?", "back": "`GROUP_CONCAT(name ORDER BY name SEPARATOR ', ')`"},
+    "my-fc-upsert": {"front": "La sintassi dell'upsert in MySQL?", "back": "`INSERT … ON DUPLICATE KEY UPDATE col = VALUES(col)` (o con un alias: `… AS new ON DUPLICATE KEY UPDATE col = new.col`)."}
+  }
+}

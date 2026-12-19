@@ -1,0 +1,26 @@
+{
+  "title": "GitHub Workflows",
+  "summary": "Collaborare tramite GitHub: remote, clone, push e pull; branch di funzionalità e pull request; GitHub Actions per la CI; tag e release. I comandi Git vengono eseguiti davvero su repository bare locali che fanno le veci di GitHub (la sandbox non ha internet), e i file dei workflow vengono controllati dal verificatore YAML integrato.",
+  "modules": {
+    "gh-m1": {"title": "Lavorare con un remote", "summary": "Remote e pull request."},
+    "gh-m2": {"title": "Automazione e release", "summary": "Actions, tag e buone pratiche di progetto."}
+  },
+  "lessons": {
+    "gh-remotes": {"title": "Remote, clone, push e pull", "objectives": ["Clonare un repository", "Pubblicare commit e impostare gli upstream", "Fare pull e risolvere le divergenze"]},
+    "gh-prs": {"title": "Branch di funzionalità e pull request", "objectives": ["Lavorare su branch di funzionalità", "Aprire e revisionare pull request", "Scegliere tra merge, squash e rebase"]},
+    "gh-actions": {"title": "GitHub Actions", "objectives": ["Scrivere un workflow avviato da push e pull request", "Usare action, matrici e segreti"]},
+    "gh-releases": {"title": "Tag, release e collaborazione", "objectives": ["Versionare con tag annotati", "Usare issue, fork e protezione dei branch", "Automatizzare con la CLI gh"]}
+  },
+  "skills": {
+    "gh-remotes": "Remote, push e pull",
+    "gh-prs": "Branch e pull request",
+    "gh-actions": "GitHub Actions",
+    "gh-releases": "Tag, release e collaborazione"
+  },
+  "flashcards": {
+    "gh-fc-upstream": {"front": "Pubblicare un nuovo branch e tracciarlo?", "back": "`git push -u origin feature-x`"},
+    "gh-fc-squash": {"front": "Squash merge?", "back": "Combina tutti i commit di una pull request in un unico commit sul branch di destinazione."},
+    "gh-fc-on": {"front": "La chiave del workflow che elenca gli eventi che lo avviano?", "back": "`on:` (per esempio `push`, `pull_request`, `schedule`, `workflow_dispatch`)"},
+    "gh-fc-tag": {"front": "Creare un tag annotato per la versione 1.2.0?", "back": "`git tag -a v1.2.0 -m \"Release 1.2.0\"` poi `git push origin v1.2.0`"}
+  }
+}

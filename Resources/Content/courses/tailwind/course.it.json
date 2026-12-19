@@ -1,0 +1,25 @@
+{
+  "title": "Tailwind CSS Essentials",
+  "summary": "Dare stile alle interfacce con le classi di utilità: spaziature, colori e tipografia, layout con Flexbox e Grid, varianti responsive e di stato, e il tuo tema — usando la build per browser di Tailwind v4 inclusa, offline.",
+  "modules": {
+    "tw-m1": {"title": "Utility-first", "summary": "Utilità e layout."},
+    "tw-m2": {"title": "Design reali", "summary": "Varianti, temi e componenti riutilizzabili."}
+  },
+  "lessons": {
+    "tw-utilities": {"title": "Lo stile utility-first", "objectives": ["Leggere e combinare le classi di utilità", "Usare le scale di spaziatura, colore e tipografia"]},
+    "tw-layout": {"title": "Layout con Flexbox e Grid", "objectives": ["Costruire righe e colonne con le utilità flex", "Creare griglie con gap"]},
+    "tw-variants": {"title": "Varianti responsive, hover e dark", "objectives": ["Applicare stili ai breakpoint con md: e lg:", "Dare stile agli stati di interazione", "Supportare la modalità scura"]},
+    "tw-theme": {"title": "Temi e componenti riutilizzabili", "objectives": ["Definire variabili del tema con @theme", "Estrarre schemi ripetuti con @apply o con i componenti"]}
+  },
+  "skills": {
+    "tw-utilities": "Classi di utilità",
+    "tw-layout": "Flexbox e Grid con le utilità",
+    "tw-variants": "Varianti responsive e di stato",
+    "tw-theme": "Tema e componenti"
+  },
+  "flashcards": {
+    "tw-fc-spacing": {"front": "Che cosa significa `p-4`?", "back": "padding: 1rem su tutti i lati (il passo 4 della scala di spaziatura = 4 × 0.25rem)."},
+    "tw-fc-mobile": {"front": "`md:flex` viene applicato sui telefoni?", "back": "No. Tailwind è mobile first: le classi senza prefisso valgono ovunque, `md:` da 48rem (768px) in su."},
+    "tw-fc-theme": {"front": "Come aggiungi un colore del brand in Tailwind v4?", "back": "`@theme { --color-brand: #0f766e; }` crea bg-brand, text-brand, border-brand…"}
+  }
+}

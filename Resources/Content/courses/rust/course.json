@@ -1,0 +1,31 @@
+{
+  "id": "rust-essentials", "technology": "rust", "title": "Rust Essentials", "level": "intermediate", "status": "complete",
+  "summary": "Ownership, borrowing, enums, pattern matching and error handling with Result — compiled with rustc (locally or in the optional Docker image).",
+  "skills": [
+    {"id": "rust-basics", "name": "Rust syntax and types"},
+    {"id": "rust-ownership", "name": "Ownership and borrowing"},
+    {"id": "rust-enums", "name": "Structs, enums and match"},
+    {"id": "rust-errors", "name": "Option, Result and traits"}
+  ],
+  "modules": [
+    {"id": "rust-m1", "title": "Foundations", "summary": "Variables, functions and the ownership model.",
+     "lessons": [
+       {"id": "rust-basics", "title": "Variables, functions and control flow", "file": "lessons/01-basics.md", "minutes": 20, "skills": ["rust-basics"],
+        "objectives": ["Declare immutable and mutable bindings", "Write functions with typed parameters and return values", "Use if, loop, while and for as expressions"]},
+       {"id": "rust-ownership", "title": "Ownership and borrowing", "file": "lessons/02-ownership.md", "minutes": 30, "skills": ["rust-ownership"],
+        "objectives": ["Explain moves", "Borrow with & and &mut", "Read and fix borrow-checker errors"]}
+     ]},
+    {"id": "rust-m2", "title": "Modelling data", "summary": "Structs, enums, pattern matching and errors.",
+     "lessons": [
+       {"id": "rust-enums", "title": "Structs, enums and match", "file": "lessons/03-enums.md", "minutes": 25, "skills": ["rust-enums"],
+        "objectives": ["Define structs with impl blocks", "Model alternatives with enums", "Match exhaustively"]},
+       {"id": "rust-errors", "title": "Option, Result and traits", "file": "lessons/04-errors.md", "minutes": 30, "skills": ["rust-errors"],
+        "objectives": ["Handle absence with Option", "Propagate errors with Result and ?", "Implement a trait"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "rust-fc-move", "lesson": "rust-ownership", "front": "What happens to `a` after `let b = a;` when `a` is a String?", "back": "Ownership moves to `b`; `a` can no longer be used (the compiler rejects it)."},
+    {"id": "rust-fc-borrow", "lesson": "rust-ownership", "front": "Borrowing rule?", "back": "At any time: either any number of `&T` (shared) or exactly one `&mut T` (exclusive) — never both."},
+    {"id": "rust-fc-question", "lesson": "rust-errors", "front": "What does `?` do on a Result?", "back": "Returns the Ok value, or returns early from the function with the Err."}
+  ]
+}

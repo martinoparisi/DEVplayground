@@ -1,0 +1,37 @@
+{
+  "id": "react-proj-expenses",
+  "title": "Expense tracker in React",
+  "technology": "react",
+  "level": "intermediate",
+  "summary": "Build a small expense tracker: components that render a table from data, a controlled form with validation, then filters, a derived per-category summary and persistence in localStorage.",
+  "objectives": [
+    "Split a UI into components that receive props",
+    "Keep form inputs and lists in state and update them immutably",
+    "Derive values during render instead of storing them",
+    "Synchronise state with the outside world in an effect"
+  ],
+  "requirements": [
+    "Expenses shown in a table with formatted amounts and a total",
+    "Invalid input shows a clear error and changes nothing",
+    "Category filter and summary sorted by spending",
+    "Expenses survive a reload"
+  ],
+  "milestones": [
+    "react-proj-expenses-1",
+    "react-proj-expenses-2",
+    "react-proj-expenses-3"
+  ],
+  "review": [
+    "No value that can be computed from state is stored in state",
+    "Every list item has a stable key",
+    "State updates never mutate arrays or objects",
+    "Effects only synchronise, they do not compute"
+  ],
+  "skills": [
+    "react-project",
+    "react-components",
+    "react-state",
+    "react-forms",
+    "react-effects"
+  ]
+}

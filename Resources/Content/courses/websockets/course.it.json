@@ -1,0 +1,26 @@
+{
+  "title": "WebSockets Essentials",
+  "summary": "Comunicazione bidirezionale in tempo reale: come funzionano l'handshake e i frame WebSocket, i client per browser e Node.js, i protocolli dei messaggi, e gli aspetti di produzione come riconnessione, heartbeat, scalabilità e sicurezza. I client si collegano al server di pratica locale (PRACTICE_WS), che ritrasmette ogni messaggio a ogni client connesso.",
+  "modules": {
+    "ws-m1": {"title": "Come funziona", "summary": "Handshake, frame e l'API del browser."},
+    "ws-m2": {"title": "Costruire app in tempo reale", "summary": "Protocolli, client Node e produzione."}
+  },
+  "lessons": {
+    "ws-protocol": {"title": "Da HTTP a WebSocket", "objectives": ["Spiegare quando i WebSocket battono il polling", "Seguire l'handshake di upgrade", "Descrivere frame e opcode"]},
+    "ws-browser": {"title": "L'API WebSocket del browser", "objectives": ["Aprire, inviare, ricevere e chiudere", "Gestire gli stati della connessione e gli errori", "Costruire una piccola interfaccia di chat"]},
+    "ws-node": {"title": "Protocolli dei messaggi e client Node.js", "objectives": ["Progettare messaggi JSON tipizzati", "Usare WebSocket da Node.js", "Abbinare richieste e risposte"]},
+    "ws-production": {"title": "Riconnessione, heartbeat, scalabilità e sicurezza", "objectives": ["Riconnettersi con backoff esponenziale", "Rilevare le connessioni morte", "Scalare e proteggere i server WebSocket"]}
+  },
+  "skills": {
+    "ws-protocol": "Il protocollo WebSocket",
+    "ws-browser": "Client nel browser",
+    "ws-node": "Client Node.js e progettazione dei messaggi",
+    "ws-production": "Affidabilità e sicurezza"
+  },
+  "flashcards": {
+    "ws-fc-101": {"front": "Il codice di stato di un handshake WebSocket riuscito?", "back": "101 Switching Protocols"},
+    "ws-fc-states": {"front": "I valori di readyState di un WebSocket?", "back": "0 CONNECTING, 1 OPEN, 2 CLOSING, 3 CLOSED"},
+    "ws-fc-type": {"front": "Perché includere un campo `type` in ogni messaggio?", "back": "Perché entrambe le parti possano instradare i messaggi al gestore giusto e far evolvere il protocollo in sicurezza."},
+    "ws-fc-backoff": {"front": "Perché il backoff esponenziale con jitter nella riconnessione?", "back": "Per evitare che migliaia di client martellino nello stesso momento un server che si sta riprendendo."}
+  }
+}

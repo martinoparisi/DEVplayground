@@ -1,0 +1,32 @@
+{
+  "id": "nodejs-essentials", "technology": "nodejs", "title": "Node.js Essentials", "level": "intermediate", "status": "complete",
+  "summary": "JavaScript outside the browser: modules, the event loop and async/await, files and streams, and HTTP servers and clients — run with Node.js in the sandbox (servers listen on Unix sockets; clients reach the local practice API).",
+  "skills": [
+    {"id": "node-modules", "name": "Modules and the runtime"},
+    {"id": "node-async", "name": "Event loop and async code"},
+    {"id": "node-fs", "name": "Files, paths and streams"},
+    {"id": "node-http", "name": "HTTP servers and clients"}
+  ],
+  "modules": [
+    {"id": "node-m1", "title": "The runtime", "summary": "Modules, process and asynchronous code.",
+     "lessons": [
+       {"id": "node-modules", "title": "Modules, process and npm", "file": "lessons/01-modules.md", "minutes": 20, "skills": ["node-modules"],
+        "objectives": ["Import built-in modules with node: specifiers", "Read environment variables and arguments", "Explain package.json and npm"]},
+       {"id": "node-async", "title": "The event loop and async/await", "file": "lessons/02-async.md", "minutes": 25, "skills": ["node-async"],
+        "objectives": ["Predict the order of synchronous code, microtasks and timers", "Run work concurrently with Promise.all", "Handle errors in async functions"]}
+     ]},
+    {"id": "node-m2", "title": "I/O", "summary": "Files and HTTP.",
+     "lessons": [
+       {"id": "node-fs", "title": "Files, paths and streams", "file": "lessons/03-fs.md", "minutes": 25, "skills": ["node-fs"],
+        "objectives": ["Read and write files with fs/promises", "Build paths portably", "Process large data with streams"]},
+       {"id": "node-http", "title": "HTTP servers and clients", "file": "lessons/04-http.md", "minutes": 30, "skills": ["node-http"],
+        "objectives": ["Write a request handler with routing and JSON", "Call APIs with fetch", "Handle status codes and errors"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "node-fc-env", "lesson": "node-modules", "front": "Read the environment variable PORT with a default of 3000?", "back": "`const port = Number(process.env.PORT ?? 3000);`"},
+    {"id": "node-fc-order", "lesson": "node-async", "front": "Order: setTimeout(0), Promise.then, synchronous log?", "back": "Synchronous code first, then microtasks (promise callbacks), then timers."},
+    {"id": "node-fc-all", "lesson": "node-async", "front": "Run three independent requests concurrently and wait for all?", "back": "`const [a, b, c] = await Promise.all([fa(), fb(), fc()]);`"},
+    {"id": "node-fc-stream", "lesson": "node-fs", "front": "Why use streams for big files?", "back": "They process data chunk by chunk, so memory use stays small regardless of file size."}
+  ]
+}

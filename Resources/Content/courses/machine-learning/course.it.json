@@ -1,0 +1,27 @@
+{
+  "title": "Machine Learning Essentials",
+  "summary": "Come le macchine imparano dai dati: apprendimento supervisionato con i k-nearest neighbours, regressione lineare addestrata con la discesa del gradiente, valutazione onesta dei classificatori, e pipeline di scikit-learn con la cross-validation. Gli algoritmi vengono prima scritti da zero in Python, poi usati tramite scikit-learn (ambiente di pacchetti facoltativo).",
+  "modules": {
+    "ml-m1": {"title": "Imparare dagli esempi", "summary": "Dati, modelli e addestramento."},
+    "ml-m2": {"title": "Farlo bene", "summary": "Metriche, overfitting e pipeline."}
+  },
+  "lessons": {
+    "ml-basics": {"title": "Feature, etichette e vicini più prossimi", "objectives": ["Descrivere l'apprendimento supervisionato", "Dividere i dati in insiemi di addestramento e di test", "Classificare con i k-nearest neighbours"]},
+    "ml-regression": {"title": "Regressione lineare e discesa del gradiente", "objectives": ["Definire una funzione di perdita", "Minimizzarla con la discesa del gradiente", "Scegliere un learning rate"]},
+    "ml-evaluation": {"title": "Valutare i classificatori", "objectives": ["Calcolare accuratezza, precisione e recall", "Leggere una matrice di confusione", "Riconoscere un'accuratezza fuorviante"]},
+    "ml-sklearn": {"title": "scikit-learn, overfitting e cross-validation", "objectives": ["Addestrare modelli con fit/predict", "Rilevare l'overfitting", "Costruire pipeline e fare cross-validation"]}
+  },
+  "skills": {
+    "ml-basics": "Apprendimento supervisionato",
+    "ml-regression": "Regressione e discesa del gradiente",
+    "ml-evaluation": "Valutare i classificatori",
+    "ml-sklearn": "Flussi di lavoro con scikit-learn",
+    "ml-project": "Un progetto di ML dall'inizio alla fine"
+  },
+  "flashcards": {
+    "ml-fc-split": {"front": "Perché tenere da parte un test set?", "back": "Per stimare come va il modello su dati che non ha mai visto; valutare sui dati di addestramento sovrastima la qualità."},
+    "ml-fc-gd": {"front": "La regola di aggiornamento della discesa del gradiente?", "back": "`w = w - learning_rate * dLoss/dw` — un passo contro il gradiente."},
+    "ml-fc-recall": {"front": "Il recall in una formula?", "back": "TP / (TP + FN): di tutti i veri positivi, quanti ne abbiamo trovati?"},
+    "ml-fc-overfit": {"front": "I segnali dell'overfitting?", "back": "Punteggio di addestramento molto alto, punteggio di validazione/test molto più basso."}
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "bash-introduction", "technology": "bash", "title": "Bash Scripting", "level": "beginner", "status": "complete",
+  "summary": "Shell scripting from variables and pipes to text processing with grep/sed/awk, robust scripts with functions and error handling, and working with files — run in a sandbox where scripts can't touch your own files. Examples stay compatible with the Bash 3.2 that ships with macOS.",
+  "skills": [
+    {"id": "bash-basics", "name": "Shell basics"},
+    {"id": "bash-text", "name": "Text processing"},
+    {"id": "bash-scripts", "name": "Functions and robust scripts"},
+    {"id": "bash-files", "name": "Files and loops"}
+  ],
+  "modules": [
+    {"id": "bash-m1", "title": "First scripts", "summary": "Variables, quoting, conditions, pipes and text tools.",
+     "lessons": [
+       {"id": "bash-intro", "title": "Variables, quoting and pipes", "file": "lessons/01-intro.md", "minutes": 20, "skills": ["bash-basics"],
+        "objectives": ["Use variables and always quote expansions", "Branch on exit codes and tests", "Combine commands with pipes and loops"]},
+       {"id": "bash-text", "title": "grep, sed, awk and friends", "file": "lessons/02-text.md", "minutes": 25, "skills": ["bash-text"],
+        "objectives": ["Filter lines with grep", "Transform text with sed", "Compute columns with awk, sort and uniq"]}
+     ]},
+    {"id": "bash-m2", "title": "Real scripts", "summary": "Functions, error handling and files.",
+     "lessons": [
+       {"id": "bash-scripts", "title": "Functions, arguments and safety", "file": "lessons/03-scripts.md", "minutes": 25, "skills": ["bash-scripts"],
+        "objectives": ["Write functions with local variables", "Handle arguments and case statements", "Fail fast with set -euo pipefail"]},
+       {"id": "bash-files", "title": "Files, loops and here-documents", "file": "lessons/04-files.md", "minutes": 25, "skills": ["bash-files"],
+        "objectives": ["Create and inspect files and directories", "Read input line by line", "Use find, here-docs and traps"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "bash-fc-quote", "lesson": "bash-intro", "front": "Why write `\"$file\"` instead of `$file`?", "back": "Unquoted expansions are split on spaces and expanded as globs; quoting keeps the value as one argument."},
+    {"id": "bash-fc-awk", "lesson": "bash-text", "front": "Print the second column of space-separated input?", "back": "`awk '{ print $2 }'`"},
+    {"id": "bash-fc-strict", "lesson": "bash-scripts", "front": "What does `set -euo pipefail` do?", "back": "Exit on errors (-e), on unset variables (-u), and make a pipeline fail if any command in it fails (pipefail)."},
+    {"id": "bash-fc-read", "lesson": "bash-files", "front": "Read a file line by line safely?", "back": "`while IFS= read -r line; do ...; done < file`"}
+  ]
+}

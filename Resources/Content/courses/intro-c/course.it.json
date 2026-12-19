@@ -1,0 +1,27 @@
+{
+  "title": "C Programming",
+  "summary": "Il C dal primo programma a puntatori, stringhe, memoria heap, struct e file — compilato con clang (-Wall -Wextra) ed eseguito davvero, crash compresi.",
+  "modules": {
+    "c-m1": {"title": "Primi programmi", "summary": "Compilare ed eseguire il C."},
+    "c-m2": {"title": "Memoria e dati", "summary": "Stringhe, malloc/free, struct e file."}
+  },
+  "lessons": {
+    "c-intro": {"title": "Ciao, compilatore", "objectives": ["Spiegare il ciclo compila-poi-esegui", "Dichiarare variabili tipizzate e stamparle con printf", "Leggere l'input con scanf e usare if/for"]},
+    "c-pointers": {"title": "Puntatori e array", "objectives": ["Prendere indirizzi e dereferenziare puntatori", "Passare puntatori per modificare le variabili di chi chiama", "Mettere in relazione array e aritmetica dei puntatori"]},
+    "c-memory": {"title": "Stringhe e heap", "objectives": ["Lavorare in sicurezza con stringhe terminate da null", "Allocare e liberare memoria heap", "Riconoscere leak, overflow e use-after-free"]},
+    "c-structs": {"title": "Struct, ordinamento e file", "objectives": ["Definire struct e usare -> attraverso i puntatori", "Ordinare con qsort", "Leggere e scrivere file"]}
+  },
+  "skills": {
+    "c-basics": "Basi del C",
+    "c-pointers": "Puntatori e array",
+    "c-memory": "Stringhe e memoria heap",
+    "c-structs": "Struct, ordinamento e file",
+    "c-project": "Strutture dati in C"
+  },
+  "flashcards": {
+    "c-fc-printf": {"front": "Formato di printf per un int, un double con 2 decimali, una stringa?", "back": "`%d`, `%.2f`, `%s`"},
+    "c-fc-deref": {"front": "Che cos'è `a[i]` in termini di puntatori?", "back": "`*(a + i)` — l'aritmetica dei puntatori si sposta di elementi interi."},
+    "c-fc-free": {"front": "Chi libera la memoria restituita da malloc?", "back": "Chi la possiede — esattamente una volta, con `free`. Documenta la proprietà nei commenti delle funzioni."},
+    "c-fc-arrow": {"front": "`p->x` è un'abbreviazione di…?", "back": "`(*p).x`"}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "web-proj-portfolio",
+  "title": "Responsive portfolio website",
+  "technology": "css",
+  "level": "beginner",
+  "summary": "Build a personal portfolio from scratch: semantic HTML, a responsive grid of projects with CSS custom properties, then JavaScript filters and a remembered dark mode.",
+  "objectives": ["Structure a page with semantic HTML", "Lay out content responsively with Grid and custom properties", "Add progressive enhancement with JavaScript"],
+  "requirements": ["Header with navigation, main with about and projects sections, footer", "Project cards in a grid: one column on phones, three on wide screens", "Theme colors defined once as CSS variables", "Tag filter buttons and a dark-mode toggle that survives reloads"],
+  "milestones": ["web-proj-portfolio-1", "web-proj-portfolio-2", "web-proj-portfolio-3"],
+  "review": ["Headings form a logical outline (one h1)", "No layout depends on fixed pixel widths", "Colors come from custom properties", "The page is usable without JavaScript"],
+  "skills": ["web-project", "css-grid", "css-responsive"]
+}

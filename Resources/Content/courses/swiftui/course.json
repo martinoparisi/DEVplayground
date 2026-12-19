@@ -1,0 +1,32 @@
+{
+  "id": "swiftui-essentials", "technology": "swiftui", "title": "SwiftUI Essentials", "level": "intermediate", "status": "complete",
+  "summary": "Declarative UI on Apple platforms: views and modifiers, state and data flow, lists and navigation, layout. SwiftUI code is shown as it appears in Xcode; the exercises compile and run the Swift language features SwiftUI is built on (result builders, value types, Identifiable, modifier chains). Running SwiftUI apps needs an Xcode project (lesson 4).",
+  "skills": [
+    {"id": "sui-views", "name": "Views and result builders"},
+    {"id": "sui-state", "name": "State and data flow"},
+    {"id": "sui-lists", "name": "Lists, identity and navigation"},
+    {"id": "sui-layout", "name": "Layout and modifiers"}
+  ],
+  "modules": [
+    {"id": "sui-m1", "title": "Declarative UI", "summary": "Views, builders and state.",
+     "lessons": [
+       {"id": "sui-views", "title": "Views are values", "file": "lessons/01-views.md", "minutes": 25, "skills": ["sui-views"],
+        "objectives": ["Write views as structs with a body", "Explain how @ViewBuilder works", "Compose small views"]},
+       {"id": "sui-state", "title": "State and data flow", "file": "lessons/02-state.md", "minutes": 30, "skills": ["sui-state"],
+        "objectives": ["Choose between @State, @Binding and @Observable", "Derive values instead of duplicating state"]}
+     ]},
+    {"id": "sui-m2", "title": "Building apps", "summary": "Lists, navigation, layout and projects.",
+     "lessons": [
+       {"id": "sui-lists", "title": "Lists, identity and navigation", "file": "lessons/03-lists.md", "minutes": 25, "skills": ["sui-lists"],
+        "objectives": ["Render collections with List and ForEach", "Give items stable identity", "Navigate with NavigationStack"]},
+       {"id": "sui-layout", "title": "Layout, modifiers and Xcode", "file": "lessons/04-layout.md", "minutes": 25, "skills": ["sui-layout"],
+        "objectives": ["Lay out with stacks, spacers and frames", "Explain why modifier order matters", "Create and preview an app in Xcode"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "sui-fc-body", "lesson": "sui-views", "front": "What must every SwiftUI view provide?", "back": "A `body` property returning `some View`."},
+    {"id": "sui-fc-state", "lesson": "sui-state", "front": "@State vs @Binding?", "back": "@State owns a value inside a view; @Binding is a read-write reference to state owned by someone else (passed with `$value`)."},
+    {"id": "sui-fc-identity", "lesson": "sui-lists", "front": "Why must List items be Identifiable with stable ids?", "back": "SwiftUI tracks rows by id to animate inserts/deletes and keep per-row state; changing ids makes rows re-create."},
+    {"id": "sui-fc-order", "lesson": "sui-layout", "front": "`.padding().background(.red)` vs `.background(.red).padding()`?", "back": "First: the red includes the padding. Second: red only behind the content, padding outside it is clear."}
+  ]
+}

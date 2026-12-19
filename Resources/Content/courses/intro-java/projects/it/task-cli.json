@@ -1,0 +1,7 @@
+{
+  "title": "Gestore di attività da riga di comando in Java",
+  "summary": "Costruisci passo dopo passo un gestore di attività da riga di comando: record e liste, un ciclo dei comandi con validazione dell'input ed errori chiari, poi ordinamento, filtri e statistiche con gli stream.",
+  "objectives": ["Modellare i dati con record ed enum", "Analizzare i comandi in modo robusto", "Produrre report con stream e collector"],
+  "requirements": ["Comandi: add, list, done, remove, stats", "L'input non valido non manda mai in crash il programma", "L'elenco è ordinato per priorità, poi per id"],
+  "review": ["Analisi, stato e stampa sono metodi separati", "Gli errori vengono segnalati, non ignorati", "Le collezioni non vengono mai esposte a modifiche dall'esterno"]
+}

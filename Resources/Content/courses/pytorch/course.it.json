@@ -1,0 +1,25 @@
+{
+  "title": "PyTorch Essentials",
+  "summary": "Gli strumenti di PyTorch: tensori e dispositivi, differenziazione automatica, costruire modelli con nn.Module e gli ottimizzatori, e fornire i dati con Dataset/DataLoader — eseguito sulla CPU con il pacchetto PyTorch facoltativo (Impostazioni › Runtime).",
+  "modules": {
+    "pt-m1": {"title": "Fondamenta", "summary": "Tensori e gradienti."},
+    "pt-m2": {"title": "Addestramento", "summary": "Modelli, ottimizzatori e pipeline dei dati."}
+  },
+  "lessons": {
+    "pt-tensors": {"title": "Tensori", "objectives": ["Creare tensori e leggerne forma/dtype/dispositivo", "Indicizzare, cambiare forma e combinare tensori", "Convertire tra NumPy e PyTorch"]},
+    "pt-autograd": {"title": "Differenziazione automatica", "objectives": ["Tenere traccia dei gradienti con requires_grad", "Chiamare backward e leggere .grad", "Usare no_grad per l'inferenza"]},
+    "pt-modules": {"title": "nn.Module, loss e ottimizzatori", "objectives": ["Definire un modello con nn.Module", "Scrivere il ciclo di addestramento standard", "Scegliere una loss e un ottimizzatore"]},
+    "pt-data": {"title": "Dataset, DataLoader e checkpoint", "objectives": ["Implementare un Dataset", "Raggruppare in batch e rimescolare con DataLoader", "Salvare e caricare lo state_dict"]}
+  },
+  "skills": {
+    "pt-tensors": "Tensori",
+    "pt-autograd": "Autograd",
+    "pt-modules": "nn.Module e ottimizzatori",
+    "pt-data": "Dataset, loader e salvataggio"
+  },
+  "flashcards": {
+    "pt-fc-view": {"front": "`x.view(-1)` contro `x.reshape(-1)`?", "back": "Entrambi appiattiscono; view richiede memoria contigua e la condivide sempre, reshape copia se serve."},
+    "pt-fc-zero": {"front": "Perché chiamare `optimizer.zero_grad()` a ogni passo?", "back": "I gradienti si accumulano in .grad; senza azzerarli, ogni passo si sommerebbe ai gradienti precedenti."},
+    "pt-fc-eval": {"front": "Come esegui l'inferenza senza costruire un grafo?", "back": "Dentro `with torch.no_grad():` (e chiama `model.eval()` per dropout/batch-norm)."}
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "html-essentials",
+  "technology": "html",
+  "title": "HTML Essentials",
+  "summary": "Structure web pages correctly: documents, text, links and images, lists and tables, forms, semantic elements, accessibility and metadata — with live previews and automatically checked exercises.",
+  "level": "beginner",
+  "status": "complete",
+  "skills": [
+    {"id": "html-structure", "name": "Document structure"},
+    {"id": "html-content", "name": "Text, links & media"},
+    {"id": "html-data", "name": "Lists & tables"},
+    {"id": "html-forms", "name": "Forms"},
+    {"id": "html-semantics", "name": "Semantics & accessibility"}
+  ],
+  "modules": [
+    {"id": "html-m1", "title": "Pages and content", "summary": "Elements, attributes and the content of a page.",
+     "lessons": [
+       {"id": "html-structure", "title": "Document structure and elements", "file": "lessons/01-structure.md", "minutes": 15, "skills": ["html-structure"],
+        "objectives": ["Write a valid HTML5 document skeleton", "Explain elements, attributes and nesting", "Use headings in a correct hierarchy"]},
+       {"id": "html-links-media", "title": "Text, links and images", "file": "lessons/02-links-media.md", "minutes": 15, "skills": ["html-content"],
+        "objectives": ["Mark up paragraphs and emphasis meaningfully", "Create relative and absolute links", "Add images with useful alternative text"]},
+       {"id": "html-lists-tables", "title": "Lists and tables", "file": "lessons/03-lists-tables.md", "minutes": 15, "skills": ["html-data"],
+        "objectives": ["Choose between ordered, unordered and description lists", "Build accessible tables with headers and captions"]}
+     ]},
+    {"id": "html-m2", "title": "Interaction and meaning", "summary": "Forms, semantics, accessibility and metadata.",
+     "lessons": [
+       {"id": "html-forms", "title": "Forms", "file": "lessons/04-forms.md", "minutes": 20, "skills": ["html-forms"],
+        "objectives": ["Label every form control", "Choose input types that help users", "Use built-in validation attributes"]},
+       {"id": "html-semantics", "title": "Semantics, accessibility and metadata", "file": "lessons/05-semantics.md", "minutes": 20, "skills": ["html-semantics"],
+        "objectives": ["Structure a page with landmark elements", "Explain why semantics matter for assistive technology and SEO", "Add metadata to the document head"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "html-fc-doctype", "lesson": "html-structure", "front": "First line of every HTML5 document?", "back": "`<!doctype html>` — it makes browsers use standards mode."},
+    {"id": "html-fc-alt", "lesson": "html-links-media", "front": "What should an image's `alt` text describe?", "back": "The **purpose/content** of the image for someone who can't see it. Decorative images get `alt=\"\"`."},
+    {"id": "html-fc-th", "lesson": "html-lists-tables", "front": "How does a screen reader know which cells are headers?", "back": "Header cells use `<th>` (with `scope=\"col\"` or `scope=\"row\"`), not styled `<td>`s."},
+    {"id": "html-fc-label", "lesson": "html-forms", "front": "How do you connect a label to an input?", "back": "`<label for=\"email\">` matching `<input id=\"email\">`, or wrap the input inside the label."},
+    {"id": "html-fc-landmarks", "lesson": "html-semantics", "front": "Name four landmark elements.", "back": "`<header>`, `<nav>`, `<main>`, `<footer>` (also `<aside>` and `<section>` with a heading)."}
+  ]
+}

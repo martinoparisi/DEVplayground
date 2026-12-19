@@ -1,0 +1,12 @@
+{
+  "id": "java-proj-task-cli",
+  "title": "Task manager CLI in Java",
+  "technology": "java",
+  "level": "beginner",
+  "summary": "Build a command-line task manager step by step: records and lists, a command loop with input validation and clear errors, then sorting, filtering and statistics with streams.",
+  "objectives": ["Model data with records and enums", "Parse commands robustly", "Report with streams and collectors"],
+  "requirements": ["Commands: add, list, done, remove, stats", "Invalid input never crashes the program", "Listing is sorted by priority, then id"],
+  "milestones": ["java-proj-tasks-1", "java-proj-tasks-2", "java-proj-tasks-3"],
+  "review": ["Parsing, state and printing are separate methods", "Errors are reported, not swallowed", "Collections are never exposed for outside modification"],
+  "skills": ["java-project", "java-collections", "java-streams"]
+}

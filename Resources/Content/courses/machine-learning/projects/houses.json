@@ -1,0 +1,36 @@
+{
+  "id": "ml-proj-houses",
+  "title": "Predicting house prices",
+  "technology": "machine-learning",
+  "level": "intermediate",
+  "summary": "An end-to-end machine-learning project on a small, messy dataset: clean it with pandas, train and evaluate a linear regression, then compare models fairly with cross-validation and interpret what the model learned.",
+  "objectives": [
+    "Clean real-world data: missing values, invalid rows, inconsistent labels",
+    "Encode categories and keep features and target apart",
+    "Evaluate on data the model has not seen",
+    "Compare models with cross-validation against a baseline"
+  ],
+  "requirements": [
+    "Cleaning never modifies the original DataFrame",
+    "Train/test split is reproducible",
+    "Every model is compared with the same folds",
+    "Results are reported with honest metrics (MAE, R²)"
+  ],
+  "milestones": [
+    "ml-proj-houses-1",
+    "ml-proj-houses-2",
+    "ml-proj-houses-3"
+  ],
+  "review": [
+    "No information from the test set leaks into training",
+    "The baseline is part of every comparison",
+    "Each cleaning step has a reason you can explain",
+    "Numbers are rounded only when printed"
+  ],
+  "skills": [
+    "ml-project",
+    "ml-regression",
+    "ml-evaluation",
+    "ml-sklearn"
+  ]
+}

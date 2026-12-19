@@ -1,0 +1,128 @@
+{
+  "id": "react-essentials",
+  "technology": "react",
+  "title": "React Essentials",
+  "level": "intermediate",
+  "status": "complete",
+  "summary": "Build interfaces from components: JSX, props, state, events, effects and data fetching, lists and forms — with React 19 running offline in the preview.",
+  "skills": [
+    {
+      "id": "react-components",
+      "name": "Components, JSX and props"
+    },
+    {
+      "id": "react-state",
+      "name": "State and events"
+    },
+    {
+      "id": "react-effects",
+      "name": "Effects and data fetching"
+    },
+    {
+      "id": "react-forms",
+      "name": "Lists, forms and lifted state"
+    },
+    {
+      "id": "react-project",
+      "name": "Building a React app"
+    }
+  ],
+  "modules": [
+    {
+      "id": "react-m1",
+      "title": "Thinking in components",
+      "summary": "JSX, props, state and events.",
+      "lessons": [
+        {
+          "id": "react-components",
+          "title": "Components, JSX and props",
+          "file": "lessons/01-components.md",
+          "minutes": 20,
+          "skills": [
+            "react-components"
+          ],
+          "objectives": [
+            "Write function components that return JSX",
+            "Pass data with props",
+            "Compose components"
+          ]
+        },
+        {
+          "id": "react-state",
+          "title": "State and events",
+          "file": "lessons/02-state.md",
+          "minutes": 25,
+          "skills": [
+            "react-state"
+          ],
+          "objectives": [
+            "Store component state with useState",
+            "Handle events",
+            "Update state immutably"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "react-m2",
+      "title": "Real applications",
+      "summary": "Effects, data, lists and forms.",
+      "lessons": [
+        {
+          "id": "react-effects",
+          "title": "Effects and fetching data",
+          "file": "lessons/03-effects.md",
+          "minutes": 25,
+          "skills": [
+            "react-effects"
+          ],
+          "objectives": [
+            "Run side effects with useEffect",
+            "Fetch JSON and show loading/error states",
+            "Clean up effects"
+          ]
+        },
+        {
+          "id": "react-forms",
+          "title": "Lists, forms and lifting state up",
+          "file": "lessons/04-forms.md",
+          "minutes": 25,
+          "skills": [
+            "react-forms"
+          ],
+          "objectives": [
+            "Render lists with keys",
+            "Build controlled forms",
+            "Share state between siblings via their parent"
+          ]
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "react-fc-props",
+      "lesson": "react-components",
+      "front": "Props vs state?",
+      "back": "Props are inputs passed by the parent (read-only); state is data a component owns and changes with its setter."
+    },
+    {
+      "id": "react-fc-immutable",
+      "lesson": "react-state",
+      "front": "Add an item to state array `items`?",
+      "back": "`setItems([...items, newItem])` — create a new array, never push into the old one."
+    },
+    {
+      "id": "react-fc-deps",
+      "lesson": "react-effects",
+      "front": "What does the dependency array of useEffect control?",
+      "back": "When the effect re-runs: `[]` only after the first render, `[x]` whenever x changes."
+    },
+    {
+      "id": "react-fc-key",
+      "lesson": "react-forms",
+      "front": "Why do list items need a `key`?",
+      "back": "So React can match items between renders; use a stable id, not the array index when items can move."
+    }
+  ]
+}

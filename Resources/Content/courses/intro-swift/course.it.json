@@ -1,0 +1,26 @@
+{
+  "title": "Swift Programming",
+  "summary": "Swift da let/var e optional a collezioni e closure, struct, enum e protocolli, errori e generics — compilato con swiftc ed eseguito davvero.",
+  "modules": {
+    "swift-m1": {"title": "Primi programmi", "summary": "Valori, optional, collezioni e closure."},
+    "swift-m2": {"title": "Progettare tipi", "summary": "Tipi valore e riferimento, protocolli, errori e generics."}
+  },
+  "lessons": {
+    "swift-intro": {"title": "Valori, optional e funzioni", "objectives": ["Scegliere tra let e var", "Spacchettare gli optional in sicurezza con if let, guard e ??", "Scrivere funzioni con etichette degli argomenti"]},
+    "swift-collections": {"title": "Collezioni e closure", "objectives": ["Usare array, dizionari e set", "Trasformare dati con map, filter e reduce", "Scrivere closure con la sintassi abbreviata"]},
+    "swift-types": {"title": "Struct, enum e protocolli", "objectives": ["Modellare i dati con struct ed enum con valori associati", "Spiegare la semantica di valore e di riferimento", "Adottare protocolli ed estensioni"]},
+    "swift-errors": {"title": "Errori e generics", "objectives": ["Lanciare e catturare errori tipizzati", "Scrivere funzioni generiche con vincoli"]}
+  },
+  "skills": {
+    "swift-basics": "Basi di Swift",
+    "swift-collections": "Collezioni e closure",
+    "swift-types": "Struct, enum e protocolli",
+    "swift-errors": "Errori e generics"
+  },
+  "flashcards": {
+    "swift-fc-optional": {"front": "Usare in sicurezza un `Int?` chiamato `age`, con 0 come predefinito?", "back": "`let value = age ?? 0` — oppure `if let age { … }` per eseguire codice solo quando c'è un valore."},
+    "swift-fc-closure": {"front": "Forma abbreviata di `numbers.map { (n: Int) -> Int in return n * 2 }`?", "back": "`numbers.map { $0 * 2 }`"},
+    "swift-fc-struct": {"front": "struct contro class?", "back": "Le struct sono tipi valore (copiate all'assegnazione); le classi sono tipi riferimento (condivise). Preferisci le struct."},
+    "swift-fc-try": {"front": "`try?` contro `try!`?", "back": "`try?` trasforma un errore in nil; `try!` va in crash se viene lanciato un errore."}
+  }
+}

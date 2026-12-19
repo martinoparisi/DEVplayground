@@ -1,0 +1,31 @@
+{
+  "id": "electron-essentials", "technology": "electron", "title": "Electron Essentials", "level": "intermediate", "status": "complete",
+  "summary": "Desktop apps with web technologies: the main/renderer process model, IPC through a preload bridge, security settings that matter, and packaging with auto-updates. Exercises implement the logic of each piece in Node (IPC routing, security audits, update checks); running a real Electron app needs npm (lesson 4).",
+  "skills": [
+    {"id": "el-architecture", "name": "Processes and windows"},
+    {"id": "el-ipc", "name": "IPC and the preload bridge"},
+    {"id": "el-security", "name": "Security"},
+    {"id": "el-shipping", "name": "Packaging and updates"}
+  ],
+  "modules": [
+    {"id": "el-m1", "title": "How Electron works", "summary": "Processes and communication.",
+     "lessons": [
+       {"id": "el-architecture", "title": "Main and renderer processes", "file": "lessons/01-architecture.md", "minutes": 20, "skills": ["el-architecture"],
+        "objectives": ["Explain the main/renderer split", "Create windows with BrowserWindow", "Handle the app lifecycle"]},
+       {"id": "el-ipc", "title": "IPC and contextBridge", "file": "lessons/02-ipc.md", "minutes": 25, "skills": ["el-ipc"],
+        "objectives": ["Expose a narrow API with contextBridge", "Use invoke/handle for request-response IPC", "Validate messages in the main process"]}
+     ]},
+    {"id": "el-m2", "title": "Production", "summary": "Security and shipping.",
+     "lessons": [
+       {"id": "el-security", "title": "Security checklist", "file": "lessons/03-security.md", "minutes": 25, "skills": ["el-security"],
+        "objectives": ["Keep contextIsolation and sandbox on", "Avoid nodeIntegration and remote content risks", "Add a Content Security Policy"]},
+       {"id": "el-shipping", "title": "Packaging and auto-updates", "file": "lessons/04-shipping.md", "minutes": 20, "skills": ["el-shipping"],
+        "objectives": ["Package and sign apps", "Compare versions for updates", "Create a project with Electron Forge"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "el-fc-processes", "lesson": "el-architecture", "front": "Which process can use Node.js APIs like fs?", "back": "The main process (and the preload script). Renderers are web pages and should not have Node access."},
+    {"id": "el-fc-invoke", "lesson": "el-ipc", "front": "Request/response IPC pair?", "back": "Renderer: `ipcRenderer.invoke(channel, ...args)`; main: `ipcMain.handle(channel, handler)` returning a value or promise."},
+    {"id": "el-fc-isolation", "lesson": "el-security", "front": "Why keep contextIsolation enabled?", "back": "It runs the preload in a separate JavaScript world, so page scripts can't tamper with the bridge or reach Node APIs."}
+  ]
+}

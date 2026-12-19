@@ -1,0 +1,31 @@
+{
+  "id": "cpp-essentials", "technology": "cpp", "title": "C++ Essentials", "level": "intermediate", "status": "complete",
+  "summary": "Modern C++ for people who know a little C: the standard library, classes and RAII, smart pointers and templates — compiled for real with clang++ (C++20).",
+  "skills": [
+    {"id": "cpp-basics", "name": "C++ syntax and streams"},
+    {"id": "cpp-stl", "name": "STL containers and algorithms"},
+    {"id": "cpp-classes", "name": "Classes and RAII"},
+    {"id": "cpp-memory", "name": "Smart pointers, moves and templates"}
+  ],
+  "modules": [
+    {"id": "cpp-m1", "title": "From C to C++", "summary": "Streams, strings, references and the standard library.",
+     "lessons": [
+       {"id": "cpp-basics", "title": "Hello, modern C++", "file": "lessons/01-basics.md", "minutes": 20, "skills": ["cpp-basics"],
+        "objectives": ["Use iostream, std::string and auto", "Pass values by reference", "Loop with range-based for"]},
+       {"id": "cpp-stl", "title": "Containers and algorithms", "file": "lessons/02-stl.md", "minutes": 25, "skills": ["cpp-stl"],
+        "objectives": ["Store data in vector and map", "Sort and search with <algorithm>", "Write lambdas"]}
+     ]},
+    {"id": "cpp-m2", "title": "Objects and resources", "summary": "Classes, RAII, smart pointers and templates.",
+     "lessons": [
+       {"id": "cpp-classes", "title": "Classes and RAII", "file": "lessons/03-classes.md", "minutes": 25, "skills": ["cpp-classes"],
+        "objectives": ["Define classes with constructors and const methods", "Explain RAII and destructors"]},
+       {"id": "cpp-memory", "title": "Smart pointers, moves and templates", "file": "lessons/04-memory.md", "minutes": 30, "skills": ["cpp-memory"],
+        "objectives": ["Own heap objects with unique_ptr and shared_ptr", "Explain what std::move does", "Write a function template"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "cpp-fc-ref", "lesson": "cpp-basics", "front": "What does `const std::string& s` mean as a parameter?", "back": "A read-only reference: no copy is made and the function cannot modify the caller's string."},
+    {"id": "cpp-fc-raii", "lesson": "cpp-classes", "front": "RAII in one sentence?", "back": "Tie a resource's lifetime to an object: acquire it in the constructor, release it in the destructor."},
+    {"id": "cpp-fc-unique", "lesson": "cpp-memory", "front": "unique_ptr vs shared_ptr?", "back": "unique_ptr has exactly one owner (movable, not copyable); shared_ptr counts owners and frees the object when the last one goes away."}
+  ]
+}

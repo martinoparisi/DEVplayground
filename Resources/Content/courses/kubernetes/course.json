@@ -1,0 +1,32 @@
+{
+  "id": "kubernetes-essentials", "technology": "kubernetes", "title": "Kubernetes Essentials", "level": "advanced", "status": "complete",
+  "summary": "Run containers at scale with declarative manifests: pods and deployments, services and labels, configuration with ConfigMaps and Secrets, health probes and resources, ingress, autoscaling and rollouts. Manifests are validated by the built-in YAML checker; applying them needs a cluster (kind, minikube, k3d or a cloud) and kubectl.",
+  "skills": [
+    {"id": "k8s-basics", "name": "Cluster model and pods"},
+    {"id": "k8s-workloads", "name": "Deployments and services"},
+    {"id": "k8s-config", "name": "Configuration, probes and resources"},
+    {"id": "k8s-operations", "name": "Ingress, scaling and rollouts"}
+  ],
+  "modules": [
+    {"id": "k8s-m1", "title": "Running workloads", "summary": "Cluster, pods, deployments and services.",
+     "lessons": [
+       {"id": "k8s-basics", "title": "Clusters, pods and kubectl", "file": "lessons/01-basics.md", "minutes": 25, "skills": ["k8s-basics"],
+        "objectives": ["Explain desired state and the control loop", "Describe nodes, pods and namespaces", "Use kubectl to inspect resources"]},
+       {"id": "k8s-workloads", "title": "Deployments, labels and services", "file": "lessons/02-workloads.md", "minutes": 30, "skills": ["k8s-workloads"],
+        "objectives": ["Write a Deployment manifest", "Connect pods with labels and selectors", "Expose pods with a Service"]}
+     ]},
+    {"id": "k8s-m2", "title": "Production", "summary": "Config, health, traffic and scaling.",
+     "lessons": [
+       {"id": "k8s-config", "title": "ConfigMaps, Secrets, probes and resources", "file": "lessons/03-config.md", "minutes": 30, "skills": ["k8s-config"],
+        "objectives": ["Inject configuration and secrets", "Add readiness and liveness probes", "Set resource requests and limits"]},
+       {"id": "k8s-operations", "title": "Ingress, autoscaling and rollouts", "file": "lessons/04-operations.md", "minutes": 25, "skills": ["k8s-operations"],
+        "objectives": ["Route HTTP traffic with an Ingress", "Autoscale with an HPA", "Roll out and roll back deployments"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "k8s-fc-pod", "lesson": "k8s-basics", "front": "What is a pod?", "back": "The smallest deployable unit: one or more containers that share a network namespace (IP) and volumes, scheduled together on one node."},
+    {"id": "k8s-fc-selector", "lesson": "k8s-workloads", "front": "How does a Service find its pods?", "back": "Its `selector` matches pod labels; matching ready pods become its endpoints."},
+    {"id": "k8s-fc-readiness", "lesson": "k8s-config", "front": "Readiness vs liveness probe?", "back": "Readiness: may the pod receive traffic now? Liveness: is it stuck and should it be restarted?"},
+    {"id": "k8s-fc-rollback", "lesson": "k8s-operations", "front": "Undo a bad deployment rollout?", "back": "`kubectl rollout undo deployment/<name>`"}
+  ]
+}

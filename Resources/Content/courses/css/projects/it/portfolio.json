@@ -1,0 +1,7 @@
+{
+  "title": "Sito portfolio responsive",
+  "summary": "Costruisci da zero un portfolio personale: HTML semantico, una griglia responsive di progetti con proprietà personalizzate CSS, poi filtri in JavaScript e una modalità scura che viene ricordata.",
+  "objectives": ["Strutturare una pagina con HTML semantico", "Impaginare i contenuti in modo responsive con Grid e proprietà personalizzate", "Aggiungere miglioramenti progressivi con JavaScript"],
+  "requirements": ["Header con navigazione, main con le sezioni «about» e progetti, footer", "Schede dei progetti in una griglia: una colonna sui telefoni, tre sugli schermi larghi", "Colori del tema definiti una sola volta come variabili CSS", "Pulsanti di filtro per tag e un interruttore della modalità scura che sopravvive al ricaricamento"],
+  "review": ["I titoli formano uno schema logico (un solo h1)", "Nessun layout dipende da larghezze fisse in pixel", "I colori vengono dalle proprietà personalizzate", "La pagina è usabile anche senza JavaScript"]
+}

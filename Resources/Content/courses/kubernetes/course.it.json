@@ -1,0 +1,26 @@
+{
+  "title": "Kubernetes Essentials",
+  "summary": "Eseguire container su larga scala con manifest dichiarativi: pod e deployment, service ed etichette, configurazione con ConfigMap e Secret, probe di salute e risorse, ingress, autoscaling e rollout. I manifest vengono validati dal verificatore YAML integrato; applicarli richiede un cluster (kind, minikube, k3d o un cloud) e kubectl.",
+  "modules": {
+    "k8s-m1": {"title": "Eseguire i carichi di lavoro", "summary": "Cluster, pod, deployment e service."},
+    "k8s-m2": {"title": "Produzione", "summary": "Configurazione, salute, traffico e scalabilità."}
+  },
+  "lessons": {
+    "k8s-basics": {"title": "Cluster, pod e kubectl", "objectives": ["Spiegare lo stato desiderato e il ciclo di controllo", "Descrivere nodi, pod e namespace", "Usare kubectl per esaminare le risorse"]},
+    "k8s-workloads": {"title": "Deployment, etichette e service", "objectives": ["Scrivere un manifest di Deployment", "Collegare i pod con etichette e selettori", "Esporre i pod con un Service"]},
+    "k8s-config": {"title": "ConfigMap, Secret, probe e risorse", "objectives": ["Iniettare configurazione e segreti", "Aggiungere readiness e liveness probe", "Impostare request e limit delle risorse"]},
+    "k8s-operations": {"title": "Ingress, autoscaling e rollout", "objectives": ["Instradare il traffico HTTP con un Ingress", "Fare autoscaling con un HPA", "Distribuire e annullare i rollout dei deployment"]}
+  },
+  "skills": {
+    "k8s-basics": "Modello del cluster e pod",
+    "k8s-workloads": "Deployment e service",
+    "k8s-config": "Configurazione, probe e risorse",
+    "k8s-operations": "Ingress, scalabilità e rollout"
+  },
+  "flashcards": {
+    "k8s-fc-pod": {"front": "Che cos'è un pod?", "back": "La più piccola unità distribuibile: uno o più container che condividono un namespace di rete (IP) e i volumi, pianificati insieme su un nodo."},
+    "k8s-fc-selector": {"front": "Come trova i suoi pod un Service?", "back": "Il suo `selector` corrisponde alle etichette dei pod; i pod pronti che corrispondono diventano i suoi endpoint."},
+    "k8s-fc-readiness": {"front": "Readiness probe contro liveness probe?", "back": "Readiness: il pod può ricevere traffico adesso? Liveness: è bloccato e va riavviato?"},
+    "k8s-fc-rollback": {"front": "Annullare un rollout di deployment andato male?", "back": "`kubectl rollout undo deployment/<nome>`"}
+  }
+}

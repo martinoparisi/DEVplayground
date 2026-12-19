@@ -1,0 +1,29 @@
+{
+  "title": "Come ragionano i programmi",
+  "summary": "Le idee alla base di ogni linguaggio: istruzioni precise, stato che cambia, decisioni, ripetizione, scomposizione dei problemi e debug. Gli esempi girano in Python.",
+  "skills": {
+    "fun-algorithms": "Algoritmi e precisione",
+    "fun-state": "Stato e tracciamento",
+    "fun-flow": "Flusso di controllo",
+    "fun-decomposition": "Scomposizione",
+    "fun-debugging": "Debug"
+  },
+  "modules": {
+    "fun-m1": {"title": "Pensare come un computer", "summary": "Che cosa sono davvero le istruzioni e lo stato."},
+    "fun-m2": {"title": "Risolvere problemi", "summary": "Strategie che userai in ogni linguaggio."}
+  },
+  "lessons": {
+    "fun-algorithms": {"title": "Algoritmi e istruzioni precise", "objectives": ["Definire un algoritmo e le sue proprietà", "Trasformare un compito vago in passi non ambigui", "Spiegare cosa fanno interpreti e compilatori"]},
+    "fun-state": {"title": "Stato e tracciamento", "objectives": ["Descrivere lo stato di un programma come i valori attuali delle variabili", "Tracciare un programma con una tabella di traccia", "Prevedere l'output tracciando invece di indovinare"]},
+    "fun-flow": {"title": "Sequenza, selezione, ripetizione", "objectives": ["Riconoscere i tre mattoni del flusso di controllo", "Scrivere pseudocodice con decisioni e cicli", "Individuare le condizioni di terminazione dei cicli"]},
+    "fun-decomposition": {"title": "Scomporre i problemi", "objectives": ["Dividere un problema in sottoproblemi", "Progettare funzioni con ingressi e uscite chiari", "Testare i pezzi prima di combinarli"]},
+    "fun-debugging": {"title": "Debug sistematico", "objectives": ["Distinguere errori di sintassi, di runtime e logici", "Usare i messaggi di errore e le print per trovare i bug", "Restringere un bug dimezzando lo spazio di ricerca"]}
+  },
+  "flashcards": {
+    "fun-fc-algorithm": {"front": "Che cosa rende un elenco di passi un *algoritmo*?", "back": "Ogni passo è **non ambiguo**, i passi sono **ordinati** e il procedimento **termina** con un risultato."},
+    "fun-fc-state": {"front": "Che cos'è lo *stato* di un programma?", "back": "I valori attuali di tutte le sue variabili (più il punto in cui si trova l'esecuzione)."},
+    "fun-fc-flow": {"front": "I tre mattoni del flusso di controllo?", "back": "**Sequenza**, **selezione** (if/else) e **ripetizione** (cicli)."},
+    "fun-fc-decompose": {"front": "Che cosa deve avere una funzione ben progettata?", "back": "Un solo compito, ingressi chiari (parametri), un'uscita chiara (valore restituito) e nessuna dipendenza nascosta."},
+    "fun-fc-logic": {"front": "Quale tipo di errore non produce alcun messaggio?", "back": "Un **errore logico**: il programma gira ma fa la cosa sbagliata. Solo i test o un tracciamento attento lo rivelano."}
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "docker-essentials", "technology": "docker", "title": "Docker Essentials", "level": "intermediate", "status": "complete",
+  "summary": "Package and run software in containers: images and containers, writing efficient Dockerfiles, multi-stage builds and container security, and multi-service apps with Docker Compose. Dockerfiles and Compose files are checked by the built-in checker; building and running them needs Docker on your machine (the same Docker Dev Playground can use for Go, Rust, PHP and the database servers).",
+  "skills": [
+    {"id": "dk-basics", "name": "Images and containers"},
+    {"id": "dk-dockerfile", "name": "Dockerfiles"},
+    {"id": "dk-production", "name": "Multi-stage builds and security"},
+    {"id": "dk-compose", "name": "Docker Compose"}
+  ],
+  "modules": [
+    {"id": "dk-m1", "title": "Containers", "summary": "Concepts and Dockerfiles.",
+     "lessons": [
+       {"id": "dk-basics", "title": "Images, containers and the CLI", "file": "lessons/01-basics.md", "minutes": 20, "skills": ["dk-basics"],
+        "objectives": ["Explain images, containers and registries", "Run, inspect and remove containers", "Map ports and mount volumes"]},
+       {"id": "dk-dockerfile", "title": "Writing Dockerfiles", "file": "lessons/02-dockerfile.md", "minutes": 25, "skills": ["dk-dockerfile"],
+        "objectives": ["Use FROM, WORKDIR, COPY, RUN, CMD", "Order instructions for layer caching", "Use .dockerignore"]}
+     ]},
+    {"id": "dk-m2", "title": "Production", "summary": "Smaller, safer images and multi-service apps.",
+     "lessons": [
+       {"id": "dk-production", "title": "Multi-stage builds and security", "file": "lessons/03-production.md", "minutes": 25, "skills": ["dk-production"],
+        "objectives": ["Separate build and runtime stages", "Run as a non-root user", "Keep secrets out of images"]},
+       {"id": "dk-compose", "title": "Docker Compose", "file": "lessons/04-compose.md", "minutes": 25, "skills": ["dk-compose"],
+        "objectives": ["Describe services, ports, volumes and environment", "Use health checks and depends_on", "Run a stack with docker compose"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "dk-fc-image", "lesson": "dk-basics", "front": "Image vs container?", "back": "An image is a read-only template (layers + config); a container is a running (or stopped) instance of it with its own writable layer."},
+    {"id": "dk-fc-cache", "lesson": "dk-dockerfile", "front": "Why COPY package.json and install before copying the source?", "back": "Dependency layers stay cached until package.json changes, so code edits don't reinstall everything."},
+    {"id": "dk-fc-multistage", "lesson": "dk-production", "front": "Benefit of multi-stage builds?", "back": "Build tools stay in the build stage; the final image contains only what's needed to run — smaller and safer."},
+    {"id": "dk-fc-compose", "lesson": "dk-compose", "front": "Start a Compose stack in the background?", "back": "`docker compose up -d` (and `docker compose down` to stop and remove it)."}
+  ]
+}

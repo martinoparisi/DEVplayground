@@ -1,0 +1,1797 @@
+{
+ "fundamentals": {
+  "name": "Fondamenti di programmazione",
+  "summary": "Come funzionano i programmi, prima di qualsiasi linguaggio: istruzioni, stato, decisioni, ripetizione, scomposizione e debug. Gli esempi usano Python perché si legge quasi come pseudocodice.",
+  "objectives": [
+   "Spiegare cosa sono un programma, un interprete e un compilatore",
+   "Tracciare come cambia lo stato riga per riga",
+   "Scomporre un problema in passi piccoli e testabili",
+   "Leggere i messaggi di errore invece di tirare a indovinare"
+  ],
+  "completionCriteria": [
+   "Tracciare a mano un breve programma e prevederne l'output",
+   "Scrivere un programma che legge input, decide e ripete",
+   "Trovare un bug usando il messaggio di errore e le print"
+  ],
+  "outline": [
+   {
+    "title": "Che cos'è programmare",
+    "topics": [
+     "Algorithms",
+     "Source code",
+     "Interpreters vs compilers"
+    ]
+   },
+   {
+    "title": "Stato e flusso",
+    "topics": [
+     "Variables",
+     "Sequence",
+     "Branches",
+     "Loops"
+    ]
+   },
+   {
+    "title": "Risolvere problemi",
+    "topics": [
+     "Decomposition",
+     "Functions",
+     "Testing ideas small"
+    ]
+   },
+   {
+    "title": "Debug",
+    "topics": [
+     "Reading errors",
+     "Tracing",
+     "Rubber duck"
+    ]
+   }
+  ]
+ },
+ "python": {
+  "summary": "Un linguaggio di uso generale noto per la sintassi leggibile e un ecosistema enorme: automazione, back end web, analisi dei dati e machine learning.",
+  "objectives": [
+   "Scrivere Python idiomatico usando le sue strutture dati principali",
+   "Strutturare i programmi con funzioni, moduli e classi",
+   "Gestire errori e file in modo robusto",
+   "Usare iteratori, generatori e comprehension",
+   "Testare il codice e gestire le dipendenze con gli ambienti virtuali"
+  ],
+  "completionCriteria": [
+   "Risolvere tutti gli esercizi di Python: le basi",
+   "Costruire i progetti guidati Python",
+   "Spiegare la differenza tra liste, tuple, dizionari e set e quando usarli"
+  ],
+  "outline": [
+   {
+    "title": "Le basi (corso disponibile)",
+    "topics": [
+     "Variables & types",
+     "Operators",
+     "I/O",
+     "Conditionals",
+     "Loops",
+     "Functions",
+     "Collections",
+     "Strings",
+     "Errors",
+     "Modules",
+     "Files"
+    ]
+   },
+   {
+    "title": "Livello intermedio (corso disponibile)",
+    "topics": [
+     "Iterators & generators",
+     "Decorators",
+     "Type hints",
+     "Dataclasses",
+     "Dunder methods",
+     "collections",
+     "pathlib & JSON",
+     "Context managers",
+     "Custom exceptions",
+     "unittest"
+    ]
+   },
+   {
+    "title": "Lavorare da sviluppatore",
+    "topics": [
+     "Virtual environments",
+     "pip & packages",
+     "pytest"
+    ]
+   },
+   {
+    "title": "Oltre le basi",
+    "topics": [
+     "HTTP APIs with requests",
+     "asyncio",
+     "Concurrency",
+     "Packaging"
+    ]
+   }
+  ]
+ },
+ "javascript": {
+  "summary": "Il linguaggio del browser, usato anche sui server con Node.js. Dinamico, guidato dagli eventi e asincrono per natura.",
+  "objectives": [
+   "Usare correttamente valori, tipi, ambito e closure",
+   "Manipolare array e oggetti con scioltezza",
+   "Scrivere codice asincrono con promise e async/await",
+   "Aggiornare le pagine web tramite DOM ed eventi"
+  ],
+  "completionCriteria": [
+   "Superare tutti gli esercizi di JavaScript Essentials",
+   "Spiegare l'event loop e perché await non blocca",
+   "Costruire da zero il template dell'app to-do"
+  ],
+  "outline": [
+   {
+    "title": "Essentials (corso disponibile)",
+    "topics": [
+     "Variables",
+     "Types",
+     "Operators",
+     "Functions",
+     "Scope",
+     "Arrays",
+     "Objects",
+     "Async/await",
+     "Errors",
+     "Classes",
+     "Closures"
+    ]
+   },
+   {
+    "title": "Livello intermedio (corso disponibile)",
+    "topics": [
+     "Destructuring",
+     "Map & Set",
+     "Higher-order functions",
+     "Private fields",
+     "this",
+     "Event loop",
+     "Promise combinators",
+     "Async iteration",
+     "Custom errors"
+    ]
+   },
+   {
+    "title": "JavaScript nel browser",
+    "topics": [
+     "DOM",
+     "Events",
+     "Forms",
+     "fetch",
+     "Storage"
+    ]
+   },
+   {
+    "title": "Moduli e strumenti",
+    "topics": [
+     "ES modules",
+     "npm",
+     "Bundlers",
+     "Linting"
+    ]
+   },
+   {
+    "title": "Avanzato",
+    "topics": [
+     "Prototypes",
+     "Iterators & generators",
+     "Proxies",
+     "Performance"
+    ]
+   }
+  ]
+ },
+ "typescript": {
+  "summary": "JavaScript con un sistema di tipi statico. I tipi trovano gli errori prima che il codice venga eseguito e documentano le intenzioni per editor e colleghi.",
+  "objectives": [
+   "Annotare funzioni e dati con tipi precisi",
+   "Modellare i dati con interfacce, union e generici",
+   "Restringere i tipi in modo sicuro",
+   "Usare gli utility type per derivare nuovi tipi"
+  ],
+  "completionCriteria": [
+   "Completare TypeScript Foundations",
+   "Tipizzare una risposta API con union e narrowing",
+   "Scrivere una funzione generica"
+  ],
+  "outline": [
+   {
+    "title": "Le basi (corso disponibile)",
+    "topics": [
+     "Types & inference",
+     "Interfaces & aliases",
+     "Functions",
+     "Unions & narrowing",
+     "Generics",
+     "Enums & literal types",
+     "Utility types"
+    ]
+   },
+   {
+    "title": "Applicazioni type-safe",
+    "topics": [
+     "Modules",
+     "Typing APIs",
+     "Runtime validation",
+     "tsconfig"
+    ]
+   },
+   {
+    "title": "Tipi avanzati",
+    "topics": [
+     "Conditional types",
+     "Mapped types",
+     "Template literal types"
+    ]
+   }
+  ]
+ },
+ "c": {
+  "summary": "Un linguaggio di sistema piccolo e veloce che espone direttamente la memoria. È alla base dei sistemi operativi, dei dispositivi embedded e dei runtime di altri linguaggi.",
+  "objectives": [
+   "Compilare ed eseguire programmi C e leggere gli errori del compilatore",
+   "Usare puntatori, array e stringhe in sicurezza",
+   "Gestire la memoria con malloc e free",
+   "Organizzare il codice in header e file sorgente"
+  ],
+  "completionCriteria": [
+   "Implementare un array dinamico con malloc/realloc/free",
+   "Spiegare un segmentation fault a partire dalla causa",
+   "Costruire una piccola CLI che interpreta l'input"
+  ],
+  "outline": [
+   {
+    "title": "Introduzione (corso disponibile)",
+    "topics": [
+     "Compilation",
+     "main and printf",
+     "Types",
+     "Control flow"
+    ]
+   },
+   {
+    "title": "Funzioni e array",
+    "topics": [
+     "Prototypes",
+     "Arrays",
+     "Strings as char arrays"
+    ]
+   },
+   {
+    "title": "Puntatori",
+    "topics": [
+     "Addresses",
+     "Pointer arithmetic",
+     "Passing by pointer"
+    ]
+   },
+   {
+    "title": "Memoria",
+    "topics": [
+     "Stack vs heap",
+     "malloc/free",
+     "Valgrind & sanitizers"
+    ]
+   },
+   {
+    "title": "Struct e file",
+    "topics": [
+     "struct",
+     "File I/O",
+     "Headers & multiple files"
+    ]
+   }
+  ]
+ },
+ "cpp": {
+  "summary": "Il successore ad alte prestazioni del C, con classi, template e una ricca libreria standard. Si usa per giochi, browser, sistemi di trading e strumenti.",
+  "objectives": [
+   "Usare i contenitori e gli algoritmi della STL",
+   "Gestire le risorse con RAII e smart pointer",
+   "Scrivere classi con semantica di copia/spostamento corretta",
+   "Usare i template per il codice generico"
+  ],
+  "completionCriteria": [
+   "Sostituire la gestione manuale della memoria con RAII",
+   "Usare con scioltezza std::vector, std::map e gli algoritmi"
+  ],
+  "outline": [
+   {
+    "title": "Dal C al C++",
+    "topics": [
+     "iostream",
+     "References",
+     "std::string",
+     "std::vector"
+    ]
+   },
+   {
+    "title": "Classi",
+    "topics": [
+     "Constructors",
+     "RAII",
+     "Rule of zero/three/five"
+    ]
+   },
+   {
+    "title": "STL",
+    "topics": [
+     "Containers",
+     "Iterators",
+     "Algorithms",
+     "Lambdas"
+    ]
+   },
+   {
+    "title": "C++ generico e moderno",
+    "topics": [
+     "Templates",
+     "Smart pointers",
+     "Move semantics",
+     "C++20 features"
+    ]
+   }
+  ]
+ },
+ "rust": {
+  "summary": "Un linguaggio di sistema che garantisce la sicurezza della memoria senza garbage collector, grazie a ownership e borrowing controllati in compilazione.",
+  "objectives": [
+   "Capire ownership, borrowing e lifetime",
+   "Modellare i dati con enum e pattern matching",
+   "Gestire gli errori con Result",
+   "Costruire strumenti da riga di comando con Cargo"
+  ],
+  "completionCriteria": [
+   "Spiegare perché si verifica un errore del borrow checker e correggerlo",
+   "Costruire un'utility da riga di comando con Cargo"
+  ],
+  "outline": [
+   {
+    "title": "Basi",
+    "topics": [
+     "Variables & mutability",
+     "Functions",
+     "Control flow"
+    ]
+   },
+   {
+    "title": "Ownership",
+    "topics": [
+     "Moves",
+     "Borrowing",
+     "Slices",
+     "Lifetimes"
+    ]
+   },
+   {
+    "title": "Dati",
+    "topics": [
+     "Structs",
+     "Enums",
+     "match",
+     "Option & Result"
+    ]
+   },
+   {
+    "title": "Progetti",
+    "topics": [
+     "Cargo",
+     "CLI utility",
+     "File parser",
+     "HTTP server basics"
+    ]
+   }
+  ]
+ },
+ "kotlin": {
+  "summary": "Un linguaggio per la JVM conciso e sicuro rispetto ai null, il linguaggio principale per lo sviluppo Android.",
+  "objectives": [
+   "Usare la null safety e le data class",
+   "Scrivere codice funzionale con collezioni e lambda",
+   "Usare le coroutine per la concorrenza"
+  ],
+  "completionCriteria": [
+   "Scrivere Kotlin idiomatico con data class e null safety"
+  ],
+  "outline": [
+   {
+    "title": "Basi",
+    "topics": [
+     "val/var",
+     "Functions",
+     "Null safety",
+     "when"
+    ]
+   },
+   {
+    "title": "Classi",
+    "topics": [
+     "Data classes",
+     "Sealed classes",
+     "Extensions"
+    ]
+   },
+   {
+    "title": "Kotlin funzionale",
+    "topics": [
+     "Collections",
+     "Lambdas",
+     "Sequences"
+    ]
+   },
+   {
+    "title": "Coroutine",
+    "topics": [
+     "suspend",
+     "Scopes",
+     "Flows"
+    ]
+   }
+  ]
+ },
+ "go": {
+  "summary": "Un linguaggio compilato e semplice di Google, pensato per i servizi di rete, con build veloci e concorrenza integrata (goroutine e channel).",
+  "objectives": [
+   "Scrivere Go con struct, interfacce ed errori come valori",
+   "Usare goroutine e channel in sicurezza",
+   "Costruire un servizio HTTP con la libreria standard"
+  ],
+  "completionCriteria": [
+   "Costruire un pool di worker concorrenti",
+   "Servire JSON via HTTP"
+  ],
+  "outline": [
+   {
+    "title": "Basi",
+    "topics": [
+     "Packages",
+     "Types",
+     "Slices & maps",
+     "Functions"
+    ]
+   },
+   {
+    "title": "Tipi",
+    "topics": [
+     "Structs",
+     "Methods",
+     "Interfaces",
+     "Errors"
+    ]
+   },
+   {
+    "title": "Concorrenza",
+    "topics": [
+     "Goroutines",
+     "Channels",
+     "select",
+     "sync"
+    ]
+   },
+   {
+    "title": "Servizi",
+    "topics": [
+     "net/http",
+     "JSON",
+     "Testing"
+    ]
+   }
+  ]
+ },
+ "java": {
+  "summary": "Un linguaggio a oggetti con tipi statici che gira sulla JVM. Molto usato nei back end aziendali, su Android e nella didattica.",
+  "objectives": [
+   "Progettare programmi con classi, interfacce e record",
+   "Usare collezioni e stream",
+   "Gestire le eccezioni",
+   "Costruire una REST API con Spring Boot"
+  ],
+  "completionCriteria": [
+   "Modellare un dominio con classi e interfacce",
+   "Elaborare dati con gli stream"
+  ],
+  "outline": [
+   {
+    "title": "Introduzione (corso disponibile)",
+    "topics": [
+     "main",
+     "Types",
+     "Control flow",
+     "Methods"
+    ]
+   },
+   {
+    "title": "Java a oggetti",
+    "topics": [
+     "Classes",
+     "Encapsulation",
+     "Interfaces",
+     "Records"
+    ]
+   },
+   {
+    "title": "Collezioni",
+    "topics": [
+     "List/Map/Set",
+     "Generics",
+     "Streams"
+    ]
+   },
+   {
+    "title": "Programmi robusti",
+    "topics": [
+     "Exceptions",
+     "Files",
+     "Testing with JUnit"
+    ]
+   }
+  ]
+ },
+ "swift": {
+  "summary": "Il linguaggio moderno, sicuro e veloce di Apple per app macOS, iOS e server — con optional, tipi valore e concorrenza strutturata.",
+  "objectives": [
+   "Usare con sicurezza optional e tipi valore",
+   "Modellare i dati con struct, enum e protocolli",
+   "Scrivere codice asincrono con async/await e actor"
+  ],
+  "completionCriteria": [
+   "Spiegare gli optional e scartarli in sicurezza",
+   "Costruire una piccola app macOS con SwiftUI"
+  ],
+  "outline": [
+   {
+    "title": "Introduzione (corso disponibile)",
+    "topics": [
+     "let/var",
+     "Types",
+     "Optionals",
+     "Control flow"
+    ]
+   },
+   {
+    "title": "Tipi",
+    "topics": [
+     "Structs vs classes",
+     "Enums",
+     "Protocols",
+     "Generics"
+    ]
+   },
+   {
+    "title": "Swift funzionale",
+    "topics": [
+     "Closures",
+     "map/filter/reduce",
+     "Error handling"
+    ]
+   },
+   {
+    "title": "Concorrenza",
+    "topics": [
+     "async/await",
+     "Tasks",
+     "Actors",
+     "Sendable"
+    ]
+   }
+  ]
+ },
+ "php": {
+  "summary": "Un linguaggio di scripting lato server che fa girare una grande parte del web, comprese le applicazioni WordPress e Laravel.",
+  "objectives": [
+   "Scrivere script PHP con array e funzioni",
+   "Gestire i form in sicurezza",
+   "Interrogare un database con PDO e prepared statement"
+  ],
+  "completionCriteria": [
+   "Costruire un gestore di form che valida ed esegue l'escape dell'input"
+  ],
+  "outline": [
+   {
+    "title": "Basi",
+    "topics": [
+     "Syntax",
+     "Arrays",
+     "Functions",
+     "Strings"
+    ]
+   },
+   {
+    "title": "Web",
+    "topics": [
+     "Requests",
+     "Forms",
+     "Sessions",
+     "Escaping output"
+    ]
+   },
+   {
+    "title": "Dati",
+    "topics": [
+     "PDO",
+     "Prepared statements",
+     "MVC basics"
+    ]
+   }
+  ]
+ },
+ "bash": {
+  "summary": "La shell da riga di comando e il linguaggio di scripting usati per automatizzare le attività su macOS e Linux.",
+  "objectives": [
+   "Muoversi tra i file e manipolarli dal terminale",
+   "Combinare comandi con pipe e redirezione",
+   "Scrivere script con variabili, condizioni e cicli"
+  ],
+  "completionCriteria": [
+   "Scrivere uno script che elabora file in sicurezza usando correttamente le virgolette",
+   "Usare le pipe per rispondere a una domanda su un file di testo"
+  ],
+  "outline": [
+   {
+    "title": "Introduzione (corso disponibile)",
+    "topics": [
+     "echo",
+     "Variables",
+     "Quoting",
+     "Exit codes"
+    ]
+   },
+   {
+    "title": "File e testo",
+    "topics": [
+     "ls/cd/cp/mv",
+     "grep",
+     "sed/awk",
+     "Pipes"
+    ]
+   },
+   {
+    "title": "Scripting",
+    "topics": [
+     "if/for/while",
+     "Functions",
+     "Arguments",
+     "set -euo pipefail"
+    ]
+   }
+  ]
+ },
+ "assembly": {
+  "summary": "La forma leggibile delle istruzioni macchina. Impararlo spiega i registri, lo stack e cosa producono davvero i compilatori. Le lezioni sono per AArch64 (Apple Silicon).",
+  "objectives": [
+   "Leggere registri, load/store e salti",
+   "Capire lo stack delle chiamate e la convenzione di chiamata",
+   "Confrontare l'output del compilatore con il codice sorgente"
+  ],
+  "completionCriteria": [
+   "Scrivere in assembly una funzione chiamata dal C"
+  ],
+  "outline": [
+   {
+    "title": "Modello della macchina",
+    "topics": [
+     "Registers",
+     "Memory",
+     "Instructions"
+    ]
+   },
+   {
+    "title": "Flusso di controllo",
+    "topics": [
+     "Compare & branch",
+     "Loops"
+    ]
+   },
+   {
+    "title": "Funzioni",
+    "topics": [
+     "Calling convention",
+     "Stack frames",
+     "Calling printf"
+    ]
+   }
+  ]
+ },
+ "html": {
+  "summary": "Il linguaggio di markup che struttura ogni pagina web: titoli, testo, link, immagini, form e la semantica che rende le pagine accessibili.",
+  "objectives": [
+   "Scrivere un documento HTML5 valido",
+   "Scegliere elementi semantici invece di div generici",
+   "Costruire form e tabelle accessibili",
+   "Aggiungere metadati per browser e motori di ricerca"
+  ],
+  "completionCriteria": [
+   "Completare HTML Essentials",
+   "Strutturare una pagina portfolio usando solo elementi semantici"
+  ],
+  "outline": [
+   {
+    "title": "Essentials (corso disponibile)",
+    "topics": [
+     "Document structure",
+     "Text & headings",
+     "Links & images",
+     "Lists & tables",
+     "Forms",
+     "Semantics & accessibility",
+     "Metadata & SEO"
+    ]
+   },
+   {
+    "title": "HTML moderno",
+    "topics": [
+     "dialog",
+     "details/summary",
+     "picture & responsive images",
+     "Web components"
+    ]
+   }
+  ]
+ },
+ "css": {
+  "summary": "Il linguaggio di stile del web: selettori, cascata, box model, layout con Flexbox e Grid, design responsive e animazioni.",
+  "objectives": [
+   "Prevedere quale regola vince usando specificità e cascata",
+   "Dimensionare gli elementi con il box model",
+   "Impaginare con Flexbox e Grid",
+   "Rendere i layout responsive con le media query"
+  ],
+  "completionCriteria": [
+   "Completare CSS Essentials",
+   "Costruire in modo responsive il layout della landing page senza framework"
+  ],
+  "outline": [
+   {
+    "title": "Essentials (corso disponibile)",
+    "topics": [
+     "Selectors",
+     "Cascade & specificity",
+     "Box model",
+     "Units & colors",
+     "Typography",
+     "Flexbox",
+     "Grid",
+     "Responsive design",
+     "Custom properties",
+     "Transitions"
+    ]
+   },
+   {
+    "title": "CSS moderno",
+    "topics": [
+     "Container queries",
+     ":has()",
+     "Nesting",
+     "Layers"
+    ]
+   },
+   {
+    "title": "Movimento e accessibilità",
+    "topics": [
+     "Animations",
+     "prefers-reduced-motion",
+     "Focus styles",
+     "Contrast"
+    ]
+   }
+  ]
+ },
+ "react": {
+  "summary": "Una libreria JavaScript per costruire interfacce utente con componenti che si ridisegnano quando cambia il loro stato.",
+  "objectives": [
+   "Costruire componenti con props e stato",
+   "Gestire eventi e form",
+   "Caricare dati con gli effect",
+   "Sollevare lo stato e comporre componenti"
+  ],
+  "completionCriteria": [
+   "Ricostruire l'app to-do con componenti e stato"
+  ],
+  "outline": [
+   {
+    "title": "Componenti",
+    "topics": [
+     "JSX",
+     "Props",
+     "Composition"
+    ]
+   },
+   {
+    "title": "Stato",
+    "topics": [
+     "useState",
+     "Events",
+     "Forms",
+     "Lifting state"
+    ]
+   },
+   {
+    "title": "Effect e dati",
+    "topics": [
+     "useEffect",
+     "Fetching",
+     "Custom hooks"
+    ]
+   },
+   {
+    "title": "App",
+    "topics": [
+     "Routing",
+     "Context",
+     "Performance"
+    ]
+   }
+  ]
+ },
+ "tailwind": {
+  "summary": "Un framework CSS utility-first: dai stile agli elementi componendo piccole classi direttamente nel markup.",
+  "objectives": [
+   "Comporre layout con le classi di utilità",
+   "Usare le varianti responsive e di stato",
+   "Personalizzare il tema"
+  ],
+  "completionCriteria": [
+   "Ricreare la landing page usando solo utility"
+  ],
+  "outline": [
+   {
+    "title": "Utility",
+    "topics": [
+     "Spacing",
+     "Typography",
+     "Colors",
+     "Flex & Grid"
+    ]
+   },
+   {
+    "title": "Varianti",
+    "topics": [
+     "Responsive",
+     "Hover/focus",
+     "Dark mode"
+    ]
+   },
+   {
+    "title": "Personalizzazione",
+    "topics": [
+     "Theme",
+     "Components",
+     "@apply trade-offs"
+    ]
+   }
+  ]
+ },
+ "nextjs": {
+  "summary": "Un framework React per app web full-stack con routing basato sui file, server component e caricamento dati integrato.",
+  "objectives": [
+   "Creare route e layout con l'App Router",
+   "Scegliere tra server component e client component",
+   "Leggere e modificare dati con le server action"
+  ],
+  "completionCriteria": [
+   "Pubblicare una piccola app full-stack"
+  ],
+  "outline": [
+   {
+    "title": "Routing",
+    "topics": [
+     "App Router",
+     "Layouts",
+     "Dynamic routes"
+    ]
+   },
+   {
+    "title": "Rendering",
+    "topics": [
+     "Server components",
+     "Client components",
+     "Streaming"
+    ]
+   },
+   {
+    "title": "Dati",
+    "topics": [
+     "Fetching",
+     "Server actions",
+     "Caching"
+    ]
+   }
+  ]
+ },
+ "angular": {
+  "summary": "Un framework front-end completo di Google con componenti, dependency injection, routing e form integrati, scritto in TypeScript.",
+  "objectives": [
+   "Costruire componenti e template",
+   "Usare servizi e dependency injection",
+   "Gestire form e routing",
+   "Usare i signal per lo stato reattivo"
+  ],
+  "completionCriteria": [
+   "Costruire un'app CRUD con routing e form"
+  ],
+  "outline": [
+   {
+    "title": "Componenti",
+    "topics": [
+     "Templates",
+     "Bindings",
+     "Control flow"
+    ]
+   },
+   {
+    "title": "Architettura",
+    "topics": [
+     "Services",
+     "DI",
+     "Routing"
+    ]
+   },
+   {
+    "title": "Dati e stato",
+    "topics": [
+     "HttpClient",
+     "Signals",
+     "Forms"
+    ]
+   }
+  ]
+ },
+ "astro": {
+  "summary": "Un framework web orientato ai contenuti che di default non invia JavaScript e aggiunge interattività solo dove serve (isole).",
+  "objectives": [
+   "Costruire pagine e layout con i componenti .astro",
+   "Usare le content collection",
+   "Aggiungere isole interattive"
+  ],
+  "completionCriteria": [
+   "Pubblicare un blog con le content collection"
+  ],
+  "outline": [
+   {
+    "title": "Basi",
+    "topics": [
+     "Components",
+     "Pages",
+     "Layouts"
+    ]
+   },
+   {
+    "title": "Contenuti",
+    "topics": [
+     "Markdown",
+     "Collections"
+    ]
+   },
+   {
+    "title": "Isole",
+    "topics": [
+     "client: directives",
+     "Framework components"
+    ]
+   }
+  ]
+ },
+ "nodejs": {
+  "summary": "Un runtime JavaScript fuori dal browser, usato per server, strumenti da riga di comando e strumenti di build.",
+  "objectives": [
+   "Usare moduli, npm e l'API del file system",
+   "Costruire un server HTTP",
+   "Gestire I/O asincrono e stream"
+  ],
+  "completionCriteria": [
+   "Costruire una REST API JSON senza framework"
+  ],
+  "outline": [
+   {
+    "title": "Runtime",
+    "topics": [
+     "Modules",
+     "process",
+     "Event loop"
+    ]
+   },
+   {
+    "title": "I/O",
+    "topics": [
+     "fs/promises",
+     "Streams",
+     "Paths"
+    ]
+   },
+   {
+    "title": "Server",
+    "topics": [
+     "http module",
+     "Routing",
+     "Express basics"
+    ]
+   },
+   {
+    "title": "Strumenti",
+    "topics": [
+     "npm scripts",
+     "Testing",
+     "Environment variables"
+    ]
+   }
+  ]
+ },
+ "spring-boot": {
+  "summary": "Il framework Java più diffuso per costruire REST API e servizi pronti per la produzione, con impostazioni predefinite sensate.",
+  "objectives": [
+   "Creare controller REST",
+   "Persistere i dati con Spring Data JPA",
+   "Validare l'input e gestire gli errori",
+   "Testare con Spring Boot Test"
+  ],
+  "completionCriteria": [
+   "Costruire una REST API CRUD su PostgreSQL"
+  ],
+  "outline": [
+   {
+    "title": "Basi",
+    "topics": [
+     "Starters",
+     "Dependency injection",
+     "Configuration"
+    ]
+   },
+   {
+    "title": "Web",
+    "topics": [
+     "Controllers",
+     "DTOs",
+     "Validation",
+     "Error handling"
+    ]
+   },
+   {
+    "title": "Dati",
+    "topics": [
+     "JPA entities",
+     "Repositories",
+     "Migrations"
+    ]
+   }
+  ]
+ },
+ "swiftui": {
+  "summary": "Il framework dichiarativo di Apple per costruire app native su macOS, iOS e le altre piattaforme Apple.",
+  "objectives": [
+   "Comporre viste e modificatori",
+   "Gestire lo stato con @State, @Binding e @Observable",
+   "Costruire navigazione e liste",
+   "Rendere persistenti i dati"
+  ],
+  "completionCriteria": [
+   "Costruire un'app macOS nativa con navigazione e persistenza"
+  ],
+  "outline": [
+   {
+    "title": "Viste",
+    "topics": [
+     "Stacks",
+     "Modifiers",
+     "Lists"
+    ]
+   },
+   {
+    "title": "Stato",
+    "topics": [
+     "@State",
+     "@Binding",
+     "@Observable",
+     "Environment"
+    ]
+   },
+   {
+    "title": "App",
+    "topics": [
+     "Navigation",
+     "SwiftData",
+     "Networking"
+    ]
+   }
+  ]
+ },
+ "react-native": {
+  "summary": "Costruisci app native per iOS e Android con React e JavaScript/TypeScript.",
+  "objectives": [
+   "Costruire schermate con i componenti di base",
+   "Navigare tra le schermate",
+   "Usare le API del dispositivo con Expo"
+  ],
+  "completionCriteria": [
+   "Portare una piccola app su un simulatore"
+  ],
+  "outline": [
+   {
+    "title": "Basi",
+    "topics": [
+     "Core components",
+     "StyleSheet",
+     "Flexbox on mobile"
+    ]
+   },
+   {
+    "title": "App",
+    "topics": [
+     "Navigation",
+     "State",
+     "Storage"
+    ]
+   },
+   {
+    "title": "Nativo",
+    "topics": [
+     "Expo modules",
+     "Permissions",
+     "Builds"
+    ]
+   }
+  ]
+ },
+ "electron": {
+  "summary": "Costruisci app desktop multipiattaforma con le tecnologie web, un renderer Chromium e un processo principale Node.js.",
+  "objectives": [
+   "Capire la differenza tra processo principale e renderer",
+   "Comunicare in sicurezza via IPC",
+   "Impacchettare un'app"
+  ],
+  "completionCriteria": [
+   "Costruire un'app di note con IPC sicuro"
+  ],
+  "outline": [
+   {
+    "title": "Architettura",
+    "topics": [
+     "Processes",
+     "Preload scripts",
+     "Context isolation"
+    ]
+   },
+   {
+    "title": "Funzionalità",
+    "topics": [
+     "Menus",
+     "Dialogs",
+     "File system"
+    ]
+   },
+   {
+    "title": "Distribuzione",
+    "topics": [
+     "Packaging",
+     "Code signing",
+     "Auto-update"
+    ]
+   }
+  ]
+ },
+ "sql": {
+  "summary": "Il linguaggio per interrogare e modificare i database relazionali: tabelle, righe, join, aggregazioni e vincoli. La pratica gira su un motore SQLite integrato.",
+  "objectives": [
+   "Interrogare i dati con SELECT, WHERE e ORDER BY",
+   "Aggregare con GROUP BY e HAVING",
+   "Combinare tabelle con le JOIN",
+   "Progettare tabelle con chiavi e vincoli",
+   "Modificare i dati in sicurezza"
+  ],
+  "completionCriteria": [
+   "Completare SQL Foundations",
+   "Rispondere a domande di business sul dataset del negozio con join e aggregazioni"
+  ],
+  "outline": [
+   {
+    "title": "Le basi (corso disponibile)",
+    "topics": [
+     "SELECT",
+     "Filtering",
+     "Sorting",
+     "Aggregates",
+     "GROUP BY",
+     "JOIN",
+     "Table design",
+     "INSERT/UPDATE/DELETE",
+     "Subqueries",
+     "Indexes"
+    ]
+   },
+   {
+    "title": "Livello intermedio (corso disponibile)",
+    "topics": [
+     "CASE & NULL",
+     "Window functions",
+     "Recursive CTEs",
+     "EXISTS & set operations",
+     "Dates & text",
+     "Views & upserts",
+     "Constraints & triggers"
+    ]
+   }
+  ]
+ },
+ "postgresql": {
+  "summary": "Un potente database relazionale open source con tipi ricchi (JSONB, array), estensioni e grande aderenza agli standard.",
+  "objectives": [
+   "Usare tipi e funzioni specifici di PostgreSQL",
+   "Gestire ruoli, schemi e migrazioni",
+   "Leggere i piani di EXPLAIN"
+  ],
+  "completionCriteria": [
+   "Progettare e indicizzare uno schema per un'app reale"
+  ],
+  "outline": [
+   {
+    "title": "Installazione",
+    "topics": [
+     "psql",
+     "Docker container",
+     "Roles"
+    ]
+   },
+   {
+    "title": "Funzionalità",
+    "topics": [
+     "JSONB",
+     "Arrays",
+     "CTEs",
+     "Window functions"
+    ]
+   },
+   {
+    "title": "Prestazioni",
+    "topics": [
+     "Indexes",
+     "EXPLAIN ANALYZE",
+     "VACUUM"
+    ]
+   }
+  ]
+ },
+ "mysql": {
+  "summary": "Un database relazionale open source molto diffuso, comune negli hosting web e negli stack LAMP.",
+  "objectives": [
+   "Conoscere le differenze del dialetto MySQL",
+   "Usare transazioni e indici InnoDB",
+   "Amministrare utenti e backup"
+  ],
+  "completionCriteria": [
+   "Portare su MySQL le query di SQL Foundations"
+  ],
+  "outline": [
+   {
+    "title": "Installazione",
+    "topics": [
+     "mysql client",
+     "Docker container",
+     "Users"
+    ]
+   },
+   {
+    "title": "Dialetto",
+    "topics": [
+     "Types",
+     "AUTO_INCREMENT",
+     "LIMIT",
+     "Functions"
+    ]
+   },
+   {
+    "title": "Gestione",
+    "topics": [
+     "InnoDB",
+     "Indexes",
+     "Backups"
+    ]
+   }
+  ]
+ },
+ "numpy": {
+  "summary": "Le fondamenta del Python scientifico: array n-dimensionali veloci, matematica vettorializzata e broadcasting.",
+  "objectives": [
+   "Creare e rimodellare array",
+   "Sostituire i cicli con operazioni vettorializzate",
+   "Usare il broadcasting e l'indicizzazione booleana"
+  ],
+  "completionCriteria": [
+   "Calcolare statistiche su un dataset senza cicli Python"
+  ],
+  "outline": [
+   {
+    "title": "Array",
+    "topics": [
+     "Creation",
+     "dtype",
+     "Shape & reshape"
+    ]
+   },
+   {
+    "title": "Calcolo",
+    "topics": [
+     "Vectorization",
+     "Broadcasting",
+     "Aggregations"
+    ]
+   },
+   {
+    "title": "Indicizzazione",
+    "topics": [
+     "Slicing",
+     "Boolean masks",
+     "Fancy indexing"
+    ]
+   }
+  ]
+ },
+ "pytorch": {
+  "summary": "Un framework di deep learning con tensori, differenziazione automatica e accelerazione su GPU/Apple Silicon (MPS).",
+  "objectives": [
+   "Manipolare tensori e usare autograd",
+   "Costruire modelli con nn.Module",
+   "Scrivere un ciclo di addestramento con DataLoader"
+  ],
+  "completionCriteria": [
+   "Addestrare un classificatore di immagini e valutarlo"
+  ],
+  "outline": [
+   {
+    "title": "Tensori",
+    "topics": [
+     "Operations",
+     "Devices (MPS)",
+     "Autograd"
+    ]
+   },
+   {
+    "title": "Modelli",
+    "topics": [
+     "nn.Module",
+     "Loss functions",
+     "Optimizers"
+    ]
+   },
+   {
+    "title": "Addestramento",
+    "topics": [
+     "DataLoader",
+     "Training loop",
+     "Evaluation"
+    ]
+   }
+  ]
+ },
+ "machine-learning": {
+  "summary": "Algoritmi che imparano schemi dai dati: regressione, classificazione, valutazione dei modelli e prevenzione dell'overfitting.",
+  "objectives": [
+   "Formulare problemi come apprendimento supervisionato",
+   "Addestrare e valutare modelli di regressione e classificazione",
+   "Riconoscere e prevenire l'overfitting"
+  ],
+  "completionCriteria": [
+   "Costruire, valutare e spiegare un modello di classificazione"
+  ],
+  "outline": [
+   {
+    "title": "Fondamenti",
+    "topics": [
+     "Features & labels",
+     "Train/test split",
+     "Loss"
+    ]
+   },
+   {
+    "title": "Modelli",
+    "topics": [
+     "Linear regression",
+     "Logistic regression",
+     "Trees"
+    ]
+   },
+   {
+    "title": "Valutazione",
+    "topics": [
+     "Metrics",
+     "Cross-validation",
+     "Overfitting"
+    ]
+   }
+  ]
+ },
+ "deep-learning": {
+  "summary": "Reti neurali con molti strati: backpropagation, CNN per le immagini, modelli per sequenze e transformer.",
+  "objectives": [
+   "Spiegare la backpropagation",
+   "Addestrare CNN e modelli per sequenze",
+   "Capire l'attenzione e i transformer"
+  ],
+  "completionCriteria": [
+   "Implementare e addestrare da zero una piccola rete neurale"
+  ],
+  "outline": [
+   {
+    "title": "Reti neurali",
+    "topics": [
+     "Perceptrons",
+     "Activation functions",
+     "Backpropagation"
+    ]
+   },
+   {
+    "title": "Architetture",
+    "topics": [
+     "CNNs",
+     "RNNs",
+     "Transformers"
+    ]
+   },
+   {
+    "title": "Pratica",
+    "topics": [
+     "Regularization",
+     "Transfer learning",
+     "Evaluation"
+    ]
+   }
+  ]
+ },
+ "genai-llm": {
+  "name": "IA generativa e LLM",
+  "summary": "Come funzionano i grandi modelli linguistici e come costruirci sopra: token, embedding, prompting, retrieval e valutazione. Un argomento da studiare, non un assistente in questa app.",
+  "objectives": [
+   "Spiegare token, finestre di contesto e campionamento",
+   "Chiamare l'API di un LLM gestendo errori e costi",
+   "Costruire una generazione aumentata dal retrieval (RAG)",
+   "Valutare gli output in modo sistematico"
+  ],
+  "completionCriteria": [
+   "Costruire e valutare una piccola pipeline RAG"
+  ],
+  "outline": [
+   {
+    "title": "Come funzionano gli LLM",
+    "topics": [
+     "Tokens",
+     "Transformers recap",
+     "Sampling"
+    ]
+   },
+   {
+    "title": "Costruire",
+    "topics": [
+     "APIs",
+     "Prompt design",
+     "Structured output",
+     "Tool use"
+    ]
+   },
+   {
+    "title": "Retrieval",
+    "topics": [
+     "Embeddings",
+     "Vector search",
+     "RAG"
+    ]
+   },
+   {
+    "title": "Qualità",
+    "topics": [
+     "Evaluation",
+     "Safety",
+     "Cost & latency"
+    ]
+   }
+  ]
+ },
+ "git": {
+  "summary": "Controllo di versione distribuito: registra la storia, lavora sui branch, unisci le modifiche e collabora senza perdere lavoro. Si pratica nel simulatore Git Lab integrato.",
+  "objectives": [
+   "Spiegare working directory, staging area e commit",
+   "Fare commit, ispezionare e annullare modifiche in sicurezza",
+   "Creare branch e fare merge, conflitti compresi",
+   "Collaborare tramite i remote"
+  ],
+  "completionCriteria": [
+   "Completare Git Foundations e tutte le missioni del Git Lab",
+   "Risolvere un conflitto di merge senza aiuto"
+  ],
+  "outline": [
+   {
+    "title": "Le basi (corso disponibile)",
+    "topics": [
+     "Snapshots",
+     "Three areas",
+     "Committing",
+     "History",
+     "Undoing",
+     "Branches",
+     "Merging & conflicts",
+     "Remotes"
+    ]
+   },
+   {
+    "title": "Git avanzato",
+    "topics": [
+     "Rebase",
+     "Interactive rebase",
+     "Stash",
+     "Bisect",
+     "Reflog"
+    ]
+   }
+  ]
+ },
+ "github": {
+  "summary": "Hosting per repository Git con pull request, code review, issue e automazione con GitHub Actions.",
+  "objectives": [
+   "Fare push e pull con un remote",
+   "Aprire e revisionare pull request",
+   "Automatizzare i test con GitHub Actions"
+  ],
+  "completionCriteria": [
+   "Contribuire con una pull request con la CI verde"
+  ],
+  "outline": [
+   {
+    "title": "Remote",
+    "topics": [
+     "clone/push/pull",
+     "SSH keys",
+     "Forks"
+    ]
+   },
+   {
+    "title": "Collaborazione",
+    "topics": [
+     "Pull requests",
+     "Reviews",
+     "Issues"
+    ]
+   },
+   {
+    "title": "Automazione",
+    "topics": [
+     "Actions",
+     "Workflows",
+     "Secrets"
+    ]
+   }
+  ]
+ },
+ "docker": {
+  "summary": "Impacchetta le applicazioni con le loro dipendenze in container che girano allo stesso modo ovunque.",
+  "objectives": [
+   "Eseguire e ispezionare container",
+   "Scrivere Dockerfile pensando alla cache dei layer",
+   "Comporre app con più servizi"
+  ],
+  "completionCriteria": [
+   "Containerizzare una web app con il suo database usando Compose"
+  ],
+  "outline": [
+   {
+    "title": "Container",
+    "topics": [
+     "Images vs containers",
+     "docker run",
+     "Ports & volumes"
+    ]
+   },
+   {
+    "title": "Immagini",
+    "topics": [
+     "Dockerfile",
+     "Layers",
+     "Multi-stage builds"
+    ]
+   },
+   {
+    "title": "Compose",
+    "topics": [
+     "Services",
+     "Networks",
+     "Environment"
+    ]
+   }
+  ]
+ },
+ "linux": {
+  "summary": "Il sistema operativo dietro la maggior parte dei server e dei container: processi, permessi, pacchetti e servizi.",
+  "objectives": [
+   "Muoversi nella gerarchia del filesystem",
+   "Gestire permessi e utenti",
+   "Ispezionare processi e log",
+   "Installare pacchetti ed eseguire servizi"
+  ],
+  "completionCriteria": [
+   "Amministrare un piccolo server via SSH"
+  ],
+  "outline": [
+   {
+    "title": "Filesystem",
+    "topics": [
+     "Hierarchy",
+     "Permissions",
+     "Links"
+    ]
+   },
+   {
+    "title": "Processi",
+    "topics": [
+     "ps/top",
+     "Signals",
+     "systemd"
+    ]
+   },
+   {
+    "title": "Amministrazione",
+    "topics": [
+     "Packages",
+     "Users",
+     "SSH",
+     "Logs"
+    ]
+   }
+  ]
+ },
+ "websockets": {
+  "summary": "Connessioni persistenti e bidirezionali tra browser e server per funzioni in tempo reale come chat e aggiornamenti live.",
+  "objectives": [
+   "Spiegare l'handshake di upgrade",
+   "Costruire un server e un client di chat",
+   "Gestire riconnessione e backpressure"
+  ],
+  "completionCriteria": [
+   "Costruire una chat in tempo reale"
+  ],
+  "outline": [
+   {
+    "title": "Protocollo",
+    "topics": [
+     "HTTP upgrade",
+     "Frames",
+     "vs polling & SSE"
+    ]
+   },
+   {
+    "title": "Costruire",
+    "topics": [
+     "Server",
+     "Browser client",
+     "Broadcasting"
+    ]
+   },
+   {
+    "title": "Affidabilità",
+    "topics": [
+     "Reconnection",
+     "Heartbeats",
+     "Scaling"
+    ]
+   }
+  ]
+ },
+ "graphql": {
+  "summary": "Un linguaggio di interrogazione per API in cui i client chiedono esattamente i dati che servono, descritti da uno schema tipizzato.",
+  "objectives": [
+   "Scrivere query e mutation",
+   "Progettare uno schema con tipi e resolver",
+   "Evitare le query N+1"
+  ],
+  "completionCriteria": [
+   "Costruire un server GraphQL per un piccolo dominio"
+  ],
+  "outline": [
+   {
+    "title": "Query",
+    "topics": [
+     "Fields",
+     "Arguments",
+     "Fragments"
+    ]
+   },
+   {
+    "title": "Schemi",
+    "topics": [
+     "Types",
+     "Resolvers",
+     "Mutations"
+    ]
+   },
+   {
+    "title": "Produzione",
+    "topics": [
+     "DataLoader",
+     "Pagination",
+     "Security"
+    ]
+   }
+  ]
+ },
+ "rest-api": {
+  "name": "API REST",
+  "summary": "Progettare e usare API HTTP: risorse, metodi, codici di stato, JSON, autenticazione e versionamento.",
+  "objectives": [
+   "Scegliere i metodi e i codici di stato corretti",
+   "Progettare gli URL delle risorse",
+   "Usare le API e gestire gli errori",
+   "Proteggere le API con i token"
+  ],
+  "completionCriteria": [
+   "Progettare e documentare un'API per un'app to-do"
+  ],
+  "outline": [
+   {
+    "title": "HTTP",
+    "topics": [
+     "Requests & responses",
+     "Methods",
+     "Status codes",
+     "Headers"
+    ]
+   },
+   {
+    "title": "Progettazione",
+    "topics": [
+     "Resources",
+     "Pagination",
+     "Errors",
+     "Versioning"
+    ]
+   },
+   {
+    "title": "Sicurezza",
+    "topics": [
+     "Auth tokens",
+     "CORS",
+     "Rate limiting"
+    ]
+   }
+  ]
+ },
+ "kubernetes": {
+  "summary": "Un orchestratore che esegue container su più macchine con auto-riparazione, scalabilità e configurazione dichiarativa.",
+  "objectives": [
+   "Descrivere pod, deployment e service",
+   "Scrivere manifest e applicarli",
+   "Configurare le app con ConfigMap e Secret"
+  ],
+  "completionCriteria": [
+   "Distribuire un'app con più servizi su un cluster locale"
+  ],
+  "outline": [
+   {
+    "title": "Concetti",
+    "topics": [
+     "Cluster",
+     "Pods",
+     "Deployments",
+     "Services"
+    ]
+   },
+   {
+    "title": "Configurazione",
+    "topics": [
+     "Manifests",
+     "ConfigMaps",
+     "Secrets"
+    ]
+   },
+   {
+    "title": "Gestione",
+    "topics": [
+     "Scaling",
+     "Rollouts",
+     "Observability"
+    ]
+   }
+  ]
+ }
+}

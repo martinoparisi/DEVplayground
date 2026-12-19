@@ -1,0 +1,29 @@
+{
+  "title": "TypeScript Foundations",
+  "summary": "Aggiungi un sistema di tipi a JavaScript: annotazioni e inferenza, tipi oggetto, unioni e restringimento, generics e tipi di utilità. Gli esempi vengono davvero controllati con Deno.",
+  "modules": {
+    "ts-m1": {"title": "Dare un tipo ai valori", "summary": "Tipi per variabili, funzioni e oggetti."},
+    "ts-m2": {"title": "Tipi precisi e riutilizzabili", "summary": "Unioni, restringimento, generics e tipi di utilità."}
+  },
+  "lessons": {
+    "ts-types": {"title": "Tipi, annotazioni e inferenza", "objectives": ["Spiegare quali errori trova il controllo statico dei tipi", "Annotare variabili e funzioni", "Affidarsi all'inferenza quando è chiara", "Preferire `unknown` ad `any`"]},
+    "ts-objects": {"title": "Interface e alias di tipo", "objectives": ["Descrivere la forma degli oggetti con interface e alias di tipo", "Usare proprietà facoltative e readonly", "Spiegare la tipizzazione strutturale"]},
+    "ts-unions": {"title": "Unioni, tipi letterali e restringimento", "objectives": ["Modellare alternative con tipi unione e letterali", "Restringere con typeof, in e i discriminanti", "Verificare l'esaustività con never"]},
+    "ts-generics": {"title": "Generics", "objectives": ["Scrivere funzioni generiche", "Vincolare i parametri di tipo con extends", "Leggere i tipi generici nelle librerie"]},
+    "ts-utility": {"title": "Tipi di utilità e asserzioni const", "objectives": ["Ricavare tipi con Partial, Pick, Omit, Record e Readonly", "Preferire unioni di letterali o `as const` agli enum", "Usare `keyof` e i tipi ad accesso indicizzato"]}
+  },
+  "skills": {
+    "ts-basics": "Tipi e inferenza",
+    "ts-objects": "Tipi oggetto",
+    "ts-unions": "Unioni e restringimento",
+    "ts-generics": "Generics",
+    "ts-utility": "Tipi di utilità"
+  },
+  "flashcards": {
+    "ts-fc-unknown": {"front": "`any` contro `unknown`?", "back": "`any` disattiva il controllo dei tipi. `unknown` accetta qualsiasi valore ma ti obbliga a restringerlo prima dell'uso."},
+    "ts-fc-structural": {"front": "Che cos'è la tipizzazione strutturale?", "back": "La compatibilità dipende dalla **forma** (le proprietà e i loro tipi), non dal nome dichiarato."},
+    "ts-fc-discriminant": {"front": "Che cosa rende un'unione discriminata?", "back": "Ogni membro ha una proprietà letterale comune (per esempio `kind: \"circle\"`) su cui `switch`/`if` possono restringere."},
+    "ts-fc-generic": {"front": "La firma di una funzione identità generica?", "back": "`function identity<T>(value: T): T`"},
+    "ts-fc-partial": {"front": "Il tipo di un oggetto di aggiornamento in cui ogni campo di `User` è facoltativo?", "back": "`Partial<User>`"}
+  }
+}

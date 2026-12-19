@@ -1,0 +1,32 @@
+{
+  "id": "deep-learning-essentials", "technology": "deep-learning", "title": "Deep Learning Essentials", "level": "advanced", "status": "complete",
+  "summary": "What happens inside neural networks: neurons and activations, backpropagation written by hand, generalisation and regularisation, and the architectures behind vision and language — convolution, recurrence and attention. Fundamentals run in plain Python; architecture demos use the optional PyTorch package.",
+  "skills": [
+    {"id": "dl-neurons", "name": "Neurons and activations"},
+    {"id": "dl-backprop", "name": "Backpropagation"},
+    {"id": "dl-generalisation", "name": "Generalisation and regularisation"},
+    {"id": "dl-architectures", "name": "CNNs, RNNs and attention"}
+  ],
+  "modules": [
+    {"id": "dl-m1", "title": "How networks learn", "summary": "Neurons, losses and backpropagation.",
+     "lessons": [
+       {"id": "dl-neurons", "title": "Neurons, layers and activations", "file": "lessons/01-neurons.md", "minutes": 25, "skills": ["dl-neurons"],
+        "objectives": ["Compute a neuron's output", "Explain why non-linear activations matter", "Turn scores into probabilities with softmax"]},
+       {"id": "dl-backprop", "title": "Backpropagation by hand", "file": "lessons/02-backprop.md", "minutes": 30, "skills": ["dl-backprop"],
+        "objectives": ["Apply the chain rule through a network", "Train a two-layer network without a framework"]}
+     ]},
+    {"id": "dl-m2", "title": "Making it work", "summary": "Regularisation and architectures.",
+     "lessons": [
+       {"id": "dl-generalisation", "title": "Generalisation and regularisation", "file": "lessons/03-generalisation.md", "minutes": 25, "skills": ["dl-generalisation"],
+        "objectives": ["Recognise overfitting in learning curves", "Use dropout, weight decay and early stopping", "Know why normalisation helps"]},
+       {"id": "dl-architectures", "title": "Convolution, recurrence and attention", "file": "lessons/04-architectures.md", "minutes": 30, "skills": ["dl-architectures"],
+        "objectives": ["Compute convolution output shapes", "Explain what RNNs and attention model", "Implement scaled dot-product attention"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "dl-fc-relu", "lesson": "dl-neurons", "front": "ReLU(x)?", "back": "max(0, x)"},
+    {"id": "dl-fc-chain", "lesson": "dl-backprop", "front": "Backpropagation in one sentence?", "back": "The chain rule applied from the loss backwards, reusing each layer's local derivatives to get every parameter's gradient."},
+    {"id": "dl-fc-dropout", "lesson": "dl-generalisation", "front": "What does dropout do during training?", "back": "Randomly zeroes a fraction of activations, so the network can't rely on any single neuron — a regulariser."},
+    {"id": "dl-fc-conv", "lesson": "dl-architectures", "front": "Output size of a convolution?", "back": "floor((input + 2·padding − kernel) / stride) + 1"}
+  ]
+}
