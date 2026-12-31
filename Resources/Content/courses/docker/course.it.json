@@ -1,0 +1,26 @@
+{
+  "title": "Docker Essentials",
+  "summary": "Impacchettare ed eseguire software nei container: immagini e container, scrivere Dockerfile efficienti, build multi-stage e sicurezza dei container, e app con più servizi con Docker Compose. Dockerfile e file Compose vengono controllati dal verificatore integrato; costruirli ed eseguirli richiede Docker sulla tua macchina (lo stesso Docker che Dev Playground può usare per Go, Rust, PHP e i server di database).",
+  "modules": {
+    "dk-m1": {"title": "Container", "summary": "Concetti e Dockerfile."},
+    "dk-m2": {"title": "Produzione", "summary": "Immagini più piccole e sicure e app con più servizi."}
+  },
+  "lessons": {
+    "dk-basics": {"title": "Immagini, container e la CLI", "objectives": ["Spiegare immagini, container e registry", "Eseguire, esaminare e rimuovere container", "Collegare porte e montare volumi"]},
+    "dk-dockerfile": {"title": "Scrivere Dockerfile", "objectives": ["Usare FROM, WORKDIR, COPY, RUN, CMD", "Ordinare le istruzioni per la cache degli strati", "Usare .dockerignore"]},
+    "dk-production": {"title": "Build multi-stage e sicurezza", "objectives": ["Separare le fasi di build e di esecuzione", "Eseguire come utente non root", "Tenere i segreti fuori dalle immagini"]},
+    "dk-compose": {"title": "Docker Compose", "objectives": ["Descrivere servizi, porte, volumi e ambiente", "Usare health check e depends_on", "Eseguire uno stack con docker compose"]}
+  },
+  "skills": {
+    "dk-basics": "Immagini e container",
+    "dk-dockerfile": "Dockerfile",
+    "dk-production": "Build multi-stage e sicurezza",
+    "dk-compose": "Docker Compose"
+  },
+  "flashcards": {
+    "dk-fc-image": {"front": "Immagine contro container?", "back": "Un'immagine è un modello di sola lettura (strati + configurazione); un container ne è un'istanza in esecuzione (o fermata) con il proprio strato scrivibile."},
+    "dk-fc-cache": {"front": "Perché copiare package.json e installare prima di copiare il sorgente?", "back": "Gli strati delle dipendenze restano in cache finché package.json non cambia, quindi le modifiche al codice non reinstallano tutto."},
+    "dk-fc-multistage": {"front": "Il vantaggio delle build multi-stage?", "back": "Gli strumenti di build restano nella fase di build; l'immagine finale contiene solo ciò che serve per l'esecuzione — più piccola e più sicura."},
+    "dk-fc-compose": {"front": "Avviare in background uno stack Compose?", "back": "`docker compose up -d` (e `docker compose down` per fermarlo e rimuoverlo)."}
+  }
+}

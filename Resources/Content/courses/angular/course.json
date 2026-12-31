@@ -1,0 +1,31 @@
+{
+  "id": "angular-essentials", "technology": "angular", "title": "Angular Essentials", "level": "intermediate", "status": "complete",
+  "summary": "Modern Angular's building blocks — standalone components and templates, signals, services with dependency injection, routing and forms. Exercises implement the TypeScript logic Angular apps are made of (type-checked with Deno), including small working versions of signals and the injector; scaffolding a full app needs the Angular CLI from npm (lesson 4).",
+  "skills": [
+    {"id": "ng-components", "name": "Components and templates"},
+    {"id": "ng-signals", "name": "Signals and reactivity"},
+    {"id": "ng-di", "name": "Services and dependency injection"},
+    {"id": "ng-routing", "name": "Routing, forms and HTTP"}
+  ],
+  "modules": [
+    {"id": "ng-m1", "title": "Components", "summary": "Templates, bindings and signals.",
+     "lessons": [
+       {"id": "ng-components", "title": "Components and templates", "file": "lessons/01-components.md", "minutes": 25, "skills": ["ng-components"],
+        "objectives": ["Read a standalone component", "Use interpolation, property and event binding", "Use @if and @for control flow and pipes"]},
+       {"id": "ng-signals", "title": "Signals", "file": "lessons/02-signals.md", "minutes": 25, "skills": ["ng-signals"],
+        "objectives": ["Create and update signals", "Derive state with computed", "Run side effects with effect"]}
+     ]},
+    {"id": "ng-m2", "title": "Applications", "summary": "Services, DI, routing and forms.",
+     "lessons": [
+       {"id": "ng-di", "title": "Services and dependency injection", "file": "lessons/03-di.md", "minutes": 25, "skills": ["ng-di"],
+        "objectives": ["Create injectable services", "Explain how the injector resolves dependencies", "Swap implementations with providers"]},
+       {"id": "ng-routing", "title": "Routing, forms and HTTP", "file": "lessons/04-routing.md", "minutes": 30, "skills": ["ng-routing"],
+        "objectives": ["Configure routes with parameters", "Validate reactive forms", "Call APIs with HttpClient and create a project with the CLI"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "ng-fc-binding", "lesson": "ng-components", "front": "Angular binding syntax: text, property, event?", "back": "`{{ value }}`, `[disabled]=\"isBusy\"`, `(click)=\"save()\"`"},
+    {"id": "ng-fc-computed", "lesson": "ng-signals", "front": "signal vs computed?", "back": "A signal holds writable state (`set`/`update`); computed derives a read-only value that recalculates when its dependencies change."},
+    {"id": "ng-fc-inject", "lesson": "ng-di", "front": "How does a component get a service?", "back": "`private store = inject(CartStore);` (or a constructor parameter); the injector creates/shares the instance."}
+  ]
+}

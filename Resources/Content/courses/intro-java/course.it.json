@@ -1,0 +1,27 @@
+{
+  "title": "Java Programming",
+  "summary": "Java dalla prima classe a oggetti, interface, record, collezioni, generics, stream ed eccezioni — eseguito davvero con il launcher di sorgenti del JDK.",
+  "modules": {
+    "java-m1": {"title": "Primi programmi", "summary": "Eseguire Java e scrivere metodi."},
+    "java-m2": {"title": "Lavorare con i dati", "summary": "Collezioni, generics, stream ed eccezioni."}
+  },
+  "lessons": {
+    "java-intro": {"title": "Classi, main e metodi", "objectives": ["Spiegare la struttura di un programma Java", "Usare i tipi statici, le String e gli array", "Scrivere metodi statici con parametri e valori di ritorno"]},
+    "java-oop": {"title": "Oggetti, interface e record", "objectives": ["Incapsulare lo stato nelle classi", "Programmare in base alle interface", "Usare i record per i dati immutabili"]},
+    "java-collections": {"title": "Collezioni e generics", "objectives": ["Scegliere tra List, Set e Map", "Usare i tipi generici", "Scorrere e ordinare le collezioni"]},
+    "java-streams": {"title": "Lambda, stream ed eccezioni", "objectives": ["Scrivere lambda e riferimenti a metodi", "Trasformare dati con gli stream", "Lanciare e catturare eccezioni"]}
+  },
+  "skills": {
+    "java-basics": "Basi di Java",
+    "java-oop": "Classi, interface e record",
+    "java-collections": "Collezioni e generics",
+    "java-streams": "Lambda, stream ed eccezioni",
+    "java-project": "Costruire un'app a riga di comando"
+  },
+  "flashcards": {
+    "java-fc-main": {"front": "La firma del punto d'ingresso di Java?", "back": "`public static void main(String[] args)`"},
+    "java-fc-record": {"front": "Che cosa genera `record Point(int x, int y) {}`?", "back": "Una classe final immutabile con campi private final, un costruttore, gli accessor x()/y(), equals, hashCode e toString."},
+    "java-fc-map": {"front": "Contare le occorrenze con una Map in una sola chiamata?", "back": "`counts.merge(key, 1, Integer::sum);`"},
+    "java-fc-checked": {"front": "Eccezioni checked contro unchecked?", "back": "Le checked (per esempio IOException) vanno catturate o dichiarate con throws; le unchecked (sottoclassi di RuntimeException) no."}
+  }
+}

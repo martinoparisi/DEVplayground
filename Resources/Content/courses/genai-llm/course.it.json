@@ -1,0 +1,26 @@
+{
+  "title": "Generative AI and LLMs",
+  "summary": "Come funzionano i grandi modelli linguistici e come costruire con essi: token, embedding e similarità, generazione del token successivo e campionamento, e retrieval-augmented generation. Ogni meccanismo è implementato in piccoli programmi Python eseguibili; la chiamata alle API dei modelli ospitati è mostrata come codice per i tuoi progetti (la sandbox non ha internet).",
+  "modules": {
+    "llm-m1": {"title": "Dentro un modello linguistico", "summary": "Token, embedding e generazione."},
+    "llm-m2": {"title": "Costruire con gli LLM", "summary": "Campionamento, prompt e RAG."}
+  },
+  "lessons": {
+    "llm-tokens": {"title": "Token e previsione del token successivo", "objectives": ["Spiegare che cosa prevede un LLM", "Tokenizzare il testo con il byte-pair encoding", "Mettere in relazione i token con le finestre di contesto e il costo"]},
+    "llm-embeddings": {"title": "Embedding e similarità", "objectives": ["Rappresentare il testo come vettori", "Confrontare vettori con la similarità del coseno", "Costruire una piccola ricerca semantica"]},
+    "llm-sampling": {"title": "Generazione, temperatura e top-k", "objectives": ["Generare testo da un modello probabilistico", "Controllare la casualità con temperatura e top-k"]},
+    "llm-rag": {"title": "Prompt, RAG e uso responsabile", "objectives": ["Scrivere prompt strutturati", "Ancorare le risposte con la retrieval-augmented generation", "Chiamare un'API di LLM in sicurezza e valutarne gli output"]}
+  },
+  "skills": {
+    "llm-tokens": "Token e previsione del token successivo",
+    "llm-embeddings": "Embedding e similarità",
+    "llm-sampling": "Generazione e campionamento",
+    "llm-rag": "Prompt e recupero"
+  },
+  "flashcards": {
+    "llm-fc-next": {"front": "Che cosa calcola un modello linguistico a ogni passo?", "back": "Una distribuzione di probabilità sul token successivo, dati tutti i token precedenti nel suo contesto."},
+    "llm-fc-cosine": {"front": "La similarità del coseno dei vettori a e b?", "back": "a·b / (‖a‖·‖b‖): 1 = stessa direzione, 0 = non collegati, −1 = opposti."},
+    "llm-fc-temp": {"front": "L'effetto di una temperatura bassa?", "back": "Rende più appuntita la distribuzione: il modello sceglie più spesso i token probabili (più deterministico)."},
+    "llm-fc-rag": {"front": "Che cos'è la RAG?", "back": "Retrieval-augmented generation: recuperare i documenti pertinenti e metterli nel prompt così il modello risponde a partire da essi."}
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "go-proj-shortener",
+  "title": "URL shortener service in Go",
+  "technology": "go",
+  "level": "intermediate",
+  "summary": "Build the core of a URL-shortening web service: a store with base-62 codes and typed errors, a JSON HTTP API with net/http, then visit statistics that stay correct when many requests arrive at once.",
+  "objectives": [
+    "Model data with structs, maps and sentinel errors",
+    "Write HTTP handlers that speak JSON with proper status codes",
+    "Test handlers in-process with httptest",
+    "Protect shared state with a mutex"
+  ],
+  "requirements": [
+    "Same URL → same short code",
+    "POST /shorten, GET /{code} redirect, GET /stats/{code}",
+    "Errors are JSON with 400/404 status codes",
+    "Visit counts are exact under concurrent requests"
+  ],
+  "milestones": [
+    "go-proj-shortener-1",
+    "go-proj-shortener-2",
+    "go-proj-shortener-3"
+  ],
+  "review": [
+    "Errors are values: compared with errors.Is, never by message",
+    "Handlers only translate HTTP ↔ store calls",
+    "Every access to the maps happens under the mutex",
+    "No goroutine can leak"
+  ],
+  "skills": [
+    "go-project",
+    "go-types",
+    "go-collections",
+    "go-concurrency"
+  ]
+}

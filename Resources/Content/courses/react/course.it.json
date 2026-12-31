@@ -1,0 +1,27 @@
+{
+  "title": "React Essentials",
+  "summary": "Costruisci interfacce a partire dai componenti: JSX, props, stato, eventi, effetti e caricamento dei dati, liste e form — con React 19 che gira offline nell'anteprima.",
+  "modules": {
+    "react-m1": {"title": "Pensare a componenti", "summary": "JSX, props, stato ed eventi."},
+    "react-m2": {"title": "Applicazioni reali", "summary": "Effetti, dati, liste e form."}
+  },
+  "lessons": {
+    "react-components": {"title": "Componenti, JSX e props", "objectives": ["Scrivere componenti funzione che restituiscono JSX", "Passare dati con le props", "Comporre componenti"]},
+    "react-state": {"title": "Stato ed eventi", "objectives": ["Memorizzare lo stato di un componente con useState", "Gestire gli eventi", "Aggiornare lo stato in modo immutabile"]},
+    "react-effects": {"title": "Effetti e caricamento dei dati", "objectives": ["Eseguire effetti collaterali con useEffect", "Scaricare JSON e mostrare gli stati di caricamento/errore", "Pulire gli effetti"]},
+    "react-forms": {"title": "Liste, form e stato sollevato", "objectives": ["Mostrare liste con le key", "Costruire form controllati", "Condividere lo stato tra fratelli tramite il genitore"]}
+  },
+  "skills": {
+    "react-components": "Componenti, JSX e props",
+    "react-state": "Stato ed eventi",
+    "react-effects": "Effetti e caricamento dei dati",
+    "react-forms": "Liste, form e stato sollevato",
+    "react-project": "Costruire un'app React"
+  },
+  "flashcards": {
+    "react-fc-props": {"front": "Props contro stato?", "back": "Le props sono input passati dal genitore (di sola lettura); lo stato sono dati che un componente possiede e cambia con il suo setter."},
+    "react-fc-immutable": {"front": "Aggiungere un elemento all'array di stato `items`?", "back": "`setItems([...items, newItem])` — crea un nuovo array, non fare mai push in quello vecchio."},
+    "react-fc-deps": {"front": "Che cosa controlla l'array delle dipendenze di useEffect?", "back": "Quando l'effetto viene rieseguito: `[]` solo dopo il primo render, `[x]` ogni volta che x cambia."},
+    "react-fc-key": {"front": "Perché gli elementi di una lista hanno bisogno di una `key`?", "back": "Perché React possa abbinare gli elementi tra un render e l'altro; usa un id stabile, non l'indice dell'array quando gli elementi possono spostarsi."}
+  }
+}

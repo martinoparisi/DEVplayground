@@ -1,0 +1,31 @@
+{
+  "id": "php-essentials", "technology": "php", "title": "PHP Essentials", "level": "beginner", "status": "complete",
+  "summary": "Modern PHP 8: syntax and types, arrays and functions, classes with typed properties, and safely producing HTML and JSON — run with php-cli (locally or in the optional Docker image).",
+  "skills": [
+    {"id": "php-basics", "name": "PHP syntax and types"},
+    {"id": "php-arrays", "name": "Arrays and functions"},
+    {"id": "php-oop", "name": "Classes and interfaces"},
+    {"id": "php-web", "name": "HTML, JSON and safe output"}
+  ],
+  "modules": [
+    {"id": "php-m1", "title": "The language", "summary": "Variables, types, arrays and functions.",
+     "lessons": [
+       {"id": "php-basics", "title": "Variables, types and strings", "file": "lessons/01-basics.md", "minutes": 20, "skills": ["php-basics"],
+        "objectives": ["Write PHP scripts with variables and echo", "Use strict types and type declarations", "Interpolate strings"]},
+       {"id": "php-arrays", "title": "Arrays and functions", "file": "lessons/02-arrays.md", "minutes": 25, "skills": ["php-arrays"],
+        "objectives": ["Use indexed and associative arrays", "Transform data with array_map/array_filter", "Write typed functions with arrow functions"]}
+     ]},
+    {"id": "php-m2", "title": "Building for the web", "summary": "Objects, JSON and escaping.",
+     "lessons": [
+       {"id": "php-oop", "title": "Classes, interfaces and enums", "file": "lessons/03-oop.md", "minutes": 25, "skills": ["php-oop"],
+        "objectives": ["Use constructor promotion and readonly properties", "Implement interfaces", "Use enums and match"]},
+       {"id": "php-web", "title": "HTML, JSON and escaping output", "file": "lessons/04-web.md", "minutes": 25, "skills": ["php-web"],
+        "objectives": ["Encode and decode JSON", "Escape HTML with htmlspecialchars", "Explain how PHP serves web requests"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "php-fc-strict", "lesson": "php-basics", "front": "What does `declare(strict_types=1);` change?", "back": "Scalar type declarations stop coercing values: passing \"5\" to an int parameter throws a TypeError."},
+    {"id": "php-fc-assoc", "lesson": "php-arrays", "front": "How do you loop over keys and values of an array?", "back": "`foreach ($array as $key => $value) { ... }`"},
+    {"id": "php-fc-escape", "lesson": "php-web", "front": "Why call htmlspecialchars on user input before echoing it into HTML?", "back": "It turns < > & \" ' into entities, preventing cross-site scripting (XSS)."}
+  ]
+}

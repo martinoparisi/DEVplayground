@@ -1,0 +1,31 @@
+{
+  "id": "react-native-essentials", "technology": "react-native", "title": "React Native Essentials", "level": "intermediate", "status": "complete",
+  "summary": "Native mobile apps with React: core components, StyleSheet and Flexbox, lists and touch handling, navigation and device APIs. Examples and exercises run the real React Native component API through React Native for Web in the preview; building for iOS/Android needs Expo or the native toolchains (lesson 4).",
+  "skills": [
+    {"id": "rn-components", "name": "Core components"},
+    {"id": "rn-layout", "name": "StyleSheet and Flexbox"},
+    {"id": "rn-lists", "name": "Lists and touch"},
+    {"id": "rn-apps", "name": "Navigation and device APIs"}
+  ],
+  "modules": [
+    {"id": "rn-m1", "title": "Building blocks", "summary": "Components and layout.",
+     "lessons": [
+       {"id": "rn-components", "title": "Core components", "file": "lessons/01-components.md", "minutes": 20, "skills": ["rn-components"],
+        "objectives": ["Use View, Text, Image, TextInput and ScrollView", "Explain how RN renders native views"]},
+       {"id": "rn-layout", "title": "StyleSheet and Flexbox", "file": "lessons/02-layout.md", "minutes": 25, "skills": ["rn-layout"],
+        "objectives": ["Style with StyleSheet.create", "Lay out with flex (column by default)", "Handle screen sizes"]}
+     ]},
+    {"id": "rn-m2", "title": "Apps", "summary": "Lists, touch, navigation and shipping.",
+     "lessons": [
+       {"id": "rn-lists", "title": "Lists and touch", "file": "lessons/03-lists.md", "minutes": 25, "skills": ["rn-lists"],
+        "objectives": ["Render long lists with FlatList", "Handle presses with Pressable", "Build controlled TextInputs"]},
+       {"id": "rn-apps", "title": "Navigation, device APIs and shipping", "file": "lessons/04-apps.md", "minutes": 25, "skills": ["rn-apps"],
+        "objectives": ["Structure screens with a navigator", "Use platform-specific code", "Run apps with Expo and publish them"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "rn-fc-text", "lesson": "rn-components", "front": "Can you put a raw string directly inside a <View>?", "back": "No. All text must be inside a <Text> component."},
+    {"id": "rn-fc-flex", "lesson": "rn-layout", "front": "Default flexDirection in React Native?", "back": "column (on the web it's row)."},
+    {"id": "rn-fc-flatlist", "lesson": "rn-lists", "front": "Why FlatList instead of mapping inside a ScrollView?", "back": "FlatList renders only the visible rows (virtualization), so long lists stay fast and use little memory."}
+  ]
+}

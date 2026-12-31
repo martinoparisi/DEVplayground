@@ -1,0 +1,26 @@
+{
+  "title": "SwiftUI Essentials",
+  "summary": "UI dichiarative sulle piattaforme Apple: view e modificatori, stato e flusso dei dati, liste e navigazione, layout. Il codice SwiftUI è mostrato come appare in Xcode; gli esercizi compilano ed eseguono le funzionalità del linguaggio Swift su cui SwiftUI è costruito (result builder, tipi valore, Identifiable, catene di modificatori). Eseguire app SwiftUI richiede un progetto Xcode (lezione 4).",
+  "modules": {
+    "sui-m1": {"title": "UI dichiarative", "summary": "View, builder e stato."},
+    "sui-m2": {"title": "Costruire app", "summary": "Liste, navigazione, layout e progetti."}
+  },
+  "lessons": {
+    "sui-views": {"title": "Le view sono valori", "objectives": ["Scrivere le view come struct con un body", "Spiegare come funziona @ViewBuilder", "Comporre piccole view"]},
+    "sui-state": {"title": "Stato e flusso dei dati", "objectives": ["Scegliere tra @State, @Binding e @Observable", "Ricavare i valori invece di duplicare lo stato"]},
+    "sui-lists": {"title": "Liste, identità e navigazione", "objectives": ["Mostrare collezioni con List e ForEach", "Dare agli elementi un'identità stabile", "Navigare con NavigationStack"]},
+    "sui-layout": {"title": "Layout, modificatori e Xcode", "objectives": ["Impaginare con stack, spacer e frame", "Spiegare perché l'ordine dei modificatori conta", "Creare e vedere in anteprima un'app in Xcode"]}
+  },
+  "skills": {
+    "sui-views": "View e result builder",
+    "sui-state": "Stato e flusso dei dati",
+    "sui-lists": "Liste, identità e navigazione",
+    "sui-layout": "Layout e modificatori"
+  },
+  "flashcards": {
+    "sui-fc-body": {"front": "Che cosa deve fornire ogni view SwiftUI?", "back": "Una proprietà `body` che restituisce `some View`."},
+    "sui-fc-state": {"front": "@State contro @Binding?", "back": "@State possiede un valore dentro una view; @Binding è un riferimento in lettura/scrittura a uno stato posseduto da qualcun altro (passato con `$value`)."},
+    "sui-fc-identity": {"front": "Perché gli elementi di una List devono essere Identifiable con id stabili?", "back": "SwiftUI tiene traccia delle righe per id per animare inserimenti/cancellazioni e mantenere lo stato di ogni riga; se gli id cambiano, le righe vengono ricreate."},
+    "sui-fc-order": {"front": "`.padding().background(.red)` contro `.background(.red).padding()`?", "back": "Il primo: il rosso include il padding. Il secondo: rosso solo dietro il contenuto, il padding all'esterno è trasparente."}
+  }
+}

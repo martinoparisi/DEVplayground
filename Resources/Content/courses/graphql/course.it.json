@@ -1,0 +1,26 @@
+{
+  "title": "GraphQL Essentials",
+  "summary": "Chiedere esattamente i dati che servono: schemi e tipi, query con argomenti, variabili, alias e frammenti, mutation ed errori, e scrivere resolver. Le query girano sull'endpoint /graphql del server di pratica locale; schemi e resolver girano con graphql-js nell'anteprima — tutto offline.",
+  "modules": {
+    "gql-m1": {"title": "Leggere i dati", "summary": "Schemi e query."},
+    "gql-m2": {"title": "Scrivere e servire", "summary": "Mutation, errori e resolver."}
+  },
+  "lessons": {
+    "gql-schema": {"title": "Schemi e tipi", "objectives": ["Leggere le definizioni di tipo in SDL", "Spiegare i tipi non nulli e le liste", "Confrontare GraphQL con REST"]},
+    "gql-queries": {"title": "Query, variabili e frammenti", "objectives": ["Selezionare campi annidati con argomenti", "Passare variabili", "Riusare selezioni con frammenti e alias"]},
+    "gql-mutations": {"title": "Mutation ed errori", "objectives": ["Scrivere mutation con tipi input", "Gestire l'array errors e i dati parziali"]},
+    "gql-resolvers": {"title": "Resolver e progettazione del server", "objectives": ["Scrivere i resolver per uno schema", "Riconoscere il problema N+1", "Proteggere e limitare le query"]}
+  },
+  "skills": {
+    "gql-schema": "Schemi e tipi",
+    "gql-queries": "Query",
+    "gql-mutations": "Mutation ed errori",
+    "gql-resolvers": "Resolver e progettazione del server"
+  },
+  "flashcards": {
+    "gql-fc-bang": {"front": "`[Book!]!` significa?", "back": "Una lista non nulla i cui elementi sono Book non nulli (la lista può essere vuota)."},
+    "gql-fc-vars": {"front": "Perché usare le variabili invece di costruire le query con le stringhe?", "back": "Le query restano statiche e memorizzabili in cache, i valori sono tipizzati e validati, e si evitano i bug di injection."},
+    "gql-fc-errors": {"front": "Che stato HTTP restituisce di solito un errore GraphQL?", "back": "Spesso 200 — gli errori sono riportati nell'array `errors` della risposta, eventualmente insieme a `data` parziali."},
+    "gql-fc-n1": {"front": "Il problema N+1?", "back": "Risolvere una lista di N elementi provoca N query in più per un campo annidato; raggruppale (DataLoader) in una sola."}
+  }
+}

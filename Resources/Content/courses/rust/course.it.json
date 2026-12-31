@@ -1,0 +1,25 @@
+{
+  "title": "Rust Essentials",
+  "summary": "Proprietà, prestito, enum, pattern matching e gestione degli errori con Result — compilato con rustc (in locale o nell'immagine Docker facoltativa).",
+  "modules": {
+    "rust-m1": {"title": "Fondamenta", "summary": "Variabili, funzioni e il modello di proprietà."},
+    "rust-m2": {"title": "Modellare i dati", "summary": "Struct, enum, pattern matching ed errori."}
+  },
+  "lessons": {
+    "rust-basics": {"title": "Variabili, funzioni e controllo del flusso", "objectives": ["Dichiarare binding immutabili e modificabili", "Scrivere funzioni con parametri e valori di ritorno tipizzati", "Usare if, loop, while e for come espressioni"]},
+    "rust-ownership": {"title": "Proprietà e prestito", "objectives": ["Spiegare gli spostamenti", "Prendere in prestito con & e &mut", "Leggere e correggere gli errori del borrow checker"]},
+    "rust-enums": {"title": "Struct, enum e match", "objectives": ["Definire struct con blocchi impl", "Modellare alternative con gli enum", "Fare match esaustivi"]},
+    "rust-errors": {"title": "Option, Result e trait", "objectives": ["Gestire l'assenza con Option", "Propagare gli errori con Result e ?", "Implementare un trait"]}
+  },
+  "skills": {
+    "rust-basics": "Sintassi e tipi di Rust",
+    "rust-ownership": "Proprietà e prestito",
+    "rust-enums": "Struct, enum e match",
+    "rust-errors": "Option, Result e trait"
+  },
+  "flashcards": {
+    "rust-fc-move": {"front": "Che fine fa `a` dopo `let b = a;` quando `a` è una String?", "back": "La proprietà passa a `b`; `a` non si può più usare (il compilatore lo rifiuta)."},
+    "rust-fc-borrow": {"front": "La regola del prestito?", "back": "In ogni momento: o un numero qualsiasi di `&T` (condivisi) o esattamente un `&mut T` (esclusivo) — mai entrambi."},
+    "rust-fc-question": {"front": "Che cosa fa `?` su un Result?", "back": "Restituisce il valore Ok, oppure esce subito dalla funzione con l'Err."}
+  }
+}

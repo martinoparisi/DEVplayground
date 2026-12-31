@@ -1,0 +1,40 @@
+{
+  "id": "git-foundations",
+  "technology": "git",
+  "title": "Git Foundations",
+  "summary": "Version control from first principles: snapshots, the three areas, committing, history, undoing safely, branches, merges and conflicts, and remotes. Practise in the Git Lab simulator and with real Git in a sandbox.",
+  "level": "beginner",
+  "status": "complete",
+  "skills": [
+    {"id": "git-model", "name": "Mental model"},
+    {"id": "git-commit", "name": "Committing & history"},
+    {"id": "git-undo", "name": "Undoing changes"},
+    {"id": "git-branch", "name": "Branching & merging"},
+    {"id": "git-remote", "name": "Remotes & collaboration"}
+  ],
+  "modules": [
+    {"id": "git-m1", "title": "Working alone", "summary": "Track your own history.",
+     "lessons": [
+       {"id": "git-intro", "title": "Snapshots and the three areas", "file": "lessons/01-intro.md", "minutes": 15, "skills": ["git-model"],
+        "objectives": ["Explain what version control solves", "Describe working directory, staging area and repository", "Read `git status`"]},
+       {"id": "git-commits", "title": "Committing and reading history", "file": "lessons/02-commits.md", "minutes": 18, "skills": ["git-commit"],
+        "objectives": ["Stage and commit changes deliberately", "Write useful commit messages", "Inspect history with log and diff"]},
+       {"id": "git-undo", "title": "Undoing things safely", "file": "lessons/03-undo.md", "minutes": 18, "skills": ["git-undo"],
+        "objectives": ["Discard and unstage changes with restore", "Choose between revert and reset", "Recognise destructive commands"]}
+     ]},
+    {"id": "git-m2", "title": "Branches and teams", "summary": "Parallel work and collaboration.",
+     "lessons": [
+       {"id": "git-branches", "title": "Branches, merges and conflicts", "file": "lessons/04-branches.md", "minutes": 22, "skills": ["git-branch"],
+        "objectives": ["Create and switch branches", "Distinguish fast-forward and three-way merges", "Resolve a merge conflict"]},
+       {"id": "git-remotes", "title": "Remotes and collaboration", "file": "lessons/05-remotes.md", "minutes": 18, "skills": ["git-remote"],
+        "objectives": ["Clone, fetch, pull and push", "Describe a pull-request workflow", "Keep secrets out of repositories"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "git-fc-areas", "lesson": "git-intro", "front": "The three areas of a Git project?", "back": "**Working directory** (your files), **staging area/index** (the next snapshot), **repository** (committed history)."},
+    {"id": "git-fc-commit", "lesson": "git-commits", "front": "Good commit message shape?", "back": "Short imperative summary (≈50 chars) like \"Add login form validation\", optionally a blank line and an explanation of *why*."},
+    {"id": "git-fc-revert", "lesson": "git-undo", "front": "Undo a commit that was already pushed?", "back": "`git revert <commit>` — it adds a new commit that reverses it, without rewriting shared history."},
+    {"id": "git-fc-ff", "lesson": "git-branches", "front": "When is a merge a fast-forward?", "back": "When the current branch has no new commits since the other branch diverged: Git just moves the pointer."},
+    {"id": "git-fc-pull", "lesson": "git-remotes", "front": "`git pull` is…", "back": "`git fetch` (download) followed by a merge (or rebase) of the remote branch into yours."}
+  ]
+}

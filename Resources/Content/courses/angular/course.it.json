@@ -1,0 +1,25 @@
+{
+  "title": "Angular Essentials",
+  "summary": "I mattoni dell'Angular moderno — componenti standalone e template, signal, service con dependency injection, routing e form. Gli esercizi implementano la logica TypeScript di cui sono fatte le app Angular (con il controllo dei tipi di Deno), comprese piccole versioni funzionanti dei signal e dell'injector; creare un'app completa richiede la CLI di Angular da npm (lezione 4).",
+  "modules": {
+    "ng-m1": {"title": "Componenti", "summary": "Template, binding e signal."},
+    "ng-m2": {"title": "Applicazioni", "summary": "Service, DI, routing e form."}
+  },
+  "lessons": {
+    "ng-components": {"title": "Componenti e template", "objectives": ["Leggere un componente standalone", "Usare interpolazione, binding di proprietà e di eventi", "Usare il controllo del flusso @if e @for e le pipe"]},
+    "ng-signals": {"title": "Signal", "objectives": ["Creare e aggiornare signal", "Ricavare lo stato con computed", "Eseguire effetti collaterali con effect"]},
+    "ng-di": {"title": "Service e dependency injection", "objectives": ["Creare service iniettabili", "Spiegare come l'injector risolve le dipendenze", "Sostituire le implementazioni con i provider"]},
+    "ng-routing": {"title": "Routing, form e HTTP", "objectives": ["Configurare route con parametri", "Validare form reattivi", "Chiamare API con HttpClient e creare un progetto con la CLI"]}
+  },
+  "skills": {
+    "ng-components": "Componenti e template",
+    "ng-signals": "Signal e reattività",
+    "ng-di": "Service e dependency injection",
+    "ng-routing": "Routing, form e HTTP"
+  },
+  "flashcards": {
+    "ng-fc-binding": {"front": "La sintassi dei binding di Angular: testo, proprietà, evento?", "back": "`{{ value }}`, `[disabled]=\"isBusy\"`, `(click)=\"save()\"`"},
+    "ng-fc-computed": {"front": "signal contro computed?", "back": "Un signal contiene uno stato modificabile (`set`/`update`); computed ricava un valore di sola lettura che si ricalcola quando cambiano le sue dipendenze."},
+    "ng-fc-inject": {"front": "Come ottiene un service un componente?", "back": "`private store = inject(CartStore);` (o un parametro del costruttore); l'injector crea/condivide l'istanza."}
+  }
+}

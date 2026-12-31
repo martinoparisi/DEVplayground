@@ -1,0 +1,55 @@
+{
+  "title": "Python Intermediate",
+  "summary": "Il passo successivo dopo le basi: iteratori e generatori, funzioni come valori e decoratori, dataclass e metodi speciali, gli strumenti potenti della libreria standard, context manager, eccezioni personalizzate e test automatici — il Python idiomatico che incontrerai in ogni codebase reale.",
+  "modules": {
+    "py2-m1": {"title": "Iterazione pythonica", "summary": "Produrre valori in modo pigro e ciclare come vuole Python."},
+    "py2-m2": {"title": "Le funzioni in profondità", "summary": "Parametri flessibili, funzioni come valori, decoratori e type hint."},
+    "py2-m3": {"title": "Gli oggetti in profondità", "summary": "Classi che contengono dati in modo pulito e si comportano come i tipi integrati."},
+    "py2-m4": {"title": "Gli strumenti potenti della libreria standard", "summary": "Collezioni specializzate, file e JSON."},
+    "py2-m5": {"title": "Codice robusto", "summary": "Pulizia su cui contare, errori che si spiegano da soli e test."}
+  },
+  "lessons": {
+    "py2-generators": {"title": "Iteratori e generatori", "objectives": ["Spiegare il protocollo degli iteratori dietro ogni ciclo for", "Scrivere funzioni generatore con yield", "Costruire pipeline pigre che elaborano un elemento alla volta"]},
+    "py2-idioms": {"title": "Spacchettamento, zip, enumerate e ordinamento", "objectives": ["Spacchettare sequenze, anche con * per il resto", "Ciclare su più sequenze con zip ed enumerate", "Ordinare secondo qualsiasi criterio con le funzioni chiave"]},
+    "py2-params": {"title": "Parametri flessibili", "objectives": ["Accettare un numero qualsiasi di argomenti con *args e **kwargs", "Imporre chiarezza con i parametri solo con nome", "Evitare la trappola dell'argomento predefinito modificabile"]},
+    "py2-decorators": {"title": "Closure e decoratori", "objectives": ["Spiegare che cosa ricorda una closure", "Scrivere un decoratore con functools.wraps", "Mettere in cache i risultati con functools.lru_cache"]},
+    "py2-typing": {"title": "Type hint", "objectives": ["Annotare parametri, valori di ritorno e collezioni", "Usare Optional e i tipi unione", "Spiegare cosa fanno — e cosa non fanno — i hint a runtime"]},
+    "py2-dataclasses": {"title": "Dataclass", "objectives": ["Dichiarare dataclass con default e fabbriche", "Rendere le istanze immutabili e confrontabili", "Validare i campi in __post_init__"]},
+    "py2-dunder": {"title": "Metodi speciali e proprietà", "objectives": ["Dare agli oggetti un repr e un'uguaglianza utili", "Supportare len, iterazione, indicizzazione e operatori", "Calcolare attributi con @property"]},
+    "py2-collections": {"title": "collections: Counter, defaultdict, deque", "objectives": ["Contare con Counter e leggere gli elementi più comuni", "Raggruppare con defaultdict", "Usare deque come coda veloce e finestra scorrevole"]},
+    "py2-files-json": {"title": "pathlib e JSON", "objectives": ["Costruire ed esaminare percorsi con pathlib", "Leggere e scrivere file di testo in sicurezza", "Convertire tra dati Python e JSON"]},
+    "py2-context": {"title": "Context manager ed eccezioni personalizzate", "objectives": ["Usare with per garantire la pulizia", "Scrivere un context manager con contextlib", "Progettare una gerarchia di eccezioni e concatenare errori con raise … from"]},
+    "py2-testing": {"title": "Test automatici con unittest", "objectives": ["Scrivere casi di test con unittest", "Verificare risultati, errori e casi limite", "Eseguire una suite di test e leggerne il report"]}
+  },
+  "skills": {
+    "py2-iteration": "Iteratori e generatori",
+    "py2-idioms": "Iterazione idiomatica",
+    "py2-functions": "Funzioni avanzate",
+    "py2-decorators": "Closure e decoratori",
+    "py2-typing": "Type hint",
+    "py2-dataclasses": "Dataclass",
+    "py2-dunder": "Metodi speciali",
+    "py2-stdlib": "Collezioni della libreria standard",
+    "py2-io": "File e JSON",
+    "py2-robust": "Context manager ed eccezioni",
+    "py2-testing": "Test automatici"
+  },
+  "flashcards": {
+    "py2-fc-iter": {"front": "Quali due metodi compongono il protocollo degli iteratori?", "back": "`__iter__()` restituisce l'iteratore stesso, `__next__()` restituisce il valore successivo o solleva `StopIteration` quando non ce ne sono più."},
+    "py2-fc-yield": {"front": "Che cosa succede quando chiami una funzione generatore?", "back": "Non viene ancora eseguito nulla: restituisce un **oggetto generatore**. Il corpo viene eseguito passo dopo passo, fermandosi a ogni `yield`, man mano che si chiedono valori."},
+    "py2-fc-star": {"front": "Che cosa assegna `first, *rest = [1, 2, 3, 4]`?", "back": "`first = 1` e `rest = [2, 3, 4]` — il nome con l'asterisco raccoglie gli elementi rimanenti in una lista."},
+    "py2-fc-key": {"front": "Come ordini le parole per lunghezza, dalla più lunga?", "back": "`sorted(words, key=len, reverse=True)` — `key` calcola per ogni elemento il valore da confrontare."},
+    "py2-fc-kwargs": {"front": "Che cosa sono `*args` e `**kwargs` dentro una funzione?", "back": "`args` è una **tupla** degli argomenti posizionali in più, `kwargs` un **dizionario** degli argomenti con nome in più."},
+    "py2-fc-default": {"front": "Perché `def f(items=[])` è un bug?", "back": "La lista predefinita viene creata **una volta**, quando la funzione viene definita, e condivisa da ogni chiamata. Usa `items=None` e crea una nuova lista all'interno."},
+    "py2-fc-closure": {"front": "Che cos'è una closure?", "back": "Una funzione interna che **ricorda le variabili** dell'ambito della funzione esterna, anche dopo che questa è terminata."},
+    "py2-fc-wraps": {"front": "Perché usare `@functools.wraps(func)` in un decoratore?", "back": "Copia sul wrapper il nome, la docstring e gli altri metadati della funzione originale, così la funzione decorata sembra ancora se stessa."},
+    "py2-fc-hints": {"front": "Python controlla i type hint mentre il programma gira?", "back": "No. I hint sono documentazione per persone e strumenti (editor, type checker come mypy); l'interprete li ignora."},
+    "py2-fc-frozen": {"front": "Che cosa ti dà `@dataclass(frozen=True)`?", "back": "Istanze i cui campi non si possono riassegnare (i tentativi sollevano un errore), il che le rende anche hashable — usabili come chiavi di dizionario ed elementi di set."},
+    "py2-fc-repr": {"front": "`__repr__` contro `__str__`?", "back": "`__repr__` è la vista non ambigua per chi sviluppa (usata nella REPL, nelle liste, nei log); `__str__` è il testo amichevole per `print`. Senza `__str__`, Python usa `__repr__`."},
+    "py2-fc-counter": {"front": "Come ottieni le tre parole più frequenti?", "back": "`Counter(words).most_common(3)` — una lista di coppie `(parola, conteggio)`, dal conteggio più alto."},
+    "py2-fc-json": {"front": "`json.dumps` contro `json.dump`?", "back": "`dumps` restituisce una **stringa**; `dump` scrive su un **file** aperto. Lo stesso vale per `loads` / `load`."},
+    "py2-fc-with": {"front": "Che cosa garantisce un blocco `with`?", "back": "Il codice di uscita del context manager viene eseguito quando il blocco termina — normalmente **o a causa di un'eccezione** — per esempio un file viene sempre chiuso."},
+    "py2-fc-from": {"front": "Che cosa fa `raise ConfigError(...) from err`?", "back": "Solleva la nuova eccezione e registra `err` come sua **causa**, così il traceback mostra entrambe: che cosa è fallito e perché."},
+    "py2-fc-test": {"front": "Come trova unittest i test in un `TestCase`?", "back": "Esegue ogni metodo il cui nome inizia con `test`, ciascuno su un'istanza nuova, chiamando `setUp` prima di ognuno."}
+  }
+}

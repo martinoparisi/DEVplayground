@@ -1,0 +1,32 @@
+{
+  "id": "numpy-essentials", "technology": "numpy", "title": "NumPy and pandas Essentials", "level": "intermediate", "status": "complete",
+  "summary": "Numerical Python: arrays and dtypes, indexing and boolean masks, vectorized math and broadcasting, then tabular data with pandas and charts with Matplotlib. Runs with the optional data-science package environment (Settings › Runtimes installs NumPy, pandas, Matplotlib and scikit-learn into Dev Playground's own folder).",
+  "skills": [
+    {"id": "np-arrays", "name": "Arrays and dtypes"},
+    {"id": "np-indexing", "name": "Indexing and masks"},
+    {"id": "np-broadcasting", "name": "Vectorization and broadcasting"},
+    {"id": "np-pandas", "name": "pandas and Matplotlib"}
+  ],
+  "modules": [
+    {"id": "np-m1", "title": "Arrays", "summary": "Creating, inspecting and indexing arrays.",
+     "lessons": [
+       {"id": "np-arrays", "title": "Arrays, shapes and dtypes", "file": "lessons/01-arrays.md", "minutes": 20, "skills": ["np-arrays"],
+        "objectives": ["Create arrays and read shape/dtype", "Reshape arrays", "Explain why NumPy is fast"]},
+       {"id": "np-indexing", "title": "Indexing, slicing and masks", "file": "lessons/02-indexing.md", "minutes": 25, "skills": ["np-indexing"],
+        "objectives": ["Slice 2-D arrays", "Filter with boolean masks", "Know views from copies"]}
+     ]},
+    {"id": "np-m2", "title": "Computing with data", "summary": "Vectorized math, pandas and charts.",
+     "lessons": [
+       {"id": "np-broadcasting", "title": "Vectorization and broadcasting", "file": "lessons/03-broadcasting.md", "minutes": 25, "skills": ["np-broadcasting"],
+        "objectives": ["Replace loops with vectorized expressions", "Apply broadcasting rules", "Aggregate along axes"]},
+       {"id": "np-pandas", "title": "pandas DataFrames and Matplotlib", "file": "lessons/04-pandas.md", "minutes": 30, "skills": ["np-pandas"],
+        "objectives": ["Load and inspect DataFrames", "Filter, group and aggregate", "Save a chart with Matplotlib"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "np-fc-shape", "lesson": "np-arrays", "front": "`np.zeros((3, 4)).shape`?", "back": "`(3, 4)` — 3 rows, 4 columns."},
+    {"id": "np-fc-mask", "lesson": "np-indexing", "front": "Select the elements of `a` greater than 10?", "back": "`a[a > 10]` — a boolean mask selects matching elements."},
+    {"id": "np-fc-axis", "lesson": "np-broadcasting", "front": "`m.sum(axis=0)` on a 2-D array?", "back": "Sums down the rows: one result per column."},
+    {"id": "np-fc-groupby", "lesson": "np-pandas", "front": "Average price per category in pandas?", "back": "`df.groupby(\"category\")[\"price\"].mean()`"}
+  ]
+}

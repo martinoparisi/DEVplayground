@@ -1,0 +1,26 @@
+{
+  "title": "Bash Scripting",
+  "summary": "Lo scripting di shell, dalle variabili e le pipe all'elaborazione del testo con grep/sed/awk, script robusti con funzioni e gestione degli errori, e il lavoro con i file — eseguito in una sandbox dove gli script non possono toccare i tuoi file. Gli esempi restano compatibili con la Bash 3.2 inclusa in macOS.",
+  "modules": {
+    "bash-m1": {"title": "Primi script", "summary": "Variabili, virgolette, condizioni, pipe e strumenti per il testo."},
+    "bash-m2": {"title": "Script veri", "summary": "Funzioni, gestione degli errori e file."}
+  },
+  "lessons": {
+    "bash-intro": {"title": "Variabili, virgolette e pipe", "objectives": ["Usare le variabili e mettere sempre le espansioni tra virgolette", "Diramarsi in base a codici di uscita e test", "Combinare comandi con pipe e cicli"]},
+    "bash-text": {"title": "grep, sed, awk e compagnia", "objectives": ["Filtrare righe con grep", "Trasformare testo con sed", "Calcolare su colonne con awk, sort e uniq"]},
+    "bash-scripts": {"title": "Funzioni, argomenti e sicurezza", "objectives": ["Scrivere funzioni con variabili locali", "Gestire argomenti e istruzioni case", "Fallire subito con set -euo pipefail"]},
+    "bash-files": {"title": "File, cicli e here-document", "objectives": ["Creare ed esaminare file e directory", "Leggere l'input riga per riga", "Usare find, here-doc e trap"]}
+  },
+  "skills": {
+    "bash-basics": "Basi della shell",
+    "bash-text": "Elaborazione del testo",
+    "bash-scripts": "Funzioni e script robusti",
+    "bash-files": "File e cicli"
+  },
+  "flashcards": {
+    "bash-fc-quote": {"front": "Perché scrivere `\"$file\"` invece di `$file`?", "back": "Le espansioni senza virgolette vengono divise sugli spazi ed espanse come glob; le virgolette mantengono il valore come un solo argomento."},
+    "bash-fc-awk": {"front": "Stampare la seconda colonna di un input separato da spazi?", "back": "`awk '{ print $2 }'`"},
+    "bash-fc-strict": {"front": "Che cosa fa `set -euo pipefail`?", "back": "Esce in caso di errore (-e) e di variabili non impostate (-u), e fa fallire una pipeline se fallisce uno qualsiasi dei suoi comandi (pipefail)."},
+    "bash-fc-read": {"front": "Leggere un file riga per riga in modo sicuro?", "back": "`while IFS= read -r line; do ...; done < file`"}
+  }
+}

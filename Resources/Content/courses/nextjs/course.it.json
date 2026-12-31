@@ -1,0 +1,25 @@
+{
+  "title": "Next.js Essentials",
+  "summary": "Il modello mentale dell'App Router: routing basato sui file e layout, Server e Client Component, caricamento dei dati e cache, Route Handler e middleware. Gli esercizi eseguono i mattoni veri — componenti React nell'anteprima e gestori Request/Response standard Web in Node; creare un progetto Next.js completo richiede npm nel tuo terminale (la lezione 4 mostra come).",
+  "modules": {
+    "next-m1": {"title": "L'App Router", "summary": "Route, layout e tipi di componenti."},
+    "next-m2": {"title": "Dati e produzione", "summary": "Caricamento dei dati, API, middleware e deploy."}
+  },
+  "lessons": {
+    "next-routing": {"title": "Routing con il file system", "objectives": ["Associare le cartelle agli URL", "Usare segmenti dinamici e layout", "Navigare con Link"]},
+    "next-components": {"title": "Server e Client Component", "objectives": ["Decidere cosa gira sul server e cosa nel browser", "Marcare i componenti interattivi con 'use client'", "Passare dati dai server component ai client component"]},
+    "next-data": {"title": "Caricamento dei dati e Route Handler", "objectives": ["Caricare dati nei Server Component async", "Controllare cache e rivalidazione", "Scrivere Route Handler GET/POST"]},
+    "next-deploy": {"title": "Middleware, build e deploy", "objectives": ["Reindirizzare e riscrivere con il middleware", "Capire il rendering statico e dinamico", "Creare, compilare e pubblicare un progetto"]}
+  },
+  "skills": {
+    "next-routing": "Routing basato sui file e layout",
+    "next-components": "Server e Client Component",
+    "next-data": "Caricamento dei dati e Route Handler",
+    "next-deploy": "Middleware, build e deploy"
+  },
+  "flashcards": {
+    "next-fc-route": {"front": "Quale file fa mostrare `/blog/hello`?", "back": "`app/blog/[slug]/page.tsx` (con params.slug = \"hello\") oppure `app/blog/hello/page.tsx`."},
+    "next-fc-client": {"front": "Quando serve 'use client'?", "back": "Quando un componente usa stato, effetti, gestori di eventi o API del browser. Tutto il resto può restare un Server Component."},
+    "next-fc-handler": {"front": "Route Handler per GET /api/hello?", "back": "`app/api/hello/route.ts` che esporta `export async function GET(request) { return Response.json({...}) }`"}
+  }
+}

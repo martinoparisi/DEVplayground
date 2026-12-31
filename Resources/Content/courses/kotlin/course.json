@@ -1,0 +1,31 @@
+{
+  "id": "kotlin-essentials", "technology": "kotlin", "title": "Kotlin Essentials", "level": "beginner", "status": "complete",
+  "summary": "Concise, null-safe Kotlin on the JVM: values and functions, null safety, collections with lambdas, and data/sealed classes — compiled with kotlinc (Homebrew or the optional download).",
+  "skills": [
+    {"id": "kt-basics", "name": "Kotlin syntax"},
+    {"id": "kt-null", "name": "Null safety"},
+    {"id": "kt-collections", "name": "Collections and lambdas"},
+    {"id": "kt-classes", "name": "Classes, data and sealed types"}
+  ],
+  "modules": [
+    {"id": "kt-m1", "title": "Language basics", "summary": "Values, functions and null safety.",
+     "lessons": [
+       {"id": "kt-basics", "title": "val, var and functions", "file": "lessons/01-basics.md", "minutes": 20, "skills": ["kt-basics"],
+        "objectives": ["Prefer val over var", "Write expression-bodied functions with default arguments", "Use when and string templates"]},
+       {"id": "kt-null", "title": "Null safety", "file": "lessons/02-null.md", "minutes": 20, "skills": ["kt-null"],
+        "objectives": ["Distinguish String and String?", "Use ?., ?: and let", "Avoid !!"]}
+     ]},
+    {"id": "kt-m2", "title": "Modelling and data", "summary": "Collections, lambdas and classes.",
+     "lessons": [
+       {"id": "kt-collections", "title": "Collections and lambdas", "file": "lessons/03-collections.md", "minutes": 25, "skills": ["kt-collections"],
+        "objectives": ["Transform lists with map/filter", "Group and aggregate data", "Write lambdas with it"]},
+       {"id": "kt-classes", "title": "Data classes and sealed hierarchies", "file": "lessons/04-classes.md", "minutes": 25, "skills": ["kt-classes"],
+        "objectives": ["Create data classes and copy them", "Model states with sealed classes and exhaustive when"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "kt-fc-val", "lesson": "kt-basics", "front": "val vs var?", "back": "`val` is read-only (assigned once), `var` can be reassigned. Prefer `val`."},
+    {"id": "kt-fc-elvis", "lesson": "kt-null", "front": "What does `name ?: \"anonymous\"` evaluate to?", "back": "`name` if it isn't null, otherwise \"anonymous\" (the Elvis operator)."},
+    {"id": "kt-fc-data", "lesson": "kt-classes", "front": "What does `data class` generate?", "back": "equals/hashCode, toString, copy() and componentN() for destructuring, from the primary constructor's properties."}
+  ]
+}

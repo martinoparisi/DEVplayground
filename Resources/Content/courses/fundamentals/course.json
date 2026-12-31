@@ -1,0 +1,40 @@
+{
+  "id": "fundamentals-core",
+  "technology": "fundamentals",
+  "title": "How Programs Think",
+  "summary": "The ideas behind every language: precise instructions, changing state, decisions, repetition, breaking problems down and debugging. Examples run in Python.",
+  "level": "beginner",
+  "status": "complete",
+  "skills": [
+    {"id": "fun-algorithms", "name": "Algorithms & precision"},
+    {"id": "fun-state", "name": "State & tracing"},
+    {"id": "fun-flow", "name": "Control flow"},
+    {"id": "fun-decomposition", "name": "Decomposition"},
+    {"id": "fun-debugging", "name": "Debugging"}
+  ],
+  "modules": [
+    {"id": "fun-m1", "title": "Thinking like a computer", "summary": "What instructions and state really are.",
+     "lessons": [
+       {"id": "fun-algorithms", "title": "Algorithms and precise instructions", "file": "lessons/01-algorithms.md", "minutes": 12, "skills": ["fun-algorithms"],
+        "objectives": ["Define an algorithm and its properties", "Turn a vague task into unambiguous steps", "Explain what interpreters and compilers do"]},
+       {"id": "fun-state", "title": "State and tracing", "file": "lessons/02-state.md", "minutes": 15, "skills": ["fun-state"],
+        "objectives": ["Describe program state as the current values of variables", "Trace a program with a trace table", "Predict output by tracing instead of guessing"]},
+       {"id": "fun-flow", "title": "Sequence, selection, repetition", "file": "lessons/03-flow.md", "minutes": 15, "skills": ["fun-flow"],
+        "objectives": ["Recognise the three building blocks of control flow", "Write pseudocode with decisions and loops", "Identify loop termination conditions"]}
+     ]},
+    {"id": "fun-m2", "title": "Solving problems", "summary": "Strategies you will use in every language.",
+     "lessons": [
+       {"id": "fun-decomposition", "title": "Breaking problems down", "file": "lessons/04-decomposition.md", "minutes": 15, "skills": ["fun-decomposition"],
+        "objectives": ["Split a problem into sub-problems", "Design functions with clear inputs and outputs", "Test pieces before combining them"]},
+       {"id": "fun-debugging", "title": "Debugging systematically", "file": "lessons/05-debugging.md", "minutes": 18, "skills": ["fun-debugging"],
+        "objectives": ["Classify syntax, runtime and logic errors", "Use error messages and print-tracing to locate bugs", "Narrow down a bug by halving the search space"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "fun-fc-algorithm", "lesson": "fun-algorithms", "front": "What makes a list of steps an *algorithm*?", "back": "Each step is **unambiguous**, the steps are **ordered**, and the process **terminates** with a result."},
+    {"id": "fun-fc-state", "lesson": "fun-state", "front": "What is a program's *state*?", "back": "The current values of all its variables (plus where execution currently is)."},
+    {"id": "fun-fc-flow", "lesson": "fun-flow", "front": "The three building blocks of control flow?", "back": "**Sequence**, **selection** (if/else) and **repetition** (loops)."},
+    {"id": "fun-fc-decompose", "lesson": "fun-decomposition", "front": "What should a well-designed function have?", "back": "One job, clear inputs (parameters), a clear output (return value), and no hidden dependencies."},
+    {"id": "fun-fc-logic", "lesson": "fun-debugging", "front": "Which kind of error produces no message at all?", "back": "A **logic error**: the program runs but does the wrong thing. Only tests or careful tracing reveal it."}
+  ]
+}

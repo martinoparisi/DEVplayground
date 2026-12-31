@@ -1,0 +1,121 @@
+{
+  "id": "go-essentials",
+  "technology": "go",
+  "title": "Go Essentials",
+  "level": "beginner",
+  "status": "complete",
+  "summary": "Go's small, practical core: types, slices and maps, structs and interfaces, explicit errors and goroutines with channels — built with the go toolchain (locally or in the optional Docker image).",
+  "skills": [
+    {
+      "id": "go-basics",
+      "name": "Go syntax and types"
+    },
+    {
+      "id": "go-collections",
+      "name": "Slices and maps"
+    },
+    {
+      "id": "go-types",
+      "name": "Structs, methods and interfaces"
+    },
+    {
+      "id": "go-concurrency",
+      "name": "Errors and goroutines"
+    },
+    {
+      "id": "go-project",
+      "name": "Building a web service"
+    }
+  ],
+  "modules": [
+    {
+      "id": "go-m1",
+      "title": "The language",
+      "summary": "Syntax, collections and types.",
+      "lessons": [
+        {
+          "id": "go-basics",
+          "title": "Packages, variables and functions",
+          "file": "lessons/01-basics.md",
+          "minutes": 20,
+          "skills": [
+            "go-basics"
+          ],
+          "objectives": [
+            "Structure a main package",
+            "Declare variables with var and :=",
+            "Return multiple values"
+          ]
+        },
+        {
+          "id": "go-collections",
+          "title": "Slices and maps",
+          "file": "lessons/02-collections.md",
+          "minutes": 25,
+          "skills": [
+            "go-collections"
+          ],
+          "objectives": [
+            "Grow slices with append",
+            "Count and look up with maps",
+            "Iterate with range"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "go-m2",
+      "title": "Programs that scale",
+      "summary": "Interfaces, errors and concurrency.",
+      "lessons": [
+        {
+          "id": "go-types",
+          "title": "Structs, methods and interfaces",
+          "file": "lessons/03-types.md",
+          "minutes": 25,
+          "skills": [
+            "go-types"
+          ],
+          "objectives": [
+            "Attach methods to types",
+            "Satisfy interfaces implicitly"
+          ]
+        },
+        {
+          "id": "go-concurrency",
+          "title": "Errors, goroutines and channels",
+          "file": "lessons/04-concurrency.md",
+          "minutes": 30,
+          "skills": [
+            "go-concurrency"
+          ],
+          "objectives": [
+            "Return and wrap errors",
+            "Run work concurrently with goroutines",
+            "Communicate through channels and WaitGroup"
+          ]
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "go-fc-short",
+      "lesson": "go-basics",
+      "front": "`x := 5` vs `var x int = 5`?",
+      "back": "Same result; `:=` declares and infers the type but only works inside functions."
+    },
+    {
+      "id": "go-fc-iface",
+      "lesson": "go-types",
+      "front": "How does a type implement an interface in Go?",
+      "back": "Implicitly: by having all the interface's methods. There is no `implements` keyword."
+    },
+    {
+      "id": "go-fc-err",
+      "lesson": "go-concurrency",
+      "front": "Idiomatic Go error check?",
+      "back": "`if err != nil { return ..., err }` right after the call."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "c-proj-word-index",
+  "title": "Word frequency index in C",
+  "technology": "c",
+  "level": "intermediate",
+  "summary": "Build the data structures other languages give you for free: a growable array of strings, a hash map with separate chaining, and a program that uses both to find the most frequent words of a text — managing every byte of memory yourself.",
+  "objectives": ["Implement a dynamic array with amortised O(1) append", "Implement a hash map with chaining", "Combine data structures in a complete program without leaks"],
+  "requirements": ["The array doubles its capacity when full and owns copies of its strings", "The map hashes keys with djb2 and resolves collisions with linked lists", "Every malloc has a matching free", "The program prints the top 5 words, ties alphabetically"],
+  "milestones": ["c-proj-index-1", "c-proj-index-2", "c-proj-index-3"],
+  "review": ["Ownership of every allocation is clear (who frees it?)", "malloc/realloc results are checked", "No fixed-size buffers that can overflow", "Functions are small and named after what they do"],
+  "skills": ["c-project", "c-memory", "c-structs"]
+}

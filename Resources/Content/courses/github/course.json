@@ -1,0 +1,32 @@
+{
+  "id": "github-essentials", "technology": "github", "title": "GitHub Workflows", "level": "beginner", "status": "complete",
+  "summary": "Collaborating through GitHub: remotes, cloning, pushing and pulling; feature branches and pull requests; GitHub Actions for CI; tags and releases. Git commands run for real against local bare repositories standing in for GitHub (the sandbox has no internet), and workflow files are checked by the built-in YAML checker.",
+  "skills": [
+    {"id": "gh-remotes", "name": "Remotes, push and pull"},
+    {"id": "gh-prs", "name": "Branches and pull requests"},
+    {"id": "gh-actions", "name": "GitHub Actions"},
+    {"id": "gh-releases", "name": "Tags, releases and collaboration"}
+  ],
+  "modules": [
+    {"id": "gh-m1", "title": "Working with a remote", "summary": "Remotes and pull requests.",
+     "lessons": [
+       {"id": "gh-remotes", "title": "Remotes, clone, push and pull", "file": "lessons/01-remotes.md", "minutes": 25, "skills": ["gh-remotes"],
+        "objectives": ["Clone a repository", "Push commits and set upstreams", "Pull and resolve divergence"]},
+       {"id": "gh-prs", "title": "Feature branches and pull requests", "file": "lessons/02-prs.md", "minutes": 25, "skills": ["gh-prs"],
+        "objectives": ["Work on feature branches", "Open and review pull requests", "Choose merge, squash or rebase"]}
+     ]},
+    {"id": "gh-m2", "title": "Automation and releases", "summary": "Actions, tags and project hygiene.",
+     "lessons": [
+       {"id": "gh-actions", "title": "GitHub Actions", "file": "lessons/03-actions.md", "minutes": 25, "skills": ["gh-actions"],
+        "objectives": ["Write a workflow triggered on push and pull requests", "Use actions, matrices and secrets"]},
+       {"id": "gh-releases", "title": "Tags, releases and collaboration", "file": "lessons/04-releases.md", "minutes": 20, "skills": ["gh-releases"],
+        "objectives": ["Version with annotated tags", "Use issues, forks and branch protection", "Automate with the gh CLI"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "gh-fc-upstream", "lesson": "gh-remotes", "front": "Push a new branch and track it?", "back": "`git push -u origin feature-x`"},
+    {"id": "gh-fc-squash", "lesson": "gh-prs", "front": "Squash merge?", "back": "Combines all commits of a pull request into one commit on the target branch."},
+    {"id": "gh-fc-on", "lesson": "gh-actions", "front": "Workflow key that lists triggering events?", "back": "`on:` (e.g. `push`, `pull_request`, `schedule`, `workflow_dispatch`)"},
+    {"id": "gh-fc-tag", "lesson": "gh-releases", "front": "Create an annotated tag for version 1.2.0?", "back": "`git tag -a v1.2.0 -m \"Release 1.2.0\"` then `git push origin v1.2.0`"}
+  ]
+}

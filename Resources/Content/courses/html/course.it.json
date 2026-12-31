@@ -1,0 +1,29 @@
+{
+  "title": "HTML Essentials",
+  "summary": "Strutturare correttamente le pagine web: documenti, testo, link e immagini, liste e tabelle, form, elementi semantici, accessibilità e metadati — con anteprime dal vivo ed esercizi verificati automaticamente.",
+  "modules": {
+    "html-m1": {"title": "Pagine e contenuti", "summary": "Elementi, attributi e contenuto di una pagina."},
+    "html-m2": {"title": "Interazione e significato", "summary": "Form, semantica, accessibilità e metadati."}
+  },
+  "lessons": {
+    "html-structure": {"title": "Struttura del documento ed elementi", "objectives": ["Scrivere uno scheletro HTML5 valido", "Spiegare elementi, attributi e annidamento", "Usare i titoli in una gerarchia corretta"]},
+    "html-links-media": {"title": "Testo, link e immagini", "objectives": ["Strutturare paragrafi ed enfasi in modo significativo", "Creare link relativi e assoluti", "Aggiungere immagini con un testo alternativo utile"]},
+    "html-lists-tables": {"title": "Liste e tabelle", "objectives": ["Scegliere tra liste ordinate, non ordinate e di descrizioni", "Costruire tabelle accessibili con intestazioni e didascalia"]},
+    "html-forms": {"title": "Form", "objectives": ["Dare un'etichetta a ogni controllo dei form", "Scegliere tipi di input che aiutano gli utenti", "Usare gli attributi di validazione integrati"]},
+    "html-semantics": {"title": "Semantica, accessibilità e metadati", "objectives": ["Strutturare una pagina con gli elementi di area", "Spiegare perché la semantica conta per le tecnologie assistive e la SEO", "Aggiungere metadati all'head del documento"]}
+  },
+  "skills": {
+    "html-structure": "Struttura del documento",
+    "html-content": "Testo, link e media",
+    "html-data": "Liste e tabelle",
+    "html-forms": "Form",
+    "html-semantics": "Semantica e accessibilità"
+  },
+  "flashcards": {
+    "html-fc-doctype": {"front": "La prima riga di ogni documento HTML5?", "back": "`<!doctype html>` — fa usare ai browser la modalità standard."},
+    "html-fc-alt": {"front": "Che cosa deve descrivere il testo `alt` di un'immagine?", "back": "Lo **scopo/contenuto** dell'immagine per chi non può vederla. Le immagini decorative ricevono `alt=\"\"`."},
+    "html-fc-th": {"front": "Come fa un lettore di schermo a sapere quali celle sono intestazioni?", "back": "Le celle di intestazione usano `<th>` (con `scope=\"col\"` o `scope=\"row\"`), non `<td>` con uno stile."},
+    "html-fc-label": {"front": "Come colleghi un'etichetta a un input?", "back": "`<label for=\"email\">` abbinata a `<input id=\"email\">`, oppure racchiudi l'input dentro l'etichetta."},
+    "html-fc-landmarks": {"front": "Nomina quattro elementi di area (landmark).", "back": "`<header>`, `<nav>`, `<main>`, `<footer>` (anche `<aside>` e `<section>` con un titolo)."}
+  }
+}

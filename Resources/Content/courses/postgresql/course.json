@@ -1,0 +1,32 @@
+{
+  "id": "postgresql-essentials", "technology": "postgresql", "title": "PostgreSQL Essentials", "level": "intermediate", "status": "complete",
+  "summary": "PostgreSQL beyond basic SQL: its type system, CTEs and window functions, JSONB and arrays, indexes, transactions and upserts — run against a real PostgreSQL 16 server in Docker (optional; enable it in Settings › Runtimes).",
+  "skills": [
+    {"id": "pg-types", "name": "Types and constraints"},
+    {"id": "pg-analytics", "name": "CTEs and window functions"},
+    {"id": "pg-json", "name": "JSONB and arrays"},
+    {"id": "pg-performance", "name": "Indexes, transactions and upserts"}
+  ],
+  "modules": [
+    {"id": "pg-m1", "title": "Modelling and querying", "summary": "Types, CTEs and window functions.",
+     "lessons": [
+       {"id": "pg-types", "title": "Types, identity columns and constraints", "file": "lessons/01-types.md", "minutes": 25, "skills": ["pg-types"],
+        "objectives": ["Choose PostgreSQL types (numeric, text, timestamptz, boolean)", "Generate keys with identity columns", "Protect data with constraints"]},
+       {"id": "pg-analytics", "title": "CTEs and window functions", "file": "lessons/02-analytics.md", "minutes": 30, "skills": ["pg-analytics"],
+        "objectives": ["Structure queries with WITH", "Rank and number rows with window functions", "Compute running totals"]}
+     ]},
+    {"id": "pg-m2", "title": "PostgreSQL superpowers", "summary": "Semi-structured data, performance and safety.",
+     "lessons": [
+       {"id": "pg-json", "title": "JSONB and arrays", "file": "lessons/03-json.md", "minutes": 25, "skills": ["pg-json"],
+        "objectives": ["Store and query JSONB", "Use array columns and ANY", "Know when to normalise instead"]},
+       {"id": "pg-performance", "title": "Indexes, transactions and upserts", "file": "lessons/04-performance.md", "minutes": 30, "skills": ["pg-performance"],
+        "objectives": ["Read EXPLAIN output", "Choose B-tree and GIN indexes", "Write upserts with ON CONFLICT inside transactions"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "pg-fc-identity", "lesson": "pg-types", "front": "Modern auto-increment primary key in PostgreSQL?", "back": "`id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY`"},
+    {"id": "pg-fc-window", "lesson": "pg-analytics", "front": "Rank products by price within each category?", "back": "`RANK() OVER (PARTITION BY category ORDER BY price DESC)`"},
+    {"id": "pg-fc-jsonb", "lesson": "pg-json", "front": "`->` vs `->>` on JSONB?", "back": "`->` returns JSONB, `->>` returns text."},
+    {"id": "pg-fc-upsert", "lesson": "pg-performance", "front": "Insert or update on a unique key?", "back": "`INSERT … ON CONFLICT (key) DO UPDATE SET col = EXCLUDED.col`"}
+  ]
+}

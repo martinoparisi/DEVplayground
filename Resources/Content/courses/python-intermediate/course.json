@@ -1,0 +1,343 @@
+{
+  "id": "python-intermediate",
+  "technology": "python",
+  "title": "Python Intermediate",
+  "summary": "The next step after the foundations: iterators and generators, functions as values and decorators, dataclasses and special methods, the standard library's power tools, context managers, custom exceptions and automated tests — idiomatic Python you will meet in every real codebase.",
+  "level": "intermediate",
+  "status": "complete",
+  "skills": [
+    {
+      "id": "py2-iteration",
+      "name": "Iterators and generators"
+    },
+    {
+      "id": "py2-idioms",
+      "name": "Idiomatic iteration"
+    },
+    {
+      "id": "py2-functions",
+      "name": "Advanced functions"
+    },
+    {
+      "id": "py2-decorators",
+      "name": "Closures and decorators"
+    },
+    {
+      "id": "py2-typing",
+      "name": "Type hints"
+    },
+    {
+      "id": "py2-dataclasses",
+      "name": "Dataclasses"
+    },
+    {
+      "id": "py2-dunder",
+      "name": "Special methods"
+    },
+    {
+      "id": "py2-stdlib",
+      "name": "Standard library collections"
+    },
+    {
+      "id": "py2-io",
+      "name": "Files and JSON"
+    },
+    {
+      "id": "py2-robust",
+      "name": "Context managers and exceptions"
+    },
+    {
+      "id": "py2-testing",
+      "name": "Automated testing"
+    }
+  ],
+  "modules": [
+    {
+      "id": "py2-m1",
+      "title": "Pythonic iteration",
+      "summary": "Produce values lazily and loop the way Python intends.",
+      "lessons": [
+        {
+          "id": "py2-generators",
+          "title": "Iterators and generators",
+          "file": "lessons/01-generators.md",
+          "minutes": 20,
+          "skills": [
+            "py2-iteration"
+          ],
+          "objectives": [
+            "Explain the iterator protocol behind every for loop",
+            "Write generator functions with yield",
+            "Build lazy pipelines that process one item at a time"
+          ]
+        },
+        {
+          "id": "py2-idioms",
+          "title": "Unpacking, zip, enumerate and sorting",
+          "file": "lessons/02-idioms.md",
+          "minutes": 18,
+          "skills": [
+            "py2-idioms"
+          ],
+          "objectives": [
+            "Unpack sequences, including with * for the rest",
+            "Loop over several sequences with zip and enumerate",
+            "Sort by any criterion with key functions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "py2-m2",
+      "title": "Functions in depth",
+      "summary": "Flexible parameters, functions as values, decorators and type hints.",
+      "lessons": [
+        {
+          "id": "py2-params",
+          "title": "Flexible parameters",
+          "file": "lessons/03-params.md",
+          "minutes": 16,
+          "skills": [
+            "py2-functions"
+          ],
+          "objectives": [
+            "Accept any number of arguments with *args and **kwargs",
+            "Force clarity with keyword-only parameters",
+            "Avoid the mutable default argument trap"
+          ]
+        },
+        {
+          "id": "py2-decorators",
+          "title": "Closures and decorators",
+          "file": "lessons/04-decorators.md",
+          "minutes": 22,
+          "skills": [
+            "py2-decorators"
+          ],
+          "objectives": [
+            "Explain what a closure remembers",
+            "Write a decorator with functools.wraps",
+            "Cache results with functools.lru_cache"
+          ]
+        },
+        {
+          "id": "py2-typing",
+          "title": "Type hints",
+          "file": "lessons/05-typing.md",
+          "minutes": 14,
+          "skills": [
+            "py2-typing"
+          ],
+          "objectives": [
+            "Annotate parameters, return values and collections",
+            "Use Optional and union types",
+            "Explain what hints do — and don't do — at runtime"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "py2-m3",
+      "title": "Objects in depth",
+      "summary": "Classes that hold data cleanly and behave like built-in types.",
+      "lessons": [
+        {
+          "id": "py2-dataclasses",
+          "title": "Dataclasses",
+          "file": "lessons/06-dataclasses.md",
+          "minutes": 18,
+          "skills": [
+            "py2-dataclasses"
+          ],
+          "objectives": [
+            "Declare data classes with defaults and factories",
+            "Make instances immutable and comparable",
+            "Validate fields in __post_init__"
+          ]
+        },
+        {
+          "id": "py2-dunder",
+          "title": "Special methods and properties",
+          "file": "lessons/07-dunder.md",
+          "minutes": 22,
+          "skills": [
+            "py2-dunder"
+          ],
+          "objectives": [
+            "Give objects a useful repr and equality",
+            "Support len, iteration, indexing and operators",
+            "Compute attributes with @property"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "py2-m4",
+      "title": "Standard library power tools",
+      "summary": "Specialised collections, files and JSON.",
+      "lessons": [
+        {
+          "id": "py2-collections",
+          "title": "collections: Counter, defaultdict, deque",
+          "file": "lessons/08-collections.md",
+          "minutes": 18,
+          "skills": [
+            "py2-stdlib"
+          ],
+          "objectives": [
+            "Count with Counter and read the most common items",
+            "Group with defaultdict",
+            "Use deque as a fast queue and a sliding window"
+          ]
+        },
+        {
+          "id": "py2-files-json",
+          "title": "pathlib and JSON",
+          "file": "lessons/09-files-json.md",
+          "minutes": 16,
+          "skills": [
+            "py2-io"
+          ],
+          "objectives": [
+            "Build and inspect paths with pathlib",
+            "Read and write text files safely",
+            "Convert between Python data and JSON"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "py2-m5",
+      "title": "Robust code",
+      "summary": "Clean-up you can rely on, errors that explain themselves, and tests.",
+      "lessons": [
+        {
+          "id": "py2-context",
+          "title": "Context managers and custom exceptions",
+          "file": "lessons/10-context.md",
+          "minutes": 20,
+          "skills": [
+            "py2-robust"
+          ],
+          "objectives": [
+            "Use with to guarantee clean-up",
+            "Write a context manager with contextlib",
+            "Design an exception hierarchy and chain errors with raise … from"
+          ]
+        },
+        {
+          "id": "py2-testing",
+          "title": "Automated tests with unittest",
+          "file": "lessons/11-testing.md",
+          "minutes": 20,
+          "skills": [
+            "py2-testing"
+          ],
+          "objectives": [
+            "Write test cases with unittest",
+            "Check results, errors and edge cases",
+            "Run a test suite and read its report"
+          ]
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "py2-fc-iter",
+      "lesson": "py2-generators",
+      "front": "What two methods make up the iterator protocol?",
+      "back": "`__iter__()` returns the iterator itself, `__next__()` returns the next value or raises `StopIteration` when there are no more."
+    },
+    {
+      "id": "py2-fc-yield",
+      "lesson": "py2-generators",
+      "front": "What happens when you call a generator function?",
+      "back": "Nothing runs yet: it returns a **generator object**. The body runs step by step, pausing at each `yield`, as values are requested."
+    },
+    {
+      "id": "py2-fc-star",
+      "lesson": "py2-idioms",
+      "front": "What does `first, *rest = [1, 2, 3, 4]` assign?",
+      "back": "`first = 1` and `rest = [2, 3, 4]` — the starred name collects the remaining items into a list."
+    },
+    {
+      "id": "py2-fc-key",
+      "lesson": "py2-idioms",
+      "front": "How do you sort words by length, longest first?",
+      "back": "`sorted(words, key=len, reverse=True)` — `key` computes the value to compare for each item."
+    },
+    {
+      "id": "py2-fc-kwargs",
+      "lesson": "py2-params",
+      "front": "What are `*args` and `**kwargs` inside a function?",
+      "back": "`args` is a **tuple** of extra positional arguments, `kwargs` a **dict** of extra keyword arguments."
+    },
+    {
+      "id": "py2-fc-default",
+      "lesson": "py2-params",
+      "front": "Why is `def f(items=[])` a bug?",
+      "back": "The default list is created **once**, when the function is defined, and shared by every call. Use `items=None` and create a new list inside."
+    },
+    {
+      "id": "py2-fc-closure",
+      "lesson": "py2-decorators",
+      "front": "What is a closure?",
+      "back": "An inner function that **remembers variables** from the enclosing function's scope, even after that function has returned."
+    },
+    {
+      "id": "py2-fc-wraps",
+      "lesson": "py2-decorators",
+      "front": "Why use `@functools.wraps(func)` in a decorator?",
+      "back": "It copies the name, docstring and other metadata of the original function onto the wrapper, so the decorated function still looks like itself."
+    },
+    {
+      "id": "py2-fc-hints",
+      "lesson": "py2-typing",
+      "front": "Does Python check type hints when the program runs?",
+      "back": "No. Hints are documentation for people and tools (editors, type checkers like mypy); the interpreter ignores them."
+    },
+    {
+      "id": "py2-fc-frozen",
+      "lesson": "py2-dataclasses",
+      "front": "What does `@dataclass(frozen=True)` give you?",
+      "back": "Instances whose fields can't be reassigned (attempts raise an error), which also makes them hashable — usable as dict keys and set items."
+    },
+    {
+      "id": "py2-fc-repr",
+      "lesson": "py2-dunder",
+      "front": "`__repr__` vs `__str__`?",
+      "back": "`__repr__` is the unambiguous developer view (used in the REPL, in lists, in logs); `__str__` is the friendly text for `print`. Without `__str__`, Python uses `__repr__`."
+    },
+    {
+      "id": "py2-fc-counter",
+      "lesson": "py2-collections",
+      "front": "How do you get the three most frequent words?",
+      "back": "`Counter(words).most_common(3)` — a list of `(word, count)` pairs, highest count first."
+    },
+    {
+      "id": "py2-fc-json",
+      "lesson": "py2-files-json",
+      "front": "`json.dumps` vs `json.dump`?",
+      "back": "`dumps` returns a **string**; `dump` writes to an open **file**. Same for `loads` / `load`."
+    },
+    {
+      "id": "py2-fc-with",
+      "lesson": "py2-context",
+      "front": "What does a `with` block guarantee?",
+      "back": "The context manager's exit code runs when the block ends — normally **or because of an exception** — e.g. a file is always closed."
+    },
+    {
+      "id": "py2-fc-from",
+      "lesson": "py2-context",
+      "front": "What does `raise ConfigError(...) from err` do?",
+      "back": "Raises the new exception and records `err` as its **cause**, so the traceback shows both: what failed and why."
+    },
+    {
+      "id": "py2-fc-test",
+      "lesson": "py2-testing",
+      "front": "How does unittest find the tests in a `TestCase`?",
+      "back": "It runs every method whose name starts with `test`, each on a fresh instance, calling `setUp` before each one."
+    }
+  ]
+}

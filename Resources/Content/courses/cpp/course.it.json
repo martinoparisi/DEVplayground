@@ -1,0 +1,25 @@
+{
+  "title": "C++ Essentials",
+  "summary": "Il C++ moderno per chi conosce un po' di C: la libreria standard, classi e RAII, smart pointer e template — compilato davvero con clang++ (C++20).",
+  "modules": {
+    "cpp-m1": {"title": "Dal C al C++", "summary": "Stream, stringhe, riferimenti e la libreria standard."},
+    "cpp-m2": {"title": "Oggetti e risorse", "summary": "Classi, RAII, smart pointer e template."}
+  },
+  "lessons": {
+    "cpp-basics": {"title": "Ciao, C++ moderno", "objectives": ["Usare iostream, std::string e auto", "Passare valori per riferimento", "Ciclare con il for su intervalli"]},
+    "cpp-stl": {"title": "Contenitori e algoritmi", "objectives": ["Memorizzare dati in vector e map", "Ordinare e cercare con <algorithm>", "Scrivere lambda"]},
+    "cpp-classes": {"title": "Classi e RAII", "objectives": ["Definire classi con costruttori e metodi const", "Spiegare RAII e i distruttori"]},
+    "cpp-memory": {"title": "Smart pointer, spostamenti e template", "objectives": ["Possedere oggetti sull'heap con unique_ptr e shared_ptr", "Spiegare che cosa fa std::move", "Scrivere un template di funzione"]}
+  },
+  "skills": {
+    "cpp-basics": "Sintassi e stream del C++",
+    "cpp-stl": "Contenitori e algoritmi della STL",
+    "cpp-classes": "Classi e RAII",
+    "cpp-memory": "Smart pointer, spostamenti e template"
+  },
+  "flashcards": {
+    "cpp-fc-ref": {"front": "Che cosa significa `const std::string& s` come parametro?", "back": "Un riferimento di sola lettura: non viene fatta nessuna copia e la funzione non può modificare la stringa di chi chiama."},
+    "cpp-fc-raii": {"front": "RAII in una frase?", "back": "Lega la vita di una risorsa a un oggetto: acquisiscila nel costruttore, rilasciala nel distruttore."},
+    "cpp-fc-unique": {"front": "unique_ptr contro shared_ptr?", "back": "unique_ptr ha esattamente un proprietario (si può spostare, non copiare); shared_ptr conta i proprietari e libera l'oggetto quando sparisce l'ultimo."}
+  }
+}

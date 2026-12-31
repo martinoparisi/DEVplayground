@@ -1,0 +1,31 @@
+{
+  "id": "spring-boot-essentials", "technology": "spring-boot", "title": "Spring Boot Essentials", "level": "intermediate", "status": "complete",
+  "summary": "How Spring Boot apps are built — the IoC container and dependency injection, REST controllers, repositories and validation — by implementing each mechanism in plain Java (reflection and annotations, run with the JDK). Generating and running a real Spring Boot project needs Maven/Gradle and the internet (lesson 4).",
+  "skills": [
+    {"id": "sb-di", "name": "IoC container and beans"},
+    {"id": "sb-web", "name": "REST controllers"},
+    {"id": "sb-data", "name": "Repositories and data"},
+    {"id": "sb-validation", "name": "Validation and error handling"}
+  ],
+  "modules": [
+    {"id": "sb-m1", "title": "The Spring model", "summary": "Beans, injection and controllers.",
+     "lessons": [
+       {"id": "sb-di", "title": "Beans and dependency injection", "file": "lessons/01-di.md", "minutes": 25, "skills": ["sb-di"],
+        "objectives": ["Explain inversion of control", "Declare beans with stereotypes", "Use constructor injection"]},
+       {"id": "sb-web", "title": "REST controllers", "file": "lessons/02-web.md", "minutes": 30, "skills": ["sb-web"],
+        "objectives": ["Map HTTP requests with annotations", "Bind path variables and request bodies", "Return ResponseEntity with status codes"]}
+     ]},
+    {"id": "sb-m2", "title": "Data and robustness", "summary": "Repositories, validation, configuration.",
+     "lessons": [
+       {"id": "sb-data", "title": "Repositories and Spring Data", "file": "lessons/03-data.md", "minutes": 25, "skills": ["sb-data"],
+        "objectives": ["Model entities and repositories", "Use Optional, sorting and paging", "Read derived query method names"]},
+       {"id": "sb-validation", "title": "Validation, errors and running the app", "file": "lessons/04-validation.md", "minutes": 30, "skills": ["sb-validation"],
+        "objectives": ["Validate input with Bean Validation annotations", "Map exceptions to HTTP responses", "Create, configure and run a project"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "sb-fc-ioc", "lesson": "sb-di", "front": "Inversion of control in one sentence?", "back": "Objects don't create their dependencies; the container creates and wires them, and hands them in (usually via the constructor)."},
+    {"id": "sb-fc-mapping", "lesson": "sb-web", "front": "Annotation for GET /users/{id} with the id as a method parameter?", "back": "`@GetMapping(\"/users/{id}\") User get(@PathVariable long id)`"},
+    {"id": "sb-fc-advice", "lesson": "sb-validation", "front": "Where do you turn exceptions into HTTP error responses for all controllers?", "back": "In a `@RestControllerAdvice` class with `@ExceptionHandler` methods."}
+  ]
+}

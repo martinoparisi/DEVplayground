@@ -1,0 +1,25 @@
+{
+  "title": "PHP Essentials",
+  "summary": "PHP 8 moderno: sintassi e tipi, array e funzioni, classi con proprietà tipizzate, e produrre HTML e JSON in sicurezza — eseguito con php-cli (in locale o nell'immagine Docker facoltativa).",
+  "modules": {
+    "php-m1": {"title": "Il linguaggio", "summary": "Variabili, tipi, array e funzioni."},
+    "php-m2": {"title": "Costruire per il web", "summary": "Oggetti, JSON ed escape."}
+  },
+  "lessons": {
+    "php-basics": {"title": "Variabili, tipi e stringhe", "objectives": ["Scrivere script PHP con variabili ed echo", "Usare i tipi strict e le dichiarazioni di tipo", "Interpolare stringhe"]},
+    "php-arrays": {"title": "Array e funzioni", "objectives": ["Usare array indicizzati e associativi", "Trasformare dati con array_map/array_filter", "Scrivere funzioni tipizzate con le arrow function"]},
+    "php-oop": {"title": "Classi, interface ed enum", "objectives": ["Usare la promozione nel costruttore e le proprietà readonly", "Implementare interface", "Usare enum e match"]},
+    "php-web": {"title": "HTML, JSON ed escape dell'output", "objectives": ["Codificare e decodificare JSON", "Fare l'escape dell'HTML con htmlspecialchars", "Spiegare come PHP serve le richieste web"]}
+  },
+  "skills": {
+    "php-basics": "Sintassi e tipi di PHP",
+    "php-arrays": "Array e funzioni",
+    "php-oop": "Classi e interface",
+    "php-web": "HTML, JSON e output sicuro"
+  },
+  "flashcards": {
+    "php-fc-strict": {"front": "Che cosa cambia `declare(strict_types=1);`?", "back": "Le dichiarazioni di tipo scalari smettono di convertire i valori: passare \"5\" a un parametro int lancia un TypeError."},
+    "php-fc-assoc": {"front": "Come scorri chiavi e valori di un array?", "back": "`foreach ($array as $key => $value) { ... }`"},
+    "php-fc-escape": {"front": "Perché chiamare htmlspecialchars sull'input dell'utente prima di stamparlo nell'HTML?", "back": "Trasforma < > & \" ' in entità, impedendo il cross-site scripting (XSS)."}
+  }
+}

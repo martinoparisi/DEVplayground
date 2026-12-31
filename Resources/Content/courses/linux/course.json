@@ -1,0 +1,32 @@
+{
+  "id": "linux-essentials", "technology": "linux", "title": "Linux Command Line Essentials", "level": "beginner", "status": "complete",
+  "summary": "The command line every server speaks: the file system and paths, permissions and ownership, processes and signals, searching and archiving files, and the environment, services and remote access. Commands run for real in a sandboxed shell (macOS ships BSD versions of the tools; GNU/Linux differences are pointed out). Practise interactively in the Playground's Terminal tab.",
+  "skills": [
+    {"id": "lx-files", "name": "Files and paths"},
+    {"id": "lx-permissions", "name": "Permissions and processes"},
+    {"id": "lx-search", "name": "Finding and archiving"},
+    {"id": "lx-ops", "name": "Environment, services and SSH"}
+  ],
+  "modules": [
+    {"id": "lx-m1", "title": "Getting around", "summary": "Files, permissions and processes.",
+     "lessons": [
+       {"id": "lx-files", "title": "The file system", "file": "lessons/01-files.md", "minutes": 20, "skills": ["lx-files"],
+        "objectives": ["Navigate with absolute and relative paths", "Create, copy, move and delete files", "Know the standard directories"]},
+       {"id": "lx-permissions", "title": "Permissions and processes", "file": "lessons/02-permissions.md", "minutes": 25, "skills": ["lx-permissions"],
+        "objectives": ["Read and set rwx permissions", "Inspect processes and send signals", "Run jobs in the background"]}
+     ]},
+    {"id": "lx-m2", "title": "Working on servers", "summary": "Search, archives, environment and remote access.",
+     "lessons": [
+       {"id": "lx-search", "title": "find, xargs and archives", "file": "lessons/03-search.md", "minutes": 25, "skills": ["lx-search"],
+        "objectives": ["Search files by name, size and age", "Act on results with xargs", "Archive, compress and verify files"]},
+       {"id": "lx-ops", "title": "Environment, services and SSH", "file": "lessons/04-ops.md", "minutes": 25, "skills": ["lx-ops"],
+        "objectives": ["Use environment variables and PATH", "Manage services with systemd and schedules with cron", "Connect with SSH keys"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "lx-fc-abs", "lesson": "lx-files", "front": "Absolute vs relative path?", "back": "Absolute starts at / (e.g. /etc/hosts); relative starts from the current directory (e.g. ../logs)."},
+    {"id": "lx-fc-755", "lesson": "lx-permissions", "front": "What does chmod 755 mean?", "back": "Owner rwx (7), group r-x (5), others r-x (5)."},
+    {"id": "lx-fc-xargs", "lesson": "lx-search", "front": "Delete all .tmp files under the current folder safely?", "back": "`find . -name '*.tmp' -type f -print0 | xargs -0 rm` (or `find . -name '*.tmp' -type f -delete`)."},
+    {"id": "lx-fc-path", "lesson": "lx-ops", "front": "What is PATH?", "back": "A colon-separated list of directories the shell searches, in order, for commands."}
+  ]
+}

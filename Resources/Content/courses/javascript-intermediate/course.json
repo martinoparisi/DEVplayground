@@ -1,0 +1,264 @@
+{
+  "id": "javascript-intermediate",
+  "technology": "javascript",
+  "title": "JavaScript Intermediate",
+  "summary": "Beyond the basics: destructuring and safe property access, Map and Set, higher-order functions and immutability, classes with private fields, how this really works, the event loop, promise combinators and timeouts, async iteration, custom errors and tests with node:assert.",
+  "level": "intermediate",
+  "status": "complete",
+  "skills": [
+    {
+      "id": "js2-syntax",
+      "name": "Modern syntax"
+    },
+    {
+      "id": "js2-collections",
+      "name": "Map, Set and iterables"
+    },
+    {
+      "id": "js2-functional",
+      "name": "Higher-order functions"
+    },
+    {
+      "id": "js2-classes",
+      "name": "Classes in depth"
+    },
+    {
+      "id": "js2-this",
+      "name": "this and binding"
+    },
+    {
+      "id": "js2-event-loop",
+      "name": "The event loop"
+    },
+    {
+      "id": "js2-promises",
+      "name": "Promise combinators"
+    },
+    {
+      "id": "js2-async-iteration",
+      "name": "Async iteration"
+    },
+    {
+      "id": "js2-errors",
+      "name": "Errors and testing"
+    }
+  ],
+  "modules": [
+    {
+      "id": "js2-m1",
+      "title": "Modern syntax and data",
+      "summary": "Write less code to read data safely, and pick the right collection.",
+      "lessons": [
+        {
+          "id": "js2-destructuring",
+          "title": "Destructuring, spread and safe access",
+          "file": "lessons/01-destructuring.md",
+          "minutes": 18,
+          "skills": [
+            "js2-syntax"
+          ],
+          "objectives": [
+            "Destructure objects and arrays with defaults and renaming",
+            "Copy and merge with spread, collect with rest",
+            "Read nested data safely with ?. and ??"
+          ]
+        },
+        {
+          "id": "js2-collections",
+          "title": "Map, Set and iteration",
+          "file": "lessons/02-collections.md",
+          "minutes": 18,
+          "skills": [
+            "js2-collections"
+          ],
+          "objectives": [
+            "Choose Map over plain objects for dynamic keys",
+            "Remove duplicates and test membership with Set",
+            "Make your own objects iterable with generators"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "js2-m2",
+      "title": "Functions and objects in depth",
+      "summary": "Functions as building blocks, robust classes and the rules of this.",
+      "lessons": [
+        {
+          "id": "js2-functional",
+          "title": "Higher-order functions and immutability",
+          "file": "lessons/03-functional.md",
+          "minutes": 20,
+          "skills": [
+            "js2-functional"
+          ],
+          "objectives": [
+            "Compose small functions into pipelines",
+            "Memoize pure functions with closures",
+            "Update data without mutating it"
+          ]
+        },
+        {
+          "id": "js2-classes",
+          "title": "Classes in depth",
+          "file": "lessons/04-classes.md",
+          "minutes": 20,
+          "skills": [
+            "js2-classes"
+          ],
+          "objectives": [
+            "Hide state with private fields",
+            "Expose computed values with getters and setters",
+            "Extend classes and use static members"
+          ]
+        },
+        {
+          "id": "js2-this",
+          "title": "How this works",
+          "file": "lessons/05-this.md",
+          "minutes": 16,
+          "skills": [
+            "js2-this"
+          ],
+          "objectives": [
+            "Predict the value of this in each kind of call",
+            "Keep this with arrow functions and bind",
+            "Avoid the lost-method bug in callbacks"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "js2-m3",
+      "title": "Asynchronous JavaScript in depth",
+      "summary": "What really happens when code waits, and how to coordinate many tasks.",
+      "lessons": [
+        {
+          "id": "js2-event-loop",
+          "title": "The event loop",
+          "file": "lessons/06-event-loop.md",
+          "minutes": 20,
+          "skills": [
+            "js2-event-loop"
+          ],
+          "objectives": [
+            "Explain the call stack, task queue and microtask queue",
+            "Predict the order of synchronous code, promises and timers",
+            "Wrap callback timers in promises"
+          ]
+        },
+        {
+          "id": "js2-promises",
+          "title": "Combining promises",
+          "file": "lessons/07-promises.md",
+          "minutes": 20,
+          "skills": [
+            "js2-promises"
+          ],
+          "objectives": [
+            "Run tasks in parallel with Promise.all",
+            "Collect every outcome with Promise.allSettled",
+            "Race a task against a timeout"
+          ]
+        },
+        {
+          "id": "js2-async-iteration",
+          "title": "Async iteration",
+          "file": "lessons/08-async-iteration.md",
+          "minutes": 16,
+          "skills": [
+            "js2-async-iteration"
+          ],
+          "objectives": [
+            "Consume async sources with for await",
+            "Write async generators",
+            "Process paginated data lazily"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "js2-m4",
+      "title": "Robust programs",
+      "summary": "Errors that carry meaning, and tests that prove your code works.",
+      "lessons": [
+        {
+          "id": "js2-errors",
+          "title": "Custom errors and tests",
+          "file": "lessons/09-errors.md",
+          "minutes": 20,
+          "skills": [
+            "js2-errors"
+          ],
+          "objectives": [
+            "Define Error subclasses with extra data",
+            "Chain errors with cause",
+            "Check behaviour with node:assert"
+          ]
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "js2-fc-nullish",
+      "lesson": "js2-destructuring",
+      "front": "`a || b` vs `a ?? b`?",
+      "back": "`||` falls back for **any falsy** value (0, \"\", false, null, undefined); `??` only for `null` and `undefined`, so `0 ?? 5` is 0."
+    },
+    {
+      "id": "js2-fc-optional",
+      "lesson": "js2-destructuring",
+      "front": "What does `user?.address?.city` return when `address` is missing?",
+      "back": "`undefined` — optional chaining stops at the first `null`/`undefined` instead of throwing a TypeError."
+    },
+    {
+      "id": "js2-fc-map",
+      "lesson": "js2-collections",
+      "front": "Why use a `Map` instead of an object for a dictionary?",
+      "back": "Keys of any type (not only strings), insertion order guaranteed, `size`, no inherited keys like `toString`, and fast frequent additions/removals."
+    },
+    {
+      "id": "js2-fc-reduce",
+      "lesson": "js2-functional",
+      "front": "What are the two arguments of `array.reduce`?",
+      "back": "A callback `(accumulator, item) => newAccumulator` and the **initial value** of the accumulator (always pass it)."
+    },
+    {
+      "id": "js2-fc-private",
+      "lesson": "js2-classes",
+      "front": "How do you make a truly private field in a class?",
+      "back": "Prefix it with `#` (`#balance`): it can only be read inside the class body; outside access is a SyntaxError."
+    },
+    {
+      "id": "js2-fc-this",
+      "lesson": "js2-this",
+      "front": "What decides the value of `this` in a normal function?",
+      "back": "**How it is called**: `obj.method()` → `obj`; a plain call → `undefined` (strict mode); `new` → the new object. Arrow functions use the `this` of where they were defined."
+    },
+    {
+      "id": "js2-fc-microtask",
+      "lesson": "js2-event-loop",
+      "front": "Which runs first: a resolved promise's `.then` or a `setTimeout(…, 0)`?",
+      "back": "The promise callback: microtasks run as soon as the current code finishes, before the next task (timer) is taken from the queue."
+    },
+    {
+      "id": "js2-fc-allsettled",
+      "lesson": "js2-promises",
+      "front": "`Promise.all` vs `Promise.allSettled`?",
+      "back": "`all` rejects as soon as one promise rejects; `allSettled` waits for every promise and reports each as `{status: 'fulfilled', value}` or `{status: 'rejected', reason}`."
+    },
+    {
+      "id": "js2-fc-forawait",
+      "lesson": "js2-async-iteration",
+      "front": "What does `for await (const x of source)` need from `source`?",
+      "back": "An async iterable: an object with `[Symbol.asyncIterator]`, such as the result of an `async function*` generator."
+    },
+    {
+      "id": "js2-fc-cause",
+      "lesson": "js2-errors",
+      "front": "How do you keep the original error when throwing a new one?",
+      "back": "`throw new Error(\"message\", { cause: err })` — the original is available as `error.cause`."
+    }
+  ]
+}

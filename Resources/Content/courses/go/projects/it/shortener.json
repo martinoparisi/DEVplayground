@@ -1,0 +1,7 @@
+{
+  "title": "Servizio di accorciamento URL in Go",
+  "summary": "Costruisci il nucleo di un servizio web che accorcia gli URL: uno store con codici in base 62 ed errori tipizzati, un'API HTTP JSON con net/http, poi statistiche delle visite che restano corrette quando arrivano molte richieste insieme.",
+  "objectives": ["Modellare i dati con struct, map ed errori sentinella", "Scrivere gestori HTTP che parlano JSON con i codici di stato corretti", "Testare i gestori nello stesso processo con httptest", "Proteggere lo stato condiviso con un mutex"],
+  "requirements": ["Stesso URL → stesso codice breve", "POST /shorten, reindirizzamento GET /{code}, GET /stats/{code}", "Gli errori sono JSON con stati 400/404", "I conteggi delle visite sono esatti con richieste concorrenti"],
+  "review": ["Gli errori sono valori: confrontati con errors.Is, mai tramite il messaggio", "I gestori si limitano a tradurre HTTP ↔ chiamate allo store", "Ogni accesso alle map avviene sotto il mutex", "Nessuna goroutine può restare appesa"]
+}

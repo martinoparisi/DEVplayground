@@ -1,0 +1,12 @@
+{
+  "id": "sql-proj-sales-report",
+  "title": "Sales reporting with SQL",
+  "technology": "sql",
+  "level": "intermediate",
+  "summary": "Answer the questions a shop owner actually asks — who are the best customers, how is revenue trending month by month, which customers need attention — with progressively richer SQL on the shop dataset.",
+  "objectives": ["Join and aggregate across four tables", "Use CTEs and window functions for trends", "Segment customers with CASE"],
+  "requirements": ["Cancelled orders never count as revenue", "Money is rounded to 2 decimals only in the final output", "Every query is readable: CTEs with meaningful names, aliased columns"],
+  "milestones": ["sql-proj-report-1", "sql-proj-report-2", "sql-proj-report-3"],
+  "review": ["Each CTE has one clear purpose", "No duplicated revenue logic", "Ordering is explicit and deterministic"],
+  "skills": ["sql-join", "sql-aggregate", "sql-advanced"]
+}

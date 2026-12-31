@@ -1,0 +1,32 @@
+{
+  "id": "graphql-essentials", "technology": "graphql", "title": "GraphQL Essentials", "level": "intermediate", "status": "complete",
+  "summary": "Ask for exactly the data you need: schemas and types, queries with arguments, variables, aliases and fragments, mutations and errors, and writing resolvers. Queries run against the local practice server's /graphql endpoint; schemas and resolvers run with graphql-js in the preview — all offline.",
+  "skills": [
+    {"id": "gql-schema", "name": "Schemas and types"},
+    {"id": "gql-queries", "name": "Queries"},
+    {"id": "gql-mutations", "name": "Mutations and errors"},
+    {"id": "gql-resolvers", "name": "Resolvers and server design"}
+  ],
+  "modules": [
+    {"id": "gql-m1", "title": "Reading data", "summary": "Schemas and queries.",
+     "lessons": [
+       {"id": "gql-schema", "title": "Schemas and types", "file": "lessons/01-schema.md", "minutes": 20, "skills": ["gql-schema"],
+        "objectives": ["Read SDL type definitions", "Explain non-null and list types", "Compare GraphQL with REST"]},
+       {"id": "gql-queries", "title": "Queries, variables and fragments", "file": "lessons/02-queries.md", "minutes": 25, "skills": ["gql-queries"],
+        "objectives": ["Select nested fields with arguments", "Pass variables", "Reuse selections with fragments and aliases"]}
+     ]},
+    {"id": "gql-m2", "title": "Writing and serving", "summary": "Mutations, errors and resolvers.",
+     "lessons": [
+       {"id": "gql-mutations", "title": "Mutations and errors", "file": "lessons/03-mutations.md", "minutes": 20, "skills": ["gql-mutations"],
+        "objectives": ["Write mutations with input types", "Handle the errors array and partial data"]},
+       {"id": "gql-resolvers", "title": "Resolvers and server design", "file": "lessons/04-resolvers.md", "minutes": 30, "skills": ["gql-resolvers"],
+        "objectives": ["Write resolvers for a schema", "Recognise the N+1 problem", "Secure and limit queries"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "gql-fc-bang", "lesson": "gql-schema", "front": "`[Book!]!` means?", "back": "A non-null list whose items are non-null Books (the list may be empty)."},
+    {"id": "gql-fc-vars", "lesson": "gql-queries", "front": "Why use variables instead of string-building queries?", "back": "Queries stay static and cacheable, values are typed and validated, and injection bugs are avoided."},
+    {"id": "gql-fc-errors", "lesson": "gql-mutations", "front": "What HTTP status does a GraphQL error usually return?", "back": "Often 200 — errors are reported in the response's `errors` array, possibly alongside partial `data`."},
+    {"id": "gql-fc-n1", "lesson": "gql-resolvers", "front": "The N+1 problem?", "back": "Resolving a list of N items triggers N extra queries for a nested field; batch them (DataLoader) into one."}
+  ]
+}

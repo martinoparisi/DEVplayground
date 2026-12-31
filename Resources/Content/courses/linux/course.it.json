@@ -1,0 +1,26 @@
+{
+  "title": "Linux Command Line Essentials",
+  "summary": "La riga di comando che parla ogni server: file system e percorsi, permessi e proprietà, processi e segnali, ricerca e archiviazione dei file, e ambiente, servizi e accesso remoto. I comandi vengono eseguiti davvero in una shell in sandbox (macOS include le versioni BSD degli strumenti; le differenze con GNU/Linux vengono segnalate). Esercitati in modo interattivo nella scheda Terminale del Playground.",
+  "modules": {
+    "lx-m1": {"title": "Orientarsi", "summary": "File, permessi e processi."},
+    "lx-m2": {"title": "Lavorare sui server", "summary": "Ricerca, archivi, ambiente e accesso remoto."}
+  },
+  "lessons": {
+    "lx-files": {"title": "Il file system", "objectives": ["Muoversi con percorsi assoluti e relativi", "Creare, copiare, spostare e cancellare file", "Conoscere le directory standard"]},
+    "lx-permissions": {"title": "Permessi e processi", "objectives": ["Leggere e impostare i permessi rwx", "Esaminare i processi e inviare segnali", "Eseguire job in background"]},
+    "lx-search": {"title": "find, xargs e archivi", "objectives": ["Cercare file per nome, dimensione ed età", "Agire sui risultati con xargs", "Archiviare, comprimere e verificare file"]},
+    "lx-ops": {"title": "Ambiente, servizi e SSH", "objectives": ["Usare le variabili d'ambiente e PATH", "Gestire servizi con systemd e pianificazioni con cron", "Collegarsi con le chiavi SSH"]}
+  },
+  "skills": {
+    "lx-files": "File e percorsi",
+    "lx-permissions": "Permessi e processi",
+    "lx-search": "Ricerca e archiviazione",
+    "lx-ops": "Ambiente, servizi e SSH"
+  },
+  "flashcards": {
+    "lx-fc-abs": {"front": "Percorso assoluto contro relativo?", "back": "L'assoluto parte da / (per esempio /etc/hosts); il relativo parte dalla directory corrente (per esempio ../logs)."},
+    "lx-fc-755": {"front": "Che cosa significa chmod 755?", "back": "Proprietario rwx (7), gruppo r-x (5), altri r-x (5)."},
+    "lx-fc-xargs": {"front": "Cancellare in sicurezza tutti i file .tmp sotto la cartella corrente?", "back": "`find . -name '*.tmp' -type f -print0 | xargs -0 rm` (oppure `find . -name '*.tmp' -type f -delete`)."},
+    "lx-fc-path": {"front": "Che cos'è PATH?", "back": "Un elenco di directory separate da due punti in cui la shell cerca i comandi, in ordine."}
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "sql-foundations",
+  "technology": "sql",
+  "title": "SQL Foundations",
+  "summary": "Query and change relational data: SELECT, filtering and sorting, aggregation, joins, table design with constraints, safe modifications, subqueries and indexes — on a built-in SQLite shop database.",
+  "level": "beginner",
+  "status": "complete",
+  "skills": [
+    {"id": "sql-select", "name": "Selecting data"},
+    {"id": "sql-filter", "name": "Filtering & sorting"},
+    {"id": "sql-aggregate", "name": "Aggregation"},
+    {"id": "sql-join", "name": "Joins"},
+    {"id": "sql-design", "name": "Table design"},
+    {"id": "sql-modify", "name": "Modifying data"},
+    {"id": "sql-advanced", "name": "Subqueries & indexes"}
+  ],
+  "modules": [
+    {"id": "sql-m1", "title": "Reading data", "summary": "Ask questions of a database.",
+     "lessons": [
+       {"id": "sql-select", "title": "Tables and SELECT", "file": "lessons/01-select.md", "minutes": 15, "skills": ["sql-select"],
+        "objectives": ["Describe tables, rows, columns and keys", "Select columns and computed expressions", "Rename columns with aliases and remove duplicates with DISTINCT"]},
+       {"id": "sql-filtering", "title": "Filtering and sorting", "file": "lessons/02-filtering.md", "minutes": 18, "skills": ["sql-filter"],
+        "objectives": ["Filter rows with WHERE, AND/OR, IN, BETWEEN and LIKE", "Handle NULL correctly", "Sort and limit results"]},
+       {"id": "sql-aggregates", "title": "Aggregates and GROUP BY", "file": "lessons/03-aggregates.md", "minutes": 20, "skills": ["sql-aggregate"],
+        "objectives": ["Summarise with COUNT, SUM, AVG, MIN and MAX", "Group rows with GROUP BY", "Filter groups with HAVING"]},
+       {"id": "sql-joins", "title": "Joining tables", "file": "lessons/04-joins.md", "minutes": 22, "skills": ["sql-join"],
+        "objectives": ["Combine tables with INNER JOIN", "Keep unmatched rows with LEFT JOIN", "Join three or more tables"]}
+     ]},
+    {"id": "sql-m2", "title": "Designing and changing data", "summary": "Create tables and modify them safely.",
+     "lessons": [
+       {"id": "sql-design", "title": "Designing tables", "file": "lessons/05-design.md", "minutes": 20, "skills": ["sql-design"],
+        "objectives": ["Create tables with appropriate types", "Enforce rules with PRIMARY KEY, FOREIGN KEY, NOT NULL, UNIQUE and CHECK", "Explain why data is split across tables"]},
+       {"id": "sql-modify", "title": "INSERT, UPDATE, DELETE and transactions", "file": "lessons/06-modify.md", "minutes": 18, "skills": ["sql-modify"],
+        "objectives": ["Insert, update and delete rows", "Always scope UPDATE and DELETE with WHERE", "Group changes in a transaction"]},
+       {"id": "sql-subqueries", "title": "Subqueries, CTEs and indexes", "file": "lessons/07-subqueries.md", "minutes": 22, "skills": ["sql-advanced"],
+        "objectives": ["Use subqueries in WHERE and FROM", "Name intermediate results with WITH", "Explain what an index speeds up and what it costs"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "sql-fc-order", "lesson": "sql-select", "front": "In what order are SELECT clauses written?", "back": "`SELECT … FROM … WHERE … GROUP BY … HAVING … ORDER BY … LIMIT …`"},
+    {"id": "sql-fc-null", "lesson": "sql-filtering", "front": "How do you find rows where `city` is missing?", "back": "`WHERE city IS NULL` — `= NULL` is never true."},
+    {"id": "sql-fc-having", "lesson": "sql-aggregates", "front": "WHERE vs HAVING?", "back": "WHERE filters **rows** before grouping; HAVING filters **groups** after aggregation."},
+    {"id": "sql-fc-left", "lesson": "sql-joins", "front": "Find customers with no orders?", "back": "`LEFT JOIN orders o ON o.customer_id = c.id WHERE o.id IS NULL`"},
+    {"id": "sql-fc-fk", "lesson": "sql-design", "front": "What does a FOREIGN KEY guarantee?", "back": "Every value refers to an existing row in the referenced table (referential integrity)."},
+    {"id": "sql-fc-where", "lesson": "sql-modify", "front": "What happens with `UPDATE products SET price = 0;`?", "back": "**Every** row is updated. Always check the WHERE clause (and use a transaction)."},
+    {"id": "sql-fc-index", "lesson": "sql-subqueries", "front": "Cost of an index?", "back": "Extra storage and slower INSERT/UPDATE/DELETE, in exchange for faster lookups on the indexed columns."}
+  ]
+}

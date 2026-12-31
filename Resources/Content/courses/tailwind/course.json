@@ -1,0 +1,31 @@
+{
+  "id": "tailwind-essentials", "technology": "tailwind", "title": "Tailwind CSS Essentials", "level": "beginner", "status": "complete",
+  "summary": "Style interfaces with utility classes: spacing, colors and typography, Flexbox and Grid layouts, responsive and state variants, and your own theme — using the bundled Tailwind v4 browser build, offline.",
+  "skills": [
+    {"id": "tw-utilities", "name": "Utility classes"},
+    {"id": "tw-layout", "name": "Flexbox and Grid with utilities"},
+    {"id": "tw-variants", "name": "Responsive and state variants"},
+    {"id": "tw-theme", "name": "Theme and components"}
+  ],
+  "modules": [
+    {"id": "tw-m1", "title": "Utility-first", "summary": "Utilities and layout.",
+     "lessons": [
+       {"id": "tw-utilities", "title": "Utility-first styling", "file": "lessons/01-utilities.md", "minutes": 20, "skills": ["tw-utilities"],
+        "objectives": ["Read and combine utility classes", "Use the spacing, color and typography scales"]},
+       {"id": "tw-layout", "title": "Flexbox and Grid layouts", "file": "lessons/02-layout.md", "minutes": 25, "skills": ["tw-layout"],
+        "objectives": ["Build rows and columns with flex utilities", "Create grids with gap"]}
+     ]},
+    {"id": "tw-m2", "title": "Real designs", "summary": "Variants, themes and reusable components.",
+     "lessons": [
+       {"id": "tw-variants", "title": "Responsive, hover and dark variants", "file": "lessons/03-variants.md", "minutes": 25, "skills": ["tw-variants"],
+        "objectives": ["Apply styles at breakpoints with md: and lg:", "Style interaction states", "Support dark mode"]},
+       {"id": "tw-theme", "title": "Themes and reusable components", "file": "lessons/04-theme.md", "minutes": 20, "skills": ["tw-theme"],
+        "objectives": ["Define theme variables with @theme", "Extract repeated patterns with @apply or components"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "tw-fc-spacing", "lesson": "tw-utilities", "front": "What does `p-4` mean?", "back": "padding: 1rem on all sides (the spacing scale step 4 = 4 × 0.25rem)."},
+    {"id": "tw-fc-mobile", "lesson": "tw-variants", "front": "Is `md:flex` applied on phones?", "back": "No. Tailwind is mobile-first: unprefixed classes apply everywhere, `md:` from 48rem (768px) up."},
+    {"id": "tw-fc-theme", "lesson": "tw-theme", "front": "How do you add a brand color in Tailwind v4?", "back": "`@theme { --color-brand: #0f766e; }` creates bg-brand, text-brand, border-brand…"}
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "ml-essentials",
+  "technology": "machine-learning",
+  "title": "Machine Learning Essentials",
+  "level": "intermediate",
+  "status": "complete",
+  "summary": "How machines learn from data: supervised learning with k-nearest neighbours, linear regression trained by gradient descent, evaluating classifiers honestly, and scikit-learn pipelines with cross-validation. Algorithms are first written from scratch in Python, then used through scikit-learn (optional package environment).",
+  "skills": [
+    {
+      "id": "ml-basics",
+      "name": "Supervised learning"
+    },
+    {
+      "id": "ml-regression",
+      "name": "Regression and gradient descent"
+    },
+    {
+      "id": "ml-evaluation",
+      "name": "Evaluating classifiers"
+    },
+    {
+      "id": "ml-sklearn",
+      "name": "scikit-learn workflows"
+    },
+    {
+      "id": "ml-project",
+      "name": "An end-to-end ML project"
+    }
+  ],
+  "modules": [
+    {
+      "id": "ml-m1",
+      "title": "Learning from examples",
+      "summary": "Data, models and training.",
+      "lessons": [
+        {
+          "id": "ml-basics",
+          "title": "Features, labels and nearest neighbours",
+          "file": "lessons/01-basics.md",
+          "minutes": 25,
+          "skills": [
+            "ml-basics"
+          ],
+          "objectives": [
+            "Describe supervised learning",
+            "Split data into training and test sets",
+            "Classify with k-nearest neighbours"
+          ]
+        },
+        {
+          "id": "ml-regression",
+          "title": "Linear regression and gradient descent",
+          "file": "lessons/02-regression.md",
+          "minutes": 30,
+          "skills": [
+            "ml-regression"
+          ],
+          "objectives": [
+            "Define a loss function",
+            "Minimise it with gradient descent",
+            "Choose a learning rate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ml-m2",
+      "title": "Doing it right",
+      "summary": "Metrics, overfitting and pipelines.",
+      "lessons": [
+        {
+          "id": "ml-evaluation",
+          "title": "Evaluating classifiers",
+          "file": "lessons/03-evaluation.md",
+          "minutes": 25,
+          "skills": [
+            "ml-evaluation"
+          ],
+          "objectives": [
+            "Compute accuracy, precision and recall",
+            "Read a confusion matrix",
+            "Spot misleading accuracy"
+          ]
+        },
+        {
+          "id": "ml-sklearn",
+          "title": "scikit-learn, overfitting and cross-validation",
+          "file": "lessons/04-sklearn.md",
+          "minutes": 30,
+          "skills": [
+            "ml-sklearn"
+          ],
+          "objectives": [
+            "Train models with fit/predict",
+            "Detect overfitting",
+            "Build pipelines and cross-validate"
+          ]
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "ml-fc-split",
+      "lesson": "ml-basics",
+      "front": "Why keep a test set apart?",
+      "back": "To estimate how the model performs on data it has never seen; evaluating on training data overestimates quality."
+    },
+    {
+      "id": "ml-fc-gd",
+      "lesson": "ml-regression",
+      "front": "Gradient descent update rule?",
+      "back": "`w = w - learning_rate * dLoss/dw` — step against the gradient."
+    },
+    {
+      "id": "ml-fc-recall",
+      "lesson": "ml-evaluation",
+      "front": "Recall in one formula?",
+      "back": "TP / (TP + FN): of all real positives, how many did we find?"
+    },
+    {
+      "id": "ml-fc-overfit",
+      "lesson": "ml-sklearn",
+      "front": "Signs of overfitting?",
+      "back": "Very high training score, much lower validation/test score."
+    }
+  ]
+}

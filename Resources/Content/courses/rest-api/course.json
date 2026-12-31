@@ -1,0 +1,32 @@
+{
+  "id": "rest-api-essentials", "technology": "rest-api", "title": "REST APIs", "level": "beginner", "status": "complete",
+  "summary": "Design and consume HTTP APIs: methods, status codes and headers, resource-oriented URLs with filtering and pagination, validation and error handling, and authentication and good practices. Every example talks to Dev Playground's local practice API (no internet needed) — from JavaScript, Python and the API playground.",
+  "skills": [
+    {"id": "rest-http", "name": "HTTP fundamentals"},
+    {"id": "rest-design", "name": "Resource design"},
+    {"id": "rest-errors", "name": "Validation and errors"},
+    {"id": "rest-auth", "name": "Authentication and practices"}
+  ],
+  "modules": [
+    {"id": "rest-m1", "title": "Speaking HTTP", "summary": "Requests, responses and resources.",
+     "lessons": [
+       {"id": "rest-http", "title": "Requests, responses and status codes", "file": "lessons/01-http.md", "minutes": 25, "skills": ["rest-http"],
+        "objectives": ["Read an HTTP request and response", "Use GET, POST, PUT, PATCH and DELETE", "Interpret status code classes"]},
+       {"id": "rest-design", "title": "Designing resources", "file": "lessons/02-design.md", "minutes": 25, "skills": ["rest-design"],
+        "objectives": ["Model resources and collections", "Filter, sort and paginate", "Nest related resources"]}
+     ]},
+    {"id": "rest-m2", "title": "Robust APIs", "summary": "Errors, auth and conventions.",
+     "lessons": [
+       {"id": "rest-errors", "title": "Validation, errors and idempotency", "file": "lessons/03-errors.md", "minutes": 25, "skills": ["rest-errors"],
+        "objectives": ["Return and handle 4xx/5xx errors", "Distinguish PUT from PATCH", "Retry safely with idempotent methods"]},
+       {"id": "rest-auth", "title": "Authentication and good practices", "file": "lessons/04-auth.md", "minutes": 25, "skills": ["rest-auth"],
+        "objectives": ["Authenticate with bearer tokens", "Explain CORS and rate limiting", "Document APIs with OpenAPI"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "rest-fc-201", "lesson": "rest-http", "front": "Status for a successful POST that created a resource?", "back": "201 Created, usually with a Location header pointing to the new resource."},
+    {"id": "rest-fc-put", "lesson": "rest-errors", "front": "PUT vs PATCH?", "back": "PUT replaces the whole resource; PATCH changes only the fields you send."},
+    {"id": "rest-fc-idempotent", "lesson": "rest-errors", "front": "Which methods are idempotent?", "back": "GET, PUT, DELETE (and HEAD/OPTIONS): repeating them has the same effect as doing them once. POST is not."},
+    {"id": "rest-fc-401", "lesson": "rest-auth", "front": "401 vs 403?", "back": "401: not authenticated (missing/invalid credentials). 403: authenticated but not allowed."}
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "CSS Essentials",
+  "summary": "Dare stile e impaginare con sicurezza: selettori e cascata, box model, tipografia e colore, Flexbox, Grid, design responsive, proprietà personalizzate e transizioni.",
+  "modules": {
+    "css-m1": {"title": "Come funziona il CSS", "summary": "Regole, cascata e box."},
+    "css-m2": {"title": "Layout", "summary": "Flexbox, Grid e design responsive."}
+  },
+  "lessons": {
+    "css-selectors": {"title": "Selettori, cascata e specificità", "objectives": ["Scrivere selettori di tipo, classe, id, attributo e combinatori", "Prevedere quale regola vince usando specificità e ordine nel sorgente", "Spiegare l'ereditarietà"]},
+    "css-box-model": {"title": "Il box model", "objectives": ["Descrivere contenuto, padding, bordo e margine", "Usare `box-sizing: border-box`", "Distinguere elementi di blocco e in linea"]},
+    "css-typography": {"title": "Unità, colore e tipografia", "objectives": ["Scegliere tra px, rem, em, % e unità del viewport", "Specificare i colori e verificare il contrasto", "Impostare una tipografia leggibile"]},
+    "css-flexbox": {"title": "Flexbox", "objectives": ["Disporre elementi in riga o in colonna", "Allineare con `justify-content` e `align-items`", "Controllare la crescita con `flex`"]},
+    "css-grid": {"title": "Grid", "objectives": ["Definire colonne e righe con `grid-template-*`", "Usare `fr`, `repeat()` e `minmax()`", "Collocare elementi su più tracce"]},
+    "css-responsive": {"title": "Design responsive, variabili e transizioni", "objectives": ["Scrivere media query mobile first", "Usare le proprietà personalizzate per i temi", "Animare con le transizioni rispettando il movimento ridotto"]}
+  },
+  "skills": {
+    "css-cascade": "Selettori e cascata",
+    "css-box": "Box model",
+    "css-type": "Tipografia, colore e unità",
+    "css-flex": "Flexbox",
+    "css-grid": "Grid",
+    "css-responsive": "CSS responsive e moderno",
+    "web-project": "Costruire un sito completo"
+  },
+  "flashcards": {
+    "css-fc-specificity": {"front": "Ordina per specificità: `.btn`, `#save`, `button`", "back": "`#save` (1,0,0) > `.btn` (0,1,0) > `button` (0,0,1)."},
+    "css-fc-boxsizing": {"front": "Che cosa cambia `box-sizing: border-box`?", "back": "`width`/`height` includono padding e bordo, quindi un box di 200px resta largo 200px."},
+    "css-fc-rem": {"front": "`rem` contro `em`?", "back": "`rem` è relativo alla dimensione del font della **radice**; `em` a quella (ereditata) dell'elemento stesso."},
+    "css-fc-flex": {"front": "Centrare un figlio in orizzontale e in verticale con Flexbox?", "back": "Genitore: `display: flex; justify-content: center; align-items: center;`"},
+    "css-fc-grid": {"front": "Schede responsive senza media query?", "back": "`grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));`"},
+    "css-fc-mq": {"front": "Media query mobile first per schermi ≥ 768px?", "back": "`@media (min-width: 768px) { … }` — gli stili di base sono per gli schermi piccoli."}
+  }
+}

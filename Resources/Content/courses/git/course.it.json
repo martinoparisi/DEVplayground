@@ -1,0 +1,29 @@
+{
+  "title": "Git Foundations",
+  "summary": "Il controllo di versione dai principi di base: istantanee, le tre aree, commit, storia, annullare in sicurezza, branch, merge e conflitti, remote. Esercitati nel simulatore Git Lab e con Git vero in una sandbox.",
+  "modules": {
+    "git-m1": {"title": "Lavorare da soli", "summary": "Tieni traccia della tua storia."},
+    "git-m2": {"title": "Branch e team", "summary": "Lavoro in parallelo e collaborazione."}
+  },
+  "lessons": {
+    "git-intro": {"title": "Istantanee e le tre aree", "objectives": ["Spiegare quale problema risolve il controllo di versione", "Descrivere directory di lavoro, staging area e repository", "Leggere `git status`"]},
+    "git-commits": {"title": "Fare commit e leggere la storia", "objectives": ["Mettere in staging e confermare le modifiche in modo consapevole", "Scrivere messaggi di commit utili", "Esaminare la storia con log e diff"]},
+    "git-undo": {"title": "Annullare in sicurezza", "objectives": ["Scartare e togliere dallo staging le modifiche con restore", "Scegliere tra revert e reset", "Riconoscere i comandi distruttivi"]},
+    "git-branches": {"title": "Branch, merge e conflitti", "objectives": ["Creare e cambiare branch", "Distinguere i merge fast-forward da quelli a tre vie", "Risolvere un conflitto di merge"]},
+    "git-remotes": {"title": "Remote e collaborazione", "objectives": ["Usare clone, fetch, pull e push", "Descrivere un flusso con pull request", "Tenere i segreti fuori dai repository"]}
+  },
+  "skills": {
+    "git-model": "Modello mentale",
+    "git-commit": "Commit e storia",
+    "git-undo": "Annullare le modifiche",
+    "git-branch": "Branch e merge",
+    "git-remote": "Remote e collaborazione"
+  },
+  "flashcards": {
+    "git-fc-areas": {"front": "Le tre aree di un progetto Git?", "back": "**Directory di lavoro** (i tuoi file), **staging area/indice** (la prossima istantanea), **repository** (la storia confermata)."},
+    "git-fc-commit": {"front": "La forma di un buon messaggio di commit?", "back": "Un breve riepilogo all'imperativo (≈50 caratteri) come \"Add login form validation\", eventualmente una riga vuota e una spiegazione del *perché*."},
+    "git-fc-revert": {"front": "Annullare un commit già pubblicato?", "back": "`git revert <commit>` — aggiunge un nuovo commit che lo inverte, senza riscrivere la storia condivisa."},
+    "git-fc-ff": {"front": "Quando un merge è fast-forward?", "back": "Quando il branch corrente non ha nuovi commit da quando l'altro branch si è separato: Git sposta solo il puntatore."},
+    "git-fc-pull": {"front": "`git pull` è…", "back": "`git fetch` (scaricamento) seguito da un merge (o rebase) del branch remoto nel tuo."}
+  }
+}

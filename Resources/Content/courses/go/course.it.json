@@ -1,0 +1,26 @@
+{
+  "title": "Go Essentials",
+  "summary": "Il nucleo piccolo e pratico di Go: tipi, slice e map, struct e interface, errori espliciti e goroutine con i canali — compilato con la toolchain go (in locale o nell'immagine Docker facoltativa).",
+  "modules": {
+    "go-m1": {"title": "Il linguaggio", "summary": "Sintassi, collezioni e tipi."},
+    "go-m2": {"title": "Programmi che scalano", "summary": "Interface, errori e concorrenza."}
+  },
+  "lessons": {
+    "go-basics": {"title": "Pacchetti, variabili e funzioni", "objectives": ["Strutturare un pacchetto main", "Dichiarare variabili con var e :=", "Restituire più valori"]},
+    "go-collections": {"title": "Slice e map", "objectives": ["Far crescere le slice con append", "Contare e cercare con le map", "Iterare con range"]},
+    "go-types": {"title": "Struct, metodi e interface", "objectives": ["Collegare metodi ai tipi", "Soddisfare le interface in modo implicito"]},
+    "go-concurrency": {"title": "Errori, goroutine e canali", "objectives": ["Restituire e avvolgere errori", "Eseguire lavoro in modo concorrente con le goroutine", "Comunicare tramite canali e WaitGroup"]}
+  },
+  "skills": {
+    "go-basics": "Sintassi e tipi di Go",
+    "go-collections": "Slice e map",
+    "go-types": "Struct, metodi e interface",
+    "go-concurrency": "Errori e goroutine",
+    "go-project": "Costruire un servizio web"
+  },
+  "flashcards": {
+    "go-fc-short": {"front": "`x := 5` contro `var x int = 5`?", "back": "Stesso risultato; `:=` dichiara e deduce il tipo ma funziona solo dentro le funzioni."},
+    "go-fc-iface": {"front": "Come implementa un'interface un tipo in Go?", "back": "Implicitamente: avendo tutti i metodi dell'interface. Non esiste la parola chiave `implements`."},
+    "go-fc-err": {"front": "Il controllo degli errori idiomatico in Go?", "back": "`if err != nil { return ..., err }` subito dopo la chiamata."}
+  }
+}

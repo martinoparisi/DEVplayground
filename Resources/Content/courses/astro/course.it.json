@@ -1,0 +1,25 @@
+{
+  "title": "Astro Essentials",
+  "summary": "Siti incentrati sui contenuti che per default non inviano JavaScript: componenti .astro, pagine basate sui file e route dinamiche, content collection e isole interattive. Gli esercizi eseguono in Node la logica dietro queste funzionalità (getStaticPaths, frontmatter, paginazione) e le isole nell'anteprima; un progetto completo richiede npm (lezione 4).",
+  "modules": {
+    "astro-m1": {"title": "Pagine dai componenti", "summary": "Componenti, layout e routing."},
+    "astro-m2": {"title": "Contenuti e interattività", "summary": "Collection, Markdown e isole."}
+  },
+  "lessons": {
+    "astro-components": {"title": "Componenti Astro", "objectives": ["Leggere la struttura frontmatter/template", "Passare props e usare gli slot", "Spiegare perché Astro per default non invia JS"]},
+    "astro-routing": {"title": "Pagine e route dinamiche", "objectives": ["Associare i file di src/pages agli URL", "Generare pagine con getStaticPaths", "Paginare gli elenchi"]},
+    "astro-content": {"title": "Content collection", "objectives": ["Scrivere Markdown con frontmatter", "Validare i contenuti con uno schema", "Interrogare e ordinare le voci delle collection"]},
+    "astro-islands": {"title": "Isole, build e deploy", "objectives": ["Idratare i componenti con le direttive client", "Scegliere tra output statico e server", "Creare e pubblicare un progetto"]}
+  },
+  "skills": {
+    "astro-components": "Componenti Astro",
+    "astro-routing": "Pagine e route dinamiche",
+    "astro-content": "Content collection e Markdown",
+    "astro-islands": "Isole e deploy"
+  },
+  "flashcards": {
+    "astro-fc-fence": {"front": "Che cosa viene eseguito nel frontmatter `---` di un file .astro?", "back": "JavaScript/TypeScript lato server eseguito in fase di build (o a ogni richiesta con SSR); niente arriva al browser."},
+    "astro-fc-paths": {"front": "Che cosa deve esportare `src/pages/blog/[slug].astro` per una build statica?", "back": "`getStaticPaths()` che restituisce un array di oggetti `{ params: { slug }, props }`."},
+    "astro-fc-client": {"front": "client:load contro client:visible?", "back": "client:load idrata subito al caricamento della pagina; client:visible aspetta che il componente entri nella parte visibile."}
+  }
+}

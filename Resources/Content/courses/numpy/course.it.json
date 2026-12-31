@@ -1,0 +1,26 @@
+{
+  "title": "NumPy and pandas Essentials",
+  "summary": "Python numerico: array e dtype, indicizzazione e maschere booleane, matematica vettorizzata e broadcasting, poi dati tabellari con pandas e grafici con Matplotlib. Funziona con l'ambiente facoltativo di pacchetti per la data science (Impostazioni › Runtime installa NumPy, pandas, Matplotlib e scikit-learn nella cartella di Dev Playground).",
+  "modules": {
+    "np-m1": {"title": "Array", "summary": "Creare, esaminare e indicizzare array."},
+    "np-m2": {"title": "Calcolare con i dati", "summary": "Matematica vettorizzata, pandas e grafici."}
+  },
+  "lessons": {
+    "np-arrays": {"title": "Array, forme e dtype", "objectives": ["Creare array e leggerne shape/dtype", "Cambiare la forma degli array", "Spiegare perché NumPy è veloce"]},
+    "np-indexing": {"title": "Indicizzazione, slicing e maschere", "objectives": ["Fare slice di array 2-D", "Filtrare con le maschere booleane", "Distinguere le viste dalle copie"]},
+    "np-broadcasting": {"title": "Vettorizzazione e broadcasting", "objectives": ["Sostituire i cicli con espressioni vettorizzate", "Applicare le regole del broadcasting", "Aggregare lungo gli assi"]},
+    "np-pandas": {"title": "DataFrame di pandas e Matplotlib", "objectives": ["Caricare ed esaminare DataFrame", "Filtrare, raggruppare e aggregare", "Salvare un grafico con Matplotlib"]}
+  },
+  "skills": {
+    "np-arrays": "Array e dtype",
+    "np-indexing": "Indicizzazione e maschere",
+    "np-broadcasting": "Vettorizzazione e broadcasting",
+    "np-pandas": "pandas e Matplotlib"
+  },
+  "flashcards": {
+    "np-fc-shape": {"front": "`np.zeros((3, 4)).shape`?", "back": "`(3, 4)` — 3 righe, 4 colonne."},
+    "np-fc-mask": {"front": "Selezionare gli elementi di `a` maggiori di 10?", "back": "`a[a > 10]` — una maschera booleana seleziona gli elementi corrispondenti."},
+    "np-fc-axis": {"front": "`m.sum(axis=0)` su un array 2-D?", "back": "Somma lungo le righe: un risultato per colonna."},
+    "np-fc-groupby": {"front": "Prezzo medio per categoria in pandas?", "back": "`df.groupby(\"category\")[\"price\"].mean()`"}
+  }
+}

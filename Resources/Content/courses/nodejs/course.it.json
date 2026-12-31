@@ -1,0 +1,26 @@
+{
+  "title": "Node.js Essentials",
+  "summary": "JavaScript fuori dal browser: moduli, l'event loop e async/await, file e stream, e server e client HTTP — eseguito con Node.js nella sandbox (i server ascoltano su socket Unix; i client raggiungono l'API di pratica locale).",
+  "modules": {
+    "node-m1": {"title": "Il runtime", "summary": "Moduli, process e codice asincrono."},
+    "node-m2": {"title": "I/O", "summary": "File e HTTP."}
+  },
+  "lessons": {
+    "node-modules": {"title": "Moduli, process e npm", "objectives": ["Importare moduli integrati con gli specificatori node:", "Leggere variabili d'ambiente e argomenti", "Spiegare package.json e npm"]},
+    "node-async": {"title": "L'event loop e async/await", "objectives": ["Prevedere l'ordine di codice sincrono, microtask e timer", "Eseguire lavoro in modo concorrente con Promise.all", "Gestire gli errori nelle funzioni async"]},
+    "node-fs": {"title": "File, percorsi e stream", "objectives": ["Leggere e scrivere file con fs/promises", "Costruire percorsi portabili", "Elaborare grandi quantità di dati con gli stream"]},
+    "node-http": {"title": "Server e client HTTP", "objectives": ["Scrivere un gestore delle richieste con routing e JSON", "Chiamare API con fetch", "Gestire codici di stato ed errori"]}
+  },
+  "skills": {
+    "node-modules": "Moduli e runtime",
+    "node-async": "Event loop e codice asincrono",
+    "node-fs": "File, percorsi e stream",
+    "node-http": "Server e client HTTP"
+  },
+  "flashcards": {
+    "node-fc-env": {"front": "Leggere la variabile d'ambiente PORT con 3000 come predefinito?", "back": "`const port = Number(process.env.PORT ?? 3000);`"},
+    "node-fc-order": {"front": "Ordine: setTimeout(0), Promise.then, log sincrono?", "back": "Prima il codice sincrono, poi i microtask (callback delle promise), poi i timer."},
+    "node-fc-all": {"front": "Eseguire tre richieste indipendenti in modo concorrente e aspettarle tutte?", "back": "`const [a, b, c] = await Promise.all([fa(), fb(), fc()]);`"},
+    "node-fc-stream": {"front": "Perché usare gli stream per i file grandi?", "back": "Elaborano i dati a blocchi, quindi l'uso di memoria resta basso qualunque sia la dimensione del file."}
+  }
+}

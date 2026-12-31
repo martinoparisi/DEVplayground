@@ -1,0 +1,31 @@
+{
+  "id": "astro-essentials", "technology": "astro", "title": "Astro Essentials", "level": "intermediate", "status": "complete",
+  "summary": "Content-first websites that ship zero JavaScript by default: .astro components, file-based pages and dynamic routes, content collections, and interactive islands. Exercises run the logic behind those features (getStaticPaths, frontmatter, pagination) in Node and islands in the preview; a full project needs npm (lesson 4).",
+  "skills": [
+    {"id": "astro-components", "name": "Astro components"},
+    {"id": "astro-routing", "name": "Pages and dynamic routes"},
+    {"id": "astro-content", "name": "Content collections and Markdown"},
+    {"id": "astro-islands", "name": "Islands and deployment"}
+  ],
+  "modules": [
+    {"id": "astro-m1", "title": "Pages from components", "summary": "Components, layouts and routing.",
+     "lessons": [
+       {"id": "astro-components", "title": "Astro components", "file": "lessons/01-components.md", "minutes": 20, "skills": ["astro-components"],
+        "objectives": ["Read the frontmatter/template structure", "Pass props and use slots", "Explain why Astro ships no JS by default"]},
+       {"id": "astro-routing", "title": "Pages and dynamic routes", "file": "lessons/02-routing.md", "minutes": 25, "skills": ["astro-routing"],
+        "objectives": ["Map src/pages files to URLs", "Generate pages with getStaticPaths", "Paginate lists"]}
+     ]},
+    {"id": "astro-m2", "title": "Content and interactivity", "summary": "Collections, Markdown and islands.",
+     "lessons": [
+       {"id": "astro-content", "title": "Content collections", "file": "lessons/03-content.md", "minutes": 25, "skills": ["astro-content"],
+        "objectives": ["Write Markdown with frontmatter", "Validate content with a schema", "Query and sort collection entries"]},
+       {"id": "astro-islands", "title": "Islands, building and deploying", "file": "lessons/04-islands.md", "minutes": 25, "skills": ["astro-islands"],
+        "objectives": ["Hydrate components with client directives", "Choose between static and server output", "Create and deploy a project"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "astro-fc-fence", "lesson": "astro-components", "front": "What runs in an .astro file's `---` frontmatter?", "back": "Server-side JavaScript/TypeScript executed at build time (or per request in SSR); none of it reaches the browser."},
+    {"id": "astro-fc-paths", "lesson": "astro-routing", "front": "What must `src/pages/blog/[slug].astro` export for a static build?", "back": "`getStaticPaths()` returning an array of `{ params: { slug }, props }` objects."},
+    {"id": "astro-fc-client", "lesson": "astro-islands", "front": "client:load vs client:visible?", "back": "client:load hydrates immediately on page load; client:visible waits until the component scrolls into view."}
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "c-introduction",
+  "technology": "c",
+  "title": "C Programming",
+  "level": "beginner",
+  "status": "complete",
+  "summary": "C from first program to pointers, strings, heap memory, structs and files — compiled with clang (-Wall -Wextra) and run for real, crashes included.",
+  "skills": [
+    {
+      "id": "c-basics",
+      "name": "C basics"
+    },
+    {
+      "id": "c-pointers",
+      "name": "Pointers and arrays"
+    },
+    {
+      "id": "c-memory",
+      "name": "Strings and heap memory"
+    },
+    {
+      "id": "c-structs",
+      "name": "Structs, sorting and files"
+    },
+    {
+      "id": "c-project",
+      "name": "Data structures in C"
+    }
+  ],
+  "modules": [
+    {
+      "id": "c-m1",
+      "title": "First programs",
+      "summary": "Compile and run C.",
+      "lessons": [
+        {
+          "id": "c-intro",
+          "title": "Hello, compiler",
+          "file": "lessons/01-intro.md",
+          "minutes": 20,
+          "skills": [
+            "c-basics"
+          ],
+          "objectives": [
+            "Explain the compile-then-run cycle",
+            "Declare typed variables and print them with printf",
+            "Read input with scanf and use if/for"
+          ]
+        },
+        {
+          "id": "c-pointers",
+          "title": "Pointers and arrays",
+          "file": "lessons/02-pointers.md",
+          "minutes": 30,
+          "skills": [
+            "c-pointers"
+          ],
+          "objectives": [
+            "Take addresses and dereference pointers",
+            "Pass pointers to modify caller variables",
+            "Relate arrays and pointer arithmetic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c-m2",
+      "title": "Memory and data",
+      "summary": "Strings, malloc/free, structs and files.",
+      "lessons": [
+        {
+          "id": "c-memory",
+          "title": "Strings and the heap",
+          "file": "lessons/03-strings-memory.md",
+          "minutes": 30,
+          "skills": [
+            "c-memory"
+          ],
+          "objectives": [
+            "Work with null-terminated strings safely",
+            "Allocate and free heap memory",
+            "Recognise leaks, overflows and use-after-free"
+          ]
+        },
+        {
+          "id": "c-structs",
+          "title": "Structs, sorting and files",
+          "file": "lessons/04-structs-files.md",
+          "minutes": 30,
+          "skills": [
+            "c-structs"
+          ],
+          "objectives": [
+            "Define structs and use -> through pointers",
+            "Sort with qsort",
+            "Read and write files"
+          ]
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c-fc-printf",
+      "lesson": "c-intro",
+      "front": "printf format for an int, a double with 2 decimals, a string?",
+      "back": "`%d`, `%.2f`, `%s`"
+    },
+    {
+      "id": "c-fc-deref",
+      "lesson": "c-pointers",
+      "front": "What is `a[i]` in terms of pointers?",
+      "back": "`*(a + i)` — pointer arithmetic moves by whole elements."
+    },
+    {
+      "id": "c-fc-free",
+      "lesson": "c-memory",
+      "front": "Who frees memory returned by malloc?",
+      "back": "Whoever owns it — exactly once, with `free`. Document ownership in function comments."
+    },
+    {
+      "id": "c-fc-arrow",
+      "lesson": "c-structs",
+      "front": "`p->x` is shorthand for…?",
+      "back": "`(*p).x`"
+    }
+  ]
+}

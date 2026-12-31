@@ -1,0 +1,2965 @@
+[
+ {
+  "id": "fundamentals",
+  "name": "Programming Fundamentals",
+  "category": "language",
+  "symbol": "puzzlepiece",
+  "summary": "How programs work before any specific language: instructions, state, decisions, repetition, decomposition and debugging. Examples use Python because it reads almost like pseudocode.",
+  "difficulty": "beginner",
+  "estimatedHours": 6,
+  "prerequisites": [],
+  "related": [
+   "python",
+   "javascript"
+  ],
+  "objectives": [
+   "Explain what a program, an interpreter and a compiler are",
+   "Trace how state changes line by line",
+   "Break a problem into small, testable steps",
+   "Read error messages instead of guessing"
+  ],
+  "runtimes": [
+   "python"
+  ],
+  "exerciseKinds": [
+   "write",
+   "predict",
+   "debug"
+  ],
+  "resources": [
+   {
+    "title": "CS50x lecture notes",
+    "url": "https://cs50.harvard.edu/x/"
+   },
+   {
+    "title": "Think Python (free book)",
+    "url": "https://allendowney.github.io/ThinkPython/"
+   }
+  ],
+  "completionCriteria": [
+   "Trace a short program by hand and predict its output",
+   "Write a program that reads input, decides and repeats",
+   "Find a bug using the error message and print statements"
+  ],
+  "outline": [
+   {
+    "title": "What programming is",
+    "topics": [
+     "Algorithms",
+     "Source code",
+     "Interpreters vs compilers"
+    ]
+   },
+   {
+    "title": "State and flow",
+    "topics": [
+     "Variables",
+     "Sequence",
+     "Branches",
+     "Loops"
+    ]
+   },
+   {
+    "title": "Problem solving",
+    "topics": [
+     "Decomposition",
+     "Functions",
+     "Testing ideas small"
+    ]
+   },
+   {
+    "title": "Debugging",
+    "topics": [
+     "Reading errors",
+     "Tracing",
+     "Rubber duck"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "python",
+  "name": "Python",
+  "category": "language",
+  "symbol": "p.square",
+  "summary": "A general-purpose language known for readable syntax and a huge ecosystem: automation, web back ends, data analysis and machine learning.",
+  "difficulty": "beginner",
+  "estimatedHours": 60,
+  "prerequisites": [],
+  "related": [
+   "fundamentals",
+   "numpy",
+   "machine-learning",
+   "sql"
+  ],
+  "objectives": [
+   "Write idiomatic Python using its core data structures",
+   "Structure programs with functions, modules and classes",
+   "Handle errors and files robustly",
+   "Use iterators, generators and comprehensions",
+   "Test code and manage dependencies with virtual environments"
+  ],
+  "runtimes": [
+   "python"
+  ],
+  "exerciseKinds": [
+   "write",
+   "complete",
+   "fix",
+   "predict",
+   "refactor",
+   "debug",
+   "project"
+  ],
+  "resources": [
+   {
+    "title": "Python documentation",
+    "url": "https://docs.python.org/3/"
+   },
+   {
+    "title": "The Python Tutorial",
+    "url": "https://docs.python.org/3/tutorial/"
+   },
+   {
+    "title": "PEP 8 — Style Guide",
+    "url": "https://peps.python.org/pep-0008/"
+   }
+  ],
+  "completionCriteria": [
+   "Solve every exercise of Python Foundations",
+   "Build the guided Python projects",
+   "Explain the difference between lists, tuples, dicts and sets and when to use each"
+  ],
+  "outline": [
+   {
+    "title": "Foundations (course available)",
+    "topics": [
+     "Variables & types",
+     "Operators",
+     "I/O",
+     "Conditionals",
+     "Loops",
+     "Functions",
+     "Collections",
+     "Strings",
+     "Errors",
+     "Modules",
+     "Files"
+    ]
+   },
+   {
+    "title": "Intermediate (course available)",
+    "topics": ["Iterators & generators", "Decorators", "Type hints", "Dataclasses", "Dunder methods", "collections", "pathlib & JSON", "Context managers", "Custom exceptions", "unittest"]
+   },
+   {
+    "title": "Working like a developer",
+    "topics": [
+     "Virtual environments",
+     "pip & packages",
+     "pytest"
+    ]
+   },
+   {
+    "title": "Beyond the basics",
+    "topics": [
+     "HTTP APIs with requests",
+     "asyncio",
+     "Concurrency",
+     "Packaging"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "javascript",
+  "name": "JavaScript",
+  "category": "language",
+  "symbol": "j.square",
+  "summary": "The language of the web browser, also used on servers with Node.js. Dynamic, event-driven and asynchronous by design.",
+  "difficulty": "beginner",
+  "estimatedHours": 50,
+  "prerequisites": [
+   "fundamentals"
+  ],
+  "related": [
+   "typescript",
+   "html",
+   "css",
+   "nodejs",
+   "react"
+  ],
+  "objectives": [
+   "Use values, types, scope and closures correctly",
+   "Manipulate arrays and objects fluently",
+   "Write asynchronous code with promises and async/await",
+   "Update web pages through the DOM and events"
+  ],
+  "runtimes": [
+   "node",
+   "web"
+  ],
+  "exerciseKinds": [
+   "write",
+   "complete",
+   "fix",
+   "predict",
+   "debug"
+  ],
+  "resources": [
+   {
+    "title": "MDN JavaScript Guide",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide"
+   },
+   {
+    "title": "javascript.info",
+    "url": "https://javascript.info/"
+   }
+  ],
+  "completionCriteria": [
+   "Pass every exercise of JavaScript Essentials",
+   "Explain the event loop and why await does not block",
+   "Build the to-do app template from scratch"
+  ],
+  "outline": [
+   {
+    "title": "Essentials (course available)",
+    "topics": [
+     "Variables",
+     "Types",
+     "Operators",
+     "Functions",
+     "Scope",
+     "Arrays",
+     "Objects",
+     "Async/await",
+     "Errors",
+     "Classes",
+     "Closures"
+    ]
+   },
+   {
+    "title": "Intermediate (course available)", "topics": ["Destructuring", "Map & Set", "Higher-order functions", "Private fields", "this", "Event loop", "Promise combinators", "Async iteration", "Custom errors"]
+   },
+   {
+    "title": "JavaScript in the browser",
+    "topics": [
+     "DOM",
+     "Events",
+     "Forms",
+     "fetch",
+     "Storage"
+    ]
+   },
+   {
+    "title": "Modules and tooling",
+    "topics": [
+     "ES modules",
+     "npm",
+     "Bundlers",
+     "Linting"
+    ]
+   },
+   {
+    "title": "Advanced",
+    "topics": [
+     "Prototypes",
+     "Iterators & generators",
+     "Proxies",
+     "Performance"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "typescript",
+  "name": "TypeScript",
+  "category": "language",
+  "symbol": "t.square",
+  "summary": "JavaScript with a static type system. Types catch mistakes before the code runs and document intent for editors and teammates.",
+  "difficulty": "intermediate",
+  "estimatedHours": 25,
+  "prerequisites": [
+   "javascript"
+  ],
+  "related": [
+   "javascript",
+   "react",
+   "nodejs",
+   "angular"
+  ],
+  "objectives": [
+   "Annotate functions and data with precise types",
+   "Model data with interfaces, unions and generics",
+   "Narrow types safely",
+   "Use utility types to derive new types"
+  ],
+  "runtimes": [
+   "typescript"
+  ],
+  "exerciseKinds": [
+   "write",
+   "fix",
+   "predict"
+  ],
+  "resources": [
+   {
+    "title": "TypeScript Handbook",
+    "url": "https://www.typescriptlang.org/docs/handbook/intro.html"
+   }
+  ],
+  "completionCriteria": [
+   "Complete TypeScript Foundations",
+   "Type an API response with unions and narrowing",
+   "Write a generic function"
+  ],
+  "outline": [
+   {
+    "title": "Foundations (course available)",
+    "topics": [
+     "Types & inference",
+     "Interfaces & aliases",
+     "Functions",
+     "Unions & narrowing",
+     "Generics",
+     "Enums & literal types",
+     "Utility types"
+    ]
+   },
+   {
+    "title": "Type-safe applications",
+    "topics": [
+     "Modules",
+     "Typing APIs",
+     "Runtime validation",
+     "tsconfig"
+    ]
+   },
+   {
+    "title": "Advanced types",
+    "topics": [
+     "Conditional types",
+     "Mapped types",
+     "Template literal types"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c",
+  "name": "C",
+  "category": "language",
+  "symbol": "c.square",
+  "summary": "A small, fast systems language that exposes memory directly. It underlies operating systems, embedded devices and other languages' runtimes.",
+  "difficulty": "intermediate",
+  "estimatedHours": 50,
+  "prerequisites": [
+   "fundamentals"
+  ],
+  "related": [
+   "cpp",
+   "assembly",
+   "linux"
+  ],
+  "objectives": [
+   "Compile and run C programs and read compiler errors",
+   "Use pointers, arrays and strings safely",
+   "Manage memory with malloc and free",
+   "Organise code into headers and source files"
+  ],
+  "runtimes": [
+   "c"
+  ],
+  "exerciseKinds": [
+   "write",
+   "fix",
+   "debug"
+  ],
+  "resources": [
+   {
+    "title": "cppreference — C",
+    "url": "https://en.cppreference.com/w/c"
+   },
+   {
+    "title": "Beej's Guide to C",
+    "url": "https://beej.us/guide/bgc/"
+   }
+  ],
+  "completionCriteria": [
+   "Implement a dynamic array with malloc/realloc/free",
+   "Explain a segmentation fault from its cause",
+   "Build a small CLI that parses input"
+  ],
+  "outline": [
+   {
+    "title": "Introduction (course available)",
+    "topics": [
+     "Compilation",
+     "main and printf",
+     "Types",
+     "Control flow"
+    ]
+   },
+   {
+    "title": "Functions and arrays",
+    "topics": [
+     "Prototypes",
+     "Arrays",
+     "Strings as char arrays"
+    ]
+   },
+   {
+    "title": "Pointers",
+    "topics": [
+     "Addresses",
+     "Pointer arithmetic",
+     "Passing by pointer"
+    ]
+   },
+   {
+    "title": "Memory",
+    "topics": [
+     "Stack vs heap",
+     "malloc/free",
+     "Valgrind & sanitizers"
+    ]
+   },
+   {
+    "title": "Structs and files",
+    "topics": [
+     "struct",
+     "File I/O",
+     "Headers & multiple files"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cpp",
+  "name": "C++",
+  "category": "language",
+  "symbol": "plus.square",
+  "summary": "C's high-performance successor with classes, templates and a rich standard library. Used for games, browsers, trading systems and tools.",
+  "difficulty": "advanced",
+  "estimatedHours": 70,
+  "prerequisites": [
+   "c"
+  ],
+  "related": [
+   "c",
+   "rust"
+  ],
+  "objectives": [
+   "Use the STL containers and algorithms",
+   "Manage resources with RAII and smart pointers",
+   "Write classes with correct copy/move semantics",
+   "Use templates for generic code"
+  ],
+  "runtimes": [
+   "cpp"
+  ],
+  "exerciseKinds": [
+   "write",
+   "fix",
+   "refactor"
+  ],
+  "resources": [
+   {
+    "title": "cppreference",
+    "url": "https://en.cppreference.com/"
+   },
+   {
+    "title": "learncpp.com",
+    "url": "https://www.learncpp.com/"
+   }
+  ],
+  "completionCriteria": [
+   "Replace manual memory management with RAII",
+   "Use std::vector, std::map and algorithms fluently"
+  ],
+  "outline": [
+   {
+    "title": "From C to C++",
+    "topics": [
+     "iostream",
+     "References",
+     "std::string",
+     "std::vector"
+    ]
+   },
+   {
+    "title": "Classes",
+    "topics": [
+     "Constructors",
+     "RAII",
+     "Rule of zero/three/five"
+    ]
+   },
+   {
+    "title": "STL",
+    "topics": [
+     "Containers",
+     "Iterators",
+     "Algorithms",
+     "Lambdas"
+    ]
+   },
+   {
+    "title": "Generic & modern C++",
+    "topics": [
+     "Templates",
+     "Smart pointers",
+     "Move semantics",
+     "C++20 features"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rust",
+  "name": "Rust",
+  "category": "language",
+  "symbol": "gearshape.2",
+  "summary": "A systems language that guarantees memory safety without a garbage collector through ownership and borrowing, checked at compile time.",
+  "difficulty": "advanced",
+  "estimatedHours": 70,
+  "prerequisites": [
+   "fundamentals"
+  ],
+  "related": [
+   "c",
+   "cpp",
+   "go"
+  ],
+  "objectives": [
+   "Understand ownership, borrowing and lifetimes",
+   "Model data with enums and pattern matching",
+   "Handle errors with Result",
+   "Build CLI tools with Cargo"
+  ],
+  "runtimes": [
+   "rust"
+  ],
+  "exerciseKinds": [
+   "write",
+   "fix"
+  ],
+  "resources": [
+   {
+    "title": "The Rust Book",
+    "url": "https://doc.rust-lang.org/book/"
+   },
+   {
+    "title": "Rust by Example",
+    "url": "https://doc.rust-lang.org/rust-by-example/"
+   }
+  ],
+  "completionCriteria": [
+   "Explain why a borrow-checker error occurs and fix it",
+   "Build a CLI utility with Cargo"
+  ],
+  "outline": [
+   {
+    "title": "Basics",
+    "topics": [
+     "Variables & mutability",
+     "Functions",
+     "Control flow"
+    ]
+   },
+   {
+    "title": "Ownership",
+    "topics": [
+     "Moves",
+     "Borrowing",
+     "Slices",
+     "Lifetimes"
+    ]
+   },
+   {
+    "title": "Data",
+    "topics": [
+     "Structs",
+     "Enums",
+     "match",
+     "Option & Result"
+    ]
+   },
+   {
+    "title": "Projects",
+    "topics": [
+     "Cargo",
+     "CLI utility",
+     "File parser",
+     "HTTP server basics"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kotlin",
+  "name": "Kotlin",
+  "category": "language",
+  "symbol": "k.square",
+  "summary": "A concise, null-safe JVM language and the primary language for Android development.",
+  "difficulty": "intermediate",
+  "estimatedHours": 40,
+  "prerequisites": [
+   "fundamentals"
+  ],
+  "related": [
+   "java",
+   "spring-boot"
+  ],
+  "objectives": [
+   "Use null safety and data classes",
+   "Write functional code with collections and lambdas",
+   "Use coroutines for concurrency"
+  ],
+  "runtimes": [
+   "kotlin"
+  ],
+  "exerciseKinds": [
+   "write",
+   "fix"
+  ],
+  "resources": [
+   {
+    "title": "Kotlin documentation",
+    "url": "https://kotlinlang.org/docs/home.html"
+   }
+  ],
+  "completionCriteria": [
+   "Write idiomatic Kotlin with data classes and null safety"
+  ],
+  "outline": [
+   {
+    "title": "Basics",
+    "topics": [
+     "val/var",
+     "Functions",
+     "Null safety",
+     "when"
+    ]
+   },
+   {
+    "title": "Classes",
+    "topics": [
+     "Data classes",
+     "Sealed classes",
+     "Extensions"
+    ]
+   },
+   {
+    "title": "Functional Kotlin",
+    "topics": [
+     "Collections",
+     "Lambdas",
+     "Sequences"
+    ]
+   },
+   {
+    "title": "Coroutines",
+    "topics": [
+     "suspend",
+     "Scopes",
+     "Flows"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "go",
+  "name": "Go",
+  "category": "language",
+  "symbol": "g.square",
+  "summary": "A simple compiled language from Google designed for networked services, with fast builds and built-in concurrency (goroutines and channels).",
+  "difficulty": "intermediate",
+  "estimatedHours": 40,
+  "prerequisites": [
+   "fundamentals"
+  ],
+  "related": [
+   "rust",
+   "docker",
+   "kubernetes"
+  ],
+  "objectives": [
+   "Write Go with structs, interfaces and errors as values",
+   "Use goroutines and channels safely",
+   "Build an HTTP service with the standard library"
+  ],
+  "runtimes": [
+   "go"
+  ],
+  "exerciseKinds": [
+   "write",
+   "fix"
+  ],
+  "resources": [
+   {
+    "title": "A Tour of Go",
+    "url": "https://go.dev/tour/"
+   },
+   {
+    "title": "Effective Go",
+    "url": "https://go.dev/doc/effective_go"
+   }
+  ],
+  "completionCriteria": [
+   "Build a concurrent worker pool",
+   "Serve JSON over HTTP"
+  ],
+  "outline": [
+   {
+    "title": "Basics",
+    "topics": [
+     "Packages",
+     "Types",
+     "Slices & maps",
+     "Functions"
+    ]
+   },
+   {
+    "title": "Types",
+    "topics": [
+     "Structs",
+     "Methods",
+     "Interfaces",
+     "Errors"
+    ]
+   },
+   {
+    "title": "Concurrency",
+    "topics": [
+     "Goroutines",
+     "Channels",
+     "select",
+     "sync"
+    ]
+   },
+   {
+    "title": "Services",
+    "topics": [
+     "net/http",
+     "JSON",
+     "Testing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "java",
+  "name": "Java",
+  "category": "language",
+  "symbol": "cup.and.saucer",
+  "summary": "A statically typed, object-oriented language running on the JVM. Widely used in enterprise back ends, Android and education.",
+  "difficulty": "intermediate",
+  "estimatedHours": 60,
+  "prerequisites": [
+   "fundamentals"
+  ],
+  "related": [
+   "kotlin",
+   "spring-boot"
+  ],
+  "objectives": [
+   "Design programs with classes, interfaces and records",
+   "Use collections and streams",
+   "Handle exceptions",
+   "Build a REST API with Spring Boot"
+  ],
+  "runtimes": [
+   "java"
+  ],
+  "exerciseKinds": [
+   "write",
+   "fix",
+   "refactor"
+  ],
+  "resources": [
+   {
+    "title": "Dev.java — Learn",
+    "url": "https://dev.java/learn/"
+   },
+   {
+    "title": "Java SE API",
+    "url": "https://docs.oracle.com/en/java/javase/21/docs/api/"
+   }
+  ],
+  "completionCriteria": [
+   "Model a domain with classes and interfaces",
+   "Process data with streams"
+  ],
+  "outline": [
+   {
+    "title": "Introduction (course available)",
+    "topics": [
+     "main",
+     "Types",
+     "Control flow",
+     "Methods"
+    ]
+   },
+   {
+    "title": "Object-oriented Java",
+    "topics": [
+     "Classes",
+     "Encapsulation",
+     "Interfaces",
+     "Records"
+    ]
+   },
+   {
+    "title": "Collections",
+    "topics": [
+     "List/Map/Set",
+     "Generics",
+     "Streams"
+    ]
+   },
+   {
+    "title": "Robust programs",
+    "topics": [
+     "Exceptions",
+     "Files",
+     "Testing with JUnit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "swift",
+  "name": "Swift",
+  "category": "language",
+  "symbol": "swift",
+  "summary": "Apple's modern, safe and fast language for macOS, iOS and server apps — with optionals, value types and structured concurrency.",
+  "difficulty": "intermediate",
+  "estimatedHours": 50,
+  "prerequisites": [
+   "fundamentals"
+  ],
+  "related": [
+   "swiftui"
+  ],
+  "objectives": [
+   "Use optionals and value types confidently",
+   "Model data with structs, enums and protocols",
+   "Write async code with async/await and actors"
+  ],
+  "runtimes": [
+   "swift"
+  ],
+  "exerciseKinds": [
+   "write",
+   "fix"
+  ],
+  "resources": [
+   {
+    "title": "The Swift Programming Language",
+    "url": "https://docs.swift.org/swift-book/"
+   }
+  ],
+  "completionCriteria": [
+   "Explain optionals and unwrap them safely",
+   "Build a small macOS app with SwiftUI"
+  ],
+  "outline": [
+   {
+    "title": "Introduction (course available)",
+    "topics": [
+     "let/var",
+     "Types",
+     "Optionals",
+     "Control flow"
+    ]
+   },
+   {
+    "title": "Types",
+    "topics": [
+     "Structs vs classes",
+     "Enums",
+     "Protocols",
+     "Generics"
+    ]
+   },
+   {
+    "title": "Functional Swift",
+    "topics": [
+     "Closures",
+     "map/filter/reduce",
+     "Error handling"
+    ]
+   },
+   {
+    "title": "Concurrency",
+    "topics": [
+     "async/await",
+     "Tasks",
+     "Actors",
+     "Sendable"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "php",
+  "name": "PHP",
+  "category": "language",
+  "symbol": "server.rack",
+  "summary": "A server-side scripting language that powers a large part of the web, including WordPress and Laravel applications.",
+  "difficulty": "beginner",
+  "estimatedHours": 30,
+  "prerequisites": [
+   "fundamentals",
+   "html"
+  ],
+  "related": [
+   "mysql",
+   "html"
+  ],
+  "objectives": [
+   "Write PHP scripts with arrays and functions",
+   "Handle forms safely",
+   "Query a database with PDO and prepared statements"
+  ],
+  "runtimes": [
+   "php"
+  ],
+  "exerciseKinds": [
+   "write",
+   "fix"
+  ],
+  "resources": [
+   {
+    "title": "PHP Manual",
+    "url": "https://www.php.net/manual/en/"
+   }
+  ],
+  "completionCriteria": [
+   "Build a form handler that validates and escapes input"
+  ],
+  "outline": [
+   {
+    "title": "Basics",
+    "topics": [
+     "Syntax",
+     "Arrays",
+     "Functions",
+     "Strings"
+    ]
+   },
+   {
+    "title": "Web",
+    "topics": [
+     "Requests",
+     "Forms",
+     "Sessions",
+     "Escaping output"
+    ]
+   },
+   {
+    "title": "Data",
+    "topics": [
+     "PDO",
+     "Prepared statements",
+     "MVC basics"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bash",
+  "name": "Bash / Shell",
+  "category": "language",
+  "symbol": "terminal",
+  "summary": "The command-line shell and scripting language used to automate tasks on macOS and Linux.",
+  "difficulty": "beginner",
+  "estimatedHours": 20,
+  "prerequisites": [],
+  "related": [
+   "linux",
+   "git",
+   "docker"
+  ],
+  "objectives": [
+   "Navigate and manipulate files from the terminal",
+   "Combine commands with pipes and redirection",
+   "Write scripts with variables, conditions and loops"
+  ],
+  "runtimes": [
+   "bash"
+  ],
+  "exerciseKinds": [
+   "write",
+   "fix"
+  ],
+  "resources": [
+   {
+    "title": "GNU Bash Manual",
+    "url": "https://www.gnu.org/software/bash/manual/"
+   },
+   {
+    "title": "ShellCheck",
+    "url": "https://www.shellcheck.net/"
+   }
+  ],
+  "completionCriteria": [
+   "Write a script that processes files safely with quoting",
+   "Use pipes to answer a question about a text file"
+  ],
+  "outline": [
+   {
+    "title": "Introduction (course available)",
+    "topics": [
+     "echo",
+     "Variables",
+     "Quoting",
+     "Exit codes"
+    ]
+   },
+   {
+    "title": "Files and text",
+    "topics": [
+     "ls/cd/cp/mv",
+     "grep",
+     "sed/awk",
+     "Pipes"
+    ]
+   },
+   {
+    "title": "Scripting",
+    "topics": [
+     "if/for/while",
+     "Functions",
+     "Arguments",
+     "set -euo pipefail"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "assembly",
+  "name": "Assembly",
+  "category": "language",
+  "symbol": "cpu",
+  "summary": "The human-readable form of machine instructions. Learning it explains registers, the stack and what compilers actually produce. Lessons target AArch64 (Apple Silicon).",
+  "difficulty": "expert",
+  "estimatedHours": 40,
+  "prerequisites": [
+   "c"
+  ],
+  "related": [
+   "c"
+  ],
+  "objectives": [
+   "Read registers, loads/stores and branches",
+   "Understand the call stack and calling convention",
+   "Compare compiler output with source code"
+  ],
+  "runtimes": [
+   "asm"
+  ],
+  "exerciseKinds": [
+   "write",
+   "predict"
+  ],
+  "resources": [
+   {
+    "title": "Arm A64 instruction set",
+    "url": "https://developer.arm.com/documentation/ddi0602/latest/"
+   },
+   {
+    "title": "Compiler Explorer",
+    "url": "https://godbolt.org/"
+   }
+  ],
+  "completionCriteria": [
+   "Write a function in assembly that is called from C"
+  ],
+  "outline": [
+   {
+    "title": "Machine model",
+    "topics": [
+     "Registers",
+     "Memory",
+     "Instructions"
+    ]
+   },
+   {
+    "title": "Control flow",
+    "topics": [
+     "Compare & branch",
+     "Loops"
+    ]
+   },
+   {
+    "title": "Functions",
+    "topics": [
+     "Calling convention",
+     "Stack frames",
+     "Calling printf"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "html",
+  "name": "HTML5",
+  "category": "web",
+  "symbol": "chevron.left.slash.chevron.right",
+  "summary": "The markup language that structures every web page: headings, text, links, images, forms and the semantics that make pages accessible.",
+  "difficulty": "beginner",
+  "estimatedHours": 15,
+  "prerequisites": [],
+  "related": [
+   "css",
+   "javascript"
+  ],
+  "objectives": [
+   "Write a valid HTML5 document",
+   "Choose semantic elements over generic divs",
+   "Build accessible forms and tables",
+   "Add metadata for browsers and search engines"
+  ],
+  "runtimes": [
+   "web"
+  ],
+  "exerciseKinds": [
+   "write",
+   "fix"
+  ],
+  "resources": [
+   {
+    "title": "MDN — HTML",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML"
+   },
+   {
+    "title": "HTML Living Standard",
+    "url": "https://html.spec.whatwg.org/"
+   }
+  ],
+  "completionCriteria": [
+   "Complete HTML Essentials",
+   "Mark up a portfolio page using only semantic elements"
+  ],
+  "outline": [
+   {
+    "title": "Essentials (course available)",
+    "topics": [
+     "Document structure",
+     "Text & headings",
+     "Links & images",
+     "Lists & tables",
+     "Forms",
+     "Semantics & accessibility",
+     "Metadata & SEO"
+    ]
+   },
+   {
+    "title": "Modern HTML",
+    "topics": [
+     "dialog",
+     "details/summary",
+     "picture & responsive images",
+     "Web components"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "css",
+  "name": "CSS3",
+  "category": "web",
+  "symbol": "paintbrush",
+  "summary": "The style language of the web: selectors, the cascade, the box model, Flexbox and Grid layouts, responsive design and animation.",
+  "difficulty": "beginner",
+  "estimatedHours": 25,
+  "prerequisites": [
+   "html"
+  ],
+  "related": [
+   "html",
+   "tailwind"
+  ],
+  "objectives": [
+   "Predict which rule wins using specificity and the cascade",
+   "Size elements with the box model",
+   "Lay out pages with Flexbox and Grid",
+   "Make layouts responsive with media queries"
+  ],
+  "runtimes": [
+   "web"
+  ],
+  "exerciseKinds": [
+   "write",
+   "fix"
+  ],
+  "resources": [
+   {
+    "title": "MDN — CSS",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS"
+   },
+   {
+    "title": "web.dev Learn CSS",
+    "url": "https://web.dev/learn/css"
+   }
+  ],
+  "completionCriteria": [
+   "Complete CSS Essentials",
+   "Build the landing page layout responsively without a framework"
+  ],
+  "outline": [
+   {
+    "title": "Essentials (course available)",
+    "topics": [
+     "Selectors",
+     "Cascade & specificity",
+     "Box model",
+     "Units & colors",
+     "Typography",
+     "Flexbox",
+     "Grid",
+     "Responsive design",
+     "Custom properties",
+     "Transitions"
+    ]
+   },
+   {
+    "title": "Modern CSS",
+    "topics": [
+     "Container queries",
+     ":has()",
+     "Nesting",
+     "Layers"
+    ]
+   },
+   {
+    "title": "Motion & accessibility",
+    "topics": [
+     "Animations",
+     "prefers-reduced-motion",
+     "Focus styles",
+     "Contrast"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "react",
+  "name": "React",
+  "category": "web",
+  "symbol": "atom",
+  "summary": "A JavaScript library for building user interfaces from components that re-render when their state changes.",
+  "difficulty": "intermediate",
+  "estimatedHours": 40,
+  "prerequisites": [
+   "javascript",
+   "html",
+   "css"
+  ],
+  "related": [
+   "nextjs",
+   "react-native",
+   "typescript"
+  ],
+  "objectives": [
+   "Build components with props and state",
+   "Handle events and forms",
+   "Fetch data with effects",
+   "Lift state and compose components"
+  ],
+  "runtimes": [
+   "web"
+  ],
+  "exerciseKinds": [
+   "write"
+  ],
+  "resources": [
+   {
+    "title": "react.dev",
+    "url": "https://react.dev/learn"
+   }
+  ],
+  "completionCriteria": [
+   "Rebuild the to-do app with components and state"
+  ],
+  "outline": [
+   {
+    "title": "Components",
+    "topics": [
+     "JSX",
+     "Props",
+     "Composition"
+    ]
+   },
+   {
+    "title": "State",
+    "topics": [
+     "useState",
+     "Events",
+     "Forms",
+     "Lifting state"
+    ]
+   },
+   {
+    "title": "Effects & data",
+    "topics": [
+     "useEffect",
+     "Fetching",
+     "Custom hooks"
+    ]
+   },
+   {
+    "title": "Apps",
+    "topics": [
+     "Routing",
+     "Context",
+     "Performance"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tailwind",
+  "name": "Tailwind CSS",
+  "category": "web",
+  "symbol": "wind",
+  "summary": "A utility-first CSS framework: style elements by composing small classes directly in your markup.",
+  "difficulty": "beginner",
+  "estimatedHours": 10,
+  "prerequisites": [
+   "css"
+  ],
+  "related": [
+   "css",
+   "react",
+   "nextjs"
+  ],
+  "objectives": [
+   "Compose layouts with utility classes",
+   "Use responsive and state variants",
+   "Customize the theme"
+  ],
+  "runtimes": [
+   "web"
+  ],
+  "exerciseKinds": [
+   "write"
+  ],
+  "resources": [
+   {
+    "title": "Tailwind CSS docs",
+    "url": "https://tailwindcss.com/docs"
+   }
+  ],
+  "completionCriteria": [
+   "Recreate the landing page using utilities only"
+  ],
+  "outline": [
+   {
+    "title": "Utilities",
+    "topics": [
+     "Spacing",
+     "Typography",
+     "Colors",
+     "Flex & Grid"
+    ]
+   },
+   {
+    "title": "Variants",
+    "topics": [
+     "Responsive",
+     "Hover/focus",
+     "Dark mode"
+    ]
+   },
+   {
+    "title": "Customizing",
+    "topics": [
+     "Theme",
+     "Components",
+     "@apply trade-offs"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nextjs",
+  "name": "Next.js",
+  "category": "web",
+  "symbol": "n.square",
+  "summary": "A React framework for full-stack web apps with file-based routing, server components and built-in data fetching.",
+  "difficulty": "advanced",
+  "estimatedHours": 35,
+  "prerequisites": [
+   "react",
+   "nodejs"
+  ],
+  "related": [
+   "react",
+   "typescript",
+   "tailwind"
+  ],
+  "objectives": [
+   "Create routes and layouts with the App Router",
+   "Choose between server and client components",
+   "Fetch and mutate data with server actions"
+  ],
+  "runtimes": [
+   "web",
+   "node"
+  ],
+  "exerciseKinds": [
+   "project"
+  ],
+  "resources": [
+   {
+    "title": "Next.js docs",
+    "url": "https://nextjs.org/docs"
+   }
+  ],
+  "completionCriteria": [
+   "Deploy a small full-stack app"
+  ],
+  "outline": [
+   {
+    "title": "Routing",
+    "topics": [
+     "App Router",
+     "Layouts",
+     "Dynamic routes"
+    ]
+   },
+   {
+    "title": "Rendering",
+    "topics": [
+     "Server components",
+     "Client components",
+     "Streaming"
+    ]
+   },
+   {
+    "title": "Data",
+    "topics": [
+     "Fetching",
+     "Server actions",
+     "Caching"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "angular",
+  "name": "Angular",
+  "category": "web",
+  "symbol": "a.square",
+  "summary": "A full front-end framework by Google with components, dependency injection, routing and forms built in, written in TypeScript.",
+  "difficulty": "advanced",
+  "estimatedHours": 45,
+  "prerequisites": [
+   "typescript",
+   "html",
+   "css"
+  ],
+  "related": [
+   "typescript"
+  ],
+  "objectives": [
+   "Build components and templates",
+   "Use services and dependency injection",
+   "Manage forms and routing",
+   "Use signals for reactive state"
+  ],
+  "runtimes": [
+   "typescript",
+   "web"
+  ],
+  "exerciseKinds": [
+   "project"
+  ],
+  "resources": [
+   {
+    "title": "angular.dev",
+    "url": "https://angular.dev/"
+   }
+  ],
+  "completionCriteria": [
+   "Build a CRUD app with routing and forms"
+  ],
+  "outline": [
+   {
+    "title": "Components",
+    "topics": [
+     "Templates",
+     "Bindings",
+     "Control flow"
+    ]
+   },
+   {
+    "title": "Architecture",
+    "topics": [
+     "Services",
+     "DI",
+     "Routing"
+    ]
+   },
+   {
+    "title": "Data & state",
+    "topics": [
+     "HttpClient",
+     "Signals",
+     "Forms"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "astro",
+  "name": "Astro",
+  "category": "web",
+  "symbol": "sparkles",
+  "summary": "A content-focused web framework that ships zero JavaScript by default and adds interactivity only where needed (islands).",
+  "difficulty": "intermediate",
+  "estimatedHours": 15,
+  "prerequisites": [
+   "html",
+   "css",
+   "javascript"
+  ],
+  "related": [
+   "react",
+   "tailwind"
+  ],
+  "objectives": [
+   "Build pages and layouts with .astro components",
+   "Use content collections",
+   "Add interactive islands"
+  ],
+  "runtimes": [
+   "web",
+   "node"
+  ],
+  "exerciseKinds": [
+   "project"
+  ],
+  "resources": [
+   {
+    "title": "Astro docs",
+    "url": "https://docs.astro.build/"
+   }
+  ],
+  "completionCriteria": [
+   "Publish a blog with content collections"
+  ],
+  "outline": [
+   {
+    "title": "Basics",
+    "topics": [
+     "Components",
+     "Pages",
+     "Layouts"
+    ]
+   },
+   {
+    "title": "Content",
+    "topics": [
+     "Markdown",
+     "Collections"
+    ]
+   },
+   {
+    "title": "Islands",
+    "topics": [
+     "client: directives",
+     "Framework components"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nodejs",
+  "name": "Node.js",
+  "category": "web",
+  "symbol": "hexagon",
+  "summary": "A JavaScript runtime outside the browser, used for servers, command-line tools and build tooling.",
+  "difficulty": "intermediate",
+  "estimatedHours": 30,
+  "prerequisites": [
+   "javascript"
+  ],
+  "related": [
+   "javascript",
+   "rest-api",
+   "websockets"
+  ],
+  "objectives": [
+   "Use modules, npm and the file system API",
+   "Build an HTTP server",
+   "Handle async I/O and streams"
+  ],
+  "runtimes": [
+   "node"
+  ],
+  "exerciseKinds": [
+   "write",
+   "fix"
+  ],
+  "resources": [
+   {
+    "title": "Node.js docs",
+    "url": "https://nodejs.org/docs/latest/api/"
+   },
+   {
+    "title": "Node.js Learn",
+    "url": "https://nodejs.org/en/learn"
+   }
+  ],
+  "completionCriteria": [
+   "Build a JSON REST API without a framework"
+  ],
+  "outline": [
+   {
+    "title": "Runtime",
+    "topics": [
+     "Modules",
+     "process",
+     "Event loop"
+    ]
+   },
+   {
+    "title": "I/O",
+    "topics": [
+     "fs/promises",
+     "Streams",
+     "Paths"
+    ]
+   },
+   {
+    "title": "Servers",
+    "topics": [
+     "http module",
+     "Routing",
+     "Express basics"
+    ]
+   },
+   {
+    "title": "Tooling",
+    "topics": [
+     "npm scripts",
+     "Testing",
+     "Environment variables"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "spring-boot",
+  "name": "Spring Boot",
+  "category": "backend",
+  "symbol": "leaf",
+  "summary": "The most popular Java framework for building production-ready REST APIs and services with sensible defaults.",
+  "difficulty": "advanced",
+  "estimatedHours": 40,
+  "prerequisites": [
+   "java",
+   "rest-api",
+   "sql"
+  ],
+  "related": [
+   "java",
+   "kotlin",
+   "postgresql"
+  ],
+  "objectives": [
+   "Create REST controllers",
+   "Persist data with Spring Data JPA",
+   "Validate input and handle errors",
+   "Test with Spring Boot Test"
+  ],
+  "runtimes": [
+   "java"
+  ],
+  "exerciseKinds": [
+   "project"
+  ],
+  "resources": [
+   {
+    "title": "Spring Boot reference",
+    "url": "https://docs.spring.io/spring-boot/"
+   },
+   {
+    "title": "Spring guides",
+    "url": "https://spring.io/guides"
+   }
+  ],
+  "completionCriteria": [
+   "Build a CRUD REST API backed by PostgreSQL"
+  ],
+  "outline": [
+   {
+    "title": "Basics",
+    "topics": [
+     "Starters",
+     "Dependency injection",
+     "Configuration"
+    ]
+   },
+   {
+    "title": "Web",
+    "topics": [
+     "Controllers",
+     "DTOs",
+     "Validation",
+     "Error handling"
+    ]
+   },
+   {
+    "title": "Data",
+    "topics": [
+     "JPA entities",
+     "Repositories",
+     "Migrations"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "swiftui",
+  "name": "SwiftUI",
+  "category": "app-development",
+  "symbol": "rectangle.3.group",
+  "summary": "Apple's declarative UI framework for building native apps on macOS, iOS and the other Apple platforms.",
+  "difficulty": "intermediate",
+  "estimatedHours": 40,
+  "prerequisites": [
+   "swift"
+  ],
+  "related": [
+   "swift"
+  ],
+  "objectives": [
+   "Compose views and modifiers",
+   "Manage state with @State, @Binding and @Observable",
+   "Build navigation and lists",
+   "Persist data"
+  ],
+  "runtimes": [
+   "swift"
+  ],
+  "exerciseKinds": [
+   "project"
+  ],
+  "resources": [
+   {
+    "title": "SwiftUI tutorials",
+    "url": "https://developer.apple.com/tutorials/swiftui"
+   },
+   {
+    "title": "SwiftUI documentation",
+    "url": "https://developer.apple.com/documentation/swiftui"
+   }
+  ],
+  "completionCriteria": [
+   "Build a native macOS app with navigation and persistence"
+  ],
+  "outline": [
+   {
+    "title": "Views",
+    "topics": [
+     "Stacks",
+     "Modifiers",
+     "Lists"
+    ]
+   },
+   {
+    "title": "State",
+    "topics": [
+     "@State",
+     "@Binding",
+     "@Observable",
+     "Environment"
+    ]
+   },
+   {
+    "title": "Apps",
+    "topics": [
+     "Navigation",
+     "SwiftData",
+     "Networking"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "react-native",
+  "name": "React Native",
+  "category": "app-development",
+  "symbol": "iphone",
+  "summary": "Build native iOS and Android apps with React and JavaScript/TypeScript.",
+  "difficulty": "advanced",
+  "estimatedHours": 40,
+  "prerequisites": [
+   "react"
+  ],
+  "related": [
+   "react",
+   "typescript"
+  ],
+  "objectives": [
+   "Build screens with core components",
+   "Navigate between screens",
+   "Use device APIs with Expo"
+  ],
+  "runtimes": [
+   "web"
+  ],
+  "exerciseKinds": [
+   "project"
+  ],
+  "resources": [
+   {
+    "title": "React Native docs",
+    "url": "https://reactnative.dev/docs/getting-started"
+   },
+   {
+    "title": "Expo docs",
+    "url": "https://docs.expo.dev/"
+   }
+  ],
+  "completionCriteria": [
+   "Ship a small app to a simulator"
+  ],
+  "outline": [
+   {
+    "title": "Basics",
+    "topics": [
+     "Core components",
+     "StyleSheet",
+     "Flexbox on mobile"
+    ]
+   },
+   {
+    "title": "Apps",
+    "topics": [
+     "Navigation",
+     "State",
+     "Storage"
+    ]
+   },
+   {
+    "title": "Native",
+    "topics": [
+     "Expo modules",
+     "Permissions",
+     "Builds"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "electron",
+  "name": "Electron",
+  "category": "app-development",
+  "symbol": "macwindow.on.rectangle",
+  "summary": "Build cross-platform desktop apps with web technologies, a Chromium renderer and a Node.js main process.",
+  "difficulty": "intermediate",
+  "estimatedHours": 20,
+  "prerequisites": [
+   "javascript",
+   "html",
+   "nodejs"
+  ],
+  "related": [
+   "nodejs"
+  ],
+  "objectives": [
+   "Understand main vs renderer processes",
+   "Communicate safely over IPC",
+   "Package an app"
+  ],
+  "runtimes": [
+   "node",
+   "web"
+  ],
+  "exerciseKinds": [
+   "project"
+  ],
+  "resources": [
+   {
+    "title": "Electron docs",
+    "url": "https://www.electronjs.org/docs/latest"
+   }
+  ],
+  "completionCriteria": [
+   "Build a notes app with secure IPC"
+  ],
+  "outline": [
+   {
+    "title": "Architecture",
+    "topics": [
+     "Processes",
+     "Preload scripts",
+     "Context isolation"
+    ]
+   },
+   {
+    "title": "Features",
+    "topics": [
+     "Menus",
+     "Dialogs",
+     "File system"
+    ]
+   },
+   {
+    "title": "Shipping",
+    "topics": [
+     "Packaging",
+     "Code signing",
+     "Auto-update"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sql",
+  "name": "SQL",
+  "category": "database",
+  "symbol": "tablecells",
+  "summary": "The language for querying and changing relational databases: tables, rows, joins, aggregation and constraints. Practice runs on a built-in SQLite engine.",
+  "difficulty": "beginner",
+  "estimatedHours": 25,
+  "prerequisites": [],
+  "related": [
+   "postgresql",
+   "mysql",
+   "python"
+  ],
+  "objectives": [
+   "Query data with SELECT, WHERE and ORDER BY",
+   "Aggregate with GROUP BY and HAVING",
+   "Combine tables with JOINs",
+   "Design tables with keys and constraints",
+   "Modify data safely"
+  ],
+  "runtimes": [
+   "sqlite"
+  ],
+  "exerciseKinds": [
+   "write",
+   "fix"
+  ],
+  "resources": [
+   {
+    "title": "SQLite SQL reference",
+    "url": "https://www.sqlite.org/lang.html"
+   },
+   {
+    "title": "PostgreSQL tutorial",
+    "url": "https://www.postgresql.org/docs/current/tutorial.html"
+   }
+  ],
+  "completionCriteria": [
+   "Complete SQL Foundations",
+   "Answer business questions about the shop dataset with joins and aggregates"
+  ],
+  "outline": [
+   {
+    "title": "Foundations (course available)",
+    "topics": [
+     "SELECT",
+     "Filtering",
+     "Sorting",
+     "Aggregates",
+     "GROUP BY",
+     "JOIN",
+     "Table design",
+     "INSERT/UPDATE/DELETE",
+     "Subqueries",
+     "Indexes"
+    ]
+   },
+   {
+    "title": "Intermediate (course available)",
+    "topics": ["CASE & NULL", "Window functions", "Recursive CTEs", "EXISTS & set operations", "Dates & text", "Views & upserts", "Constraints & triggers"]
+   }
+  ]
+ },
+ {
+  "id": "postgresql",
+  "name": "PostgreSQL",
+  "category": "database",
+  "symbol": "cylinder",
+  "summary": "A powerful open-source relational database with rich types (JSONB, arrays), extensions and strong standards compliance.",
+  "difficulty": "intermediate",
+  "estimatedHours": 25,
+  "prerequisites": [
+   "sql"
+  ],
+  "related": [
+   "sql",
+   "mysql",
+   "spring-boot"
+  ],
+  "objectives": [
+   "Use PostgreSQL-specific types and functions",
+   "Manage roles, schemas and migrations",
+   "Read EXPLAIN plans"
+  ],
+  "runtimes": [
+   "postgres"
+  ],
+  "exerciseKinds": [
+   "write"
+  ],
+  "resources": [
+   {
+    "title": "PostgreSQL documentation",
+    "url": "https://www.postgresql.org/docs/current/"
+   }
+  ],
+  "completionCriteria": [
+   "Design and index a schema for a real app"
+  ],
+  "outline": [
+   {
+    "title": "Setup",
+    "topics": [
+     "psql",
+     "Docker container",
+     "Roles"
+    ]
+   },
+   {
+    "title": "Features",
+    "topics": [
+     "JSONB",
+     "Arrays",
+     "CTEs",
+     "Window functions"
+    ]
+   },
+   {
+    "title": "Performance",
+    "topics": [
+     "Indexes",
+     "EXPLAIN ANALYZE",
+     "VACUUM"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mysql",
+  "name": "MySQL",
+  "category": "database",
+  "symbol": "cylinder.split.1x2",
+  "summary": "A widely deployed open-source relational database, common in web hosting and LAMP stacks.",
+  "difficulty": "intermediate",
+  "estimatedHours": 15,
+  "prerequisites": [
+   "sql"
+  ],
+  "related": [
+   "sql",
+   "postgresql",
+   "php"
+  ],
+  "objectives": [
+   "Know MySQL's dialect differences",
+   "Use InnoDB transactions and indexes",
+   "Administer users and backups"
+  ],
+  "runtimes": [
+   "mysql"
+  ],
+  "exerciseKinds": [
+   "write"
+  ],
+  "resources": [
+   {
+    "title": "MySQL Reference Manual",
+    "url": "https://dev.mysql.com/doc/refman/8.0/en/"
+   }
+  ],
+  "completionCriteria": [
+   "Port the SQL Foundations queries to MySQL"
+  ],
+  "outline": [
+   {
+    "title": "Setup",
+    "topics": [
+     "mysql client",
+     "Docker container",
+     "Users"
+    ]
+   },
+   {
+    "title": "Dialect",
+    "topics": [
+     "Types",
+     "AUTO_INCREMENT",
+     "LIMIT",
+     "Functions"
+    ]
+   },
+   {
+    "title": "Operations",
+    "topics": [
+     "InnoDB",
+     "Indexes",
+     "Backups"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "numpy",
+  "name": "NumPy",
+  "category": "data-ai",
+  "symbol": "square.grid.3x3",
+  "summary": "The foundation of scientific Python: fast n-dimensional arrays, vectorized math and broadcasting.",
+  "difficulty": "intermediate",
+  "estimatedHours": 15,
+  "prerequisites": [
+   "python"
+  ],
+  "related": [
+   "python",
+   "pytorch",
+   "machine-learning"
+  ],
+  "objectives": [
+   "Create and reshape arrays",
+   "Replace loops with vectorized operations",
+   "Use broadcasting and boolean indexing"
+  ],
+  "runtimes": [
+   "python-data"
+  ],
+  "exerciseKinds": [
+   "write"
+  ],
+  "resources": [
+   {
+    "title": "NumPy user guide",
+    "url": "https://numpy.org/doc/stable/user/"
+   }
+  ],
+  "completionCriteria": [
+   "Implement statistics on a dataset without Python loops"
+  ],
+  "outline": [
+   {
+    "title": "Arrays",
+    "topics": [
+     "Creation",
+     "dtype",
+     "Shape & reshape"
+    ]
+   },
+   {
+    "title": "Computation",
+    "topics": [
+     "Vectorization",
+     "Broadcasting",
+     "Aggregations"
+    ]
+   },
+   {
+    "title": "Indexing",
+    "topics": [
+     "Slicing",
+     "Boolean masks",
+     "Fancy indexing"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pytorch",
+  "name": "PyTorch",
+  "category": "data-ai",
+  "symbol": "flame",
+  "summary": "A deep-learning framework with tensors, automatic differentiation and GPU/Apple Silicon acceleration (MPS).",
+  "difficulty": "advanced",
+  "estimatedHours": 40,
+  "prerequisites": [
+   "numpy",
+   "machine-learning"
+  ],
+  "related": [
+   "deep-learning",
+   "numpy"
+  ],
+  "objectives": [
+   "Manipulate tensors and use autograd",
+   "Build models with nn.Module",
+   "Write a training loop with DataLoader"
+  ],
+  "runtimes": [
+   "python-torch"
+  ],
+  "exerciseKinds": [
+   "write"
+  ],
+  "resources": [
+   {
+    "title": "PyTorch tutorials",
+    "url": "https://pytorch.org/tutorials/"
+   }
+  ],
+  "completionCriteria": [
+   "Train an image classifier and evaluate it"
+  ],
+  "outline": [
+   {
+    "title": "Tensors",
+    "topics": [
+     "Operations",
+     "Devices (MPS)",
+     "Autograd"
+    ]
+   },
+   {
+    "title": "Models",
+    "topics": [
+     "nn.Module",
+     "Loss functions",
+     "Optimizers"
+    ]
+   },
+   {
+    "title": "Training",
+    "topics": [
+     "DataLoader",
+     "Training loop",
+     "Evaluation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "machine-learning",
+  "name": "Machine Learning",
+  "category": "data-ai",
+  "symbol": "chart.dots.scatter",
+  "summary": "Algorithms that learn patterns from data: regression, classification, model evaluation and avoiding overfitting.",
+  "difficulty": "advanced",
+  "estimatedHours": 50,
+  "prerequisites": [
+   "python",
+   "numpy"
+  ],
+  "related": [
+   "deep-learning",
+   "pytorch",
+   "numpy"
+  ],
+  "objectives": [
+   "Frame problems as supervised learning",
+   "Train and evaluate regression and classification models",
+   "Recognize and prevent overfitting"
+  ],
+  "runtimes": [
+   "python",
+   "python-data"
+  ],
+  "exerciseKinds": [
+   "write"
+  ],
+  "resources": [
+   {
+    "title": "scikit-learn user guide",
+    "url": "https://scikit-learn.org/stable/user_guide.html"
+   },
+   {
+    "title": "Google ML Crash Course",
+    "url": "https://developers.google.com/machine-learning/crash-course"
+   }
+  ],
+  "completionCriteria": [
+   "Build, evaluate and explain a classification model"
+  ],
+  "outline": [
+   {
+    "title": "Foundations",
+    "topics": [
+     "Features & labels",
+     "Train/test split",
+     "Loss"
+    ]
+   },
+   {
+    "title": "Models",
+    "topics": [
+     "Linear regression",
+     "Logistic regression",
+     "Trees"
+    ]
+   },
+   {
+    "title": "Evaluation",
+    "topics": [
+     "Metrics",
+     "Cross-validation",
+     "Overfitting"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "deep-learning",
+  "name": "Deep Learning",
+  "category": "data-ai",
+  "symbol": "brain",
+  "summary": "Neural networks with many layers: backpropagation, CNNs for images, sequence models and transformers.",
+  "difficulty": "expert",
+  "estimatedHours": 60,
+  "prerequisites": [
+   "machine-learning",
+   "pytorch"
+  ],
+  "related": [
+   "pytorch",
+   "genai-llm"
+  ],
+  "objectives": [
+   "Explain backpropagation",
+   "Train CNNs and sequence models",
+   "Understand attention and transformers"
+  ],
+  "runtimes": [
+   "python",
+   "python-torch"
+  ],
+  "exerciseKinds": [
+   "write"
+  ],
+  "resources": [
+   {
+    "title": "Dive into Deep Learning",
+    "url": "https://d2l.ai/"
+   }
+  ],
+  "completionCriteria": [
+   "Implement and train a small neural network from scratch"
+  ],
+  "outline": [
+   {
+    "title": "Neural networks",
+    "topics": [
+     "Perceptrons",
+     "Activation functions",
+     "Backpropagation"
+    ]
+   },
+   {
+    "title": "Architectures",
+    "topics": [
+     "CNNs",
+     "RNNs",
+     "Transformers"
+    ]
+   },
+   {
+    "title": "Practice",
+    "topics": [
+     "Regularization",
+     "Transfer learning",
+     "Evaluation"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "genai-llm",
+  "name": "Generative AI / LLM",
+  "category": "data-ai",
+  "symbol": "text.bubble",
+  "summary": "How large language models work and how to build with them: tokens, embeddings, prompting, retrieval and evaluation. A subject to study, not an assistant in this app.",
+  "difficulty": "advanced",
+  "estimatedHours": 25,
+  "prerequisites": [
+   "python",
+   "rest-api"
+  ],
+  "related": [
+   "deep-learning",
+   "machine-learning"
+  ],
+  "objectives": [
+   "Explain tokens, context windows and sampling",
+   "Call an LLM API and handle errors and costs",
+   "Build retrieval-augmented generation",
+   "Evaluate outputs systematically"
+  ],
+  "runtimes": [
+   "python"
+  ],
+  "exerciseKinds": [
+   "write"
+  ],
+  "resources": [
+   {
+    "title": "Attention Is All You Need",
+    "url": "https://arxiv.org/abs/1706.03762"
+   },
+   {
+    "title": "Anthropic API documentation",
+    "url": "https://docs.anthropic.com/"
+   }
+  ],
+  "completionCriteria": [
+   "Build and evaluate a small RAG pipeline"
+  ],
+  "outline": [
+   {
+    "title": "How LLMs work",
+    "topics": [
+     "Tokens",
+     "Transformers recap",
+     "Sampling"
+    ]
+   },
+   {
+    "title": "Building",
+    "topics": [
+     "APIs",
+     "Prompt design",
+     "Structured output",
+     "Tool use"
+    ]
+   },
+   {
+    "title": "Retrieval",
+    "topics": [
+     "Embeddings",
+     "Vector search",
+     "RAG"
+    ]
+   },
+   {
+    "title": "Quality",
+    "topics": [
+     "Evaluation",
+     "Safety",
+     "Cost & latency"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "git",
+  "name": "Git",
+  "category": "tooling",
+  "symbol": "arrow.triangle.branch",
+  "summary": "Distributed version control: record history, work on branches, merge changes and collaborate without losing work. Practice in the built-in Git Lab simulator.",
+  "difficulty": "beginner",
+  "estimatedHours": 12,
+  "prerequisites": [],
+  "related": [
+   "github",
+   "bash"
+  ],
+  "objectives": [
+   "Explain working directory, staging area and commits",
+   "Commit, inspect and undo changes safely",
+   "Branch and merge, including conflicts",
+   "Collaborate through remotes"
+  ],
+  "runtimes": [
+   "bash"
+  ],
+  "exerciseKinds": [
+   "predict",
+   "choice"
+  ],
+  "resources": [
+   {
+    "title": "Pro Git (free book)",
+    "url": "https://git-scm.com/book/en/v2"
+   },
+   {
+    "title": "Git reference",
+    "url": "https://git-scm.com/docs"
+   }
+  ],
+  "completionCriteria": [
+   "Complete Git Foundations and every Git Lab mission",
+   "Resolve a merge conflict without help"
+  ],
+  "outline": [
+   {
+    "title": "Foundations (course available)",
+    "topics": [
+     "Snapshots",
+     "Three areas",
+     "Committing",
+     "History",
+     "Undoing",
+     "Branches",
+     "Merging & conflicts",
+     "Remotes"
+    ]
+   },
+   {
+    "title": "Advanced Git",
+    "topics": [
+     "Rebase",
+     "Interactive rebase",
+     "Stash",
+     "Bisect",
+     "Reflog"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "github",
+  "name": "GitHub",
+  "category": "tooling",
+  "symbol": "person.2",
+  "summary": "Hosting for Git repositories plus pull requests, code review, issues and GitHub Actions automation.",
+  "difficulty": "beginner",
+  "estimatedHours": 8,
+  "prerequisites": [
+   "git"
+  ],
+  "related": [
+   "git"
+  ],
+  "objectives": [
+   "Push and pull with a remote",
+   "Open and review pull requests",
+   "Automate tests with GitHub Actions"
+  ],
+  "runtimes": [
+   "bash",
+   "config"
+  ],
+  "exerciseKinds": [
+   "choice"
+  ],
+  "resources": [
+   {
+    "title": "GitHub Docs",
+    "url": "https://docs.github.com/"
+   }
+  ],
+  "completionCriteria": [
+   "Contribute a pull request with CI passing"
+  ],
+  "outline": [
+   {
+    "title": "Remotes",
+    "topics": [
+     "clone/push/pull",
+     "SSH keys",
+     "Forks"
+    ]
+   },
+   {
+    "title": "Collaboration",
+    "topics": [
+     "Pull requests",
+     "Reviews",
+     "Issues"
+    ]
+   },
+   {
+    "title": "Automation",
+    "topics": [
+     "Actions",
+     "Workflows",
+     "Secrets"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "docker",
+  "name": "Docker",
+  "category": "tooling",
+  "symbol": "shippingbox",
+  "summary": "Package applications with their dependencies into containers that run the same everywhere.",
+  "difficulty": "intermediate",
+  "estimatedHours": 15,
+  "prerequisites": [
+   "linux",
+   "bash"
+  ],
+  "related": [
+   "kubernetes",
+   "linux"
+  ],
+  "objectives": [
+   "Run and inspect containers",
+   "Write Dockerfiles with layer caching in mind",
+   "Compose multi-service apps"
+  ],
+  "runtimes": [
+   "config",
+   "bash"
+  ],
+  "exerciseKinds": [
+   "choice",
+   "write"
+  ],
+  "resources": [
+   {
+    "title": "Docker docs",
+    "url": "https://docs.docker.com/get-started/"
+   }
+  ],
+  "completionCriteria": [
+   "Containerize a web app with its database using Compose"
+  ],
+  "outline": [
+   {
+    "title": "Containers",
+    "topics": [
+     "Images vs containers",
+     "docker run",
+     "Ports & volumes"
+    ]
+   },
+   {
+    "title": "Images",
+    "topics": [
+     "Dockerfile",
+     "Layers",
+     "Multi-stage builds"
+    ]
+   },
+   {
+    "title": "Compose",
+    "topics": [
+     "Services",
+     "Networks",
+     "Environment"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "linux",
+  "name": "Linux",
+  "category": "tooling",
+  "symbol": "terminal.fill",
+  "summary": "The operating system behind most servers and containers: processes, permissions, packages and services.",
+  "difficulty": "beginner",
+  "estimatedHours": 20,
+  "prerequisites": [
+   "bash"
+  ],
+  "related": [
+   "bash",
+   "docker"
+  ],
+  "objectives": [
+   "Navigate the filesystem hierarchy",
+   "Manage permissions and users",
+   "Inspect processes and logs",
+   "Install packages and run services"
+  ],
+  "runtimes": [
+   "bash"
+  ],
+  "exerciseKinds": [
+   "write"
+  ],
+  "resources": [
+   {
+    "title": "The Linux Command Line (free book)",
+    "url": "https://linuxcommand.org/tlcl.php"
+   }
+  ],
+  "completionCriteria": [
+   "Administer a small server over SSH"
+  ],
+  "outline": [
+   {
+    "title": "Filesystem",
+    "topics": [
+     "Hierarchy",
+     "Permissions",
+     "Links"
+    ]
+   },
+   {
+    "title": "Processes",
+    "topics": [
+     "ps/top",
+     "Signals",
+     "systemd"
+    ]
+   },
+   {
+    "title": "Administration",
+    "topics": [
+     "Packages",
+     "Users",
+     "SSH",
+     "Logs"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "websockets",
+  "name": "WebSockets",
+  "category": "tooling",
+  "symbol": "arrow.left.arrow.right",
+  "summary": "Full-duplex, persistent connections between browser and server for real-time features like chat and live updates.",
+  "difficulty": "intermediate",
+  "estimatedHours": 8,
+  "prerequisites": [
+   "javascript",
+   "nodejs"
+  ],
+  "related": [
+   "rest-api",
+   "nodejs"
+  ],
+  "objectives": [
+   "Explain the upgrade handshake",
+   "Build a chat server and client",
+   "Handle reconnection and backpressure"
+  ],
+  "runtimes": [
+   "web",
+   "node"
+  ],
+  "exerciseKinds": [
+   "write"
+  ],
+  "resources": [
+   {
+    "title": "MDN — WebSockets API",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API"
+   }
+  ],
+  "completionCriteria": [
+   "Build a real-time chat"
+  ],
+  "outline": [
+   {
+    "title": "Protocol",
+    "topics": [
+     "HTTP upgrade",
+     "Frames",
+     "vs polling & SSE"
+    ]
+   },
+   {
+    "title": "Building",
+    "topics": [
+     "Server",
+     "Browser client",
+     "Broadcasting"
+    ]
+   },
+   {
+    "title": "Reliability",
+    "topics": [
+     "Reconnection",
+     "Heartbeats",
+     "Scaling"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "graphql",
+  "name": "GraphQL",
+  "category": "tooling",
+  "symbol": "point.3.connected.trianglepath.dotted",
+  "summary": "A query language for APIs where clients ask for exactly the data they need, described by a typed schema.",
+  "difficulty": "intermediate",
+  "estimatedHours": 10,
+  "prerequisites": [
+   "rest-api",
+   "javascript"
+  ],
+  "related": [
+   "rest-api"
+  ],
+  "objectives": [
+   "Write queries and mutations",
+   "Design a schema with types and resolvers",
+   "Avoid N+1 queries"
+  ],
+  "runtimes": [
+   "web",
+   "node"
+  ],
+  "exerciseKinds": [
+   "write"
+  ],
+  "resources": [
+   {
+    "title": "graphql.org — Learn",
+    "url": "https://graphql.org/learn/"
+   }
+  ],
+  "completionCriteria": [
+   "Build a GraphQL server for a small domain"
+  ],
+  "outline": [
+   {
+    "title": "Queries",
+    "topics": [
+     "Fields",
+     "Arguments",
+     "Fragments"
+    ]
+   },
+   {
+    "title": "Schemas",
+    "topics": [
+     "Types",
+     "Resolvers",
+     "Mutations"
+    ]
+   },
+   {
+    "title": "Production",
+    "topics": [
+     "DataLoader",
+     "Pagination",
+     "Security"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rest-api",
+  "name": "REST API",
+  "category": "tooling",
+  "symbol": "network",
+  "summary": "Designing and consuming HTTP APIs: resources, methods, status codes, JSON, authentication and versioning.",
+  "difficulty": "beginner",
+  "estimatedHours": 10,
+  "prerequisites": [
+   "fundamentals"
+  ],
+  "related": [
+   "nodejs",
+   "graphql",
+   "websockets"
+  ],
+  "objectives": [
+   "Choose correct methods and status codes",
+   "Design resource URLs",
+   "Consume APIs and handle errors",
+   "Secure APIs with tokens"
+  ],
+  "runtimes": [
+   "node",
+   "python"
+  ],
+  "exerciseKinds": [
+   "choice"
+  ],
+  "resources": [
+   {
+    "title": "MDN — HTTP",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP"
+   }
+  ],
+  "completionCriteria": [
+   "Design and document an API for a to-do app"
+  ],
+  "outline": [
+   {
+    "title": "HTTP",
+    "topics": [
+     "Requests & responses",
+     "Methods",
+     "Status codes",
+     "Headers"
+    ]
+   },
+   {
+    "title": "Design",
+    "topics": [
+     "Resources",
+     "Pagination",
+     "Errors",
+     "Versioning"
+    ]
+   },
+   {
+    "title": "Security",
+    "topics": [
+     "Auth tokens",
+     "CORS",
+     "Rate limiting"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kubernetes",
+  "name": "Kubernetes",
+  "category": "tooling",
+  "symbol": "circle.hexagongrid",
+  "summary": "An orchestrator that runs containers across machines with self-healing, scaling and declarative configuration.",
+  "difficulty": "expert",
+  "estimatedHours": 35,
+  "prerequisites": [
+   "docker",
+   "linux"
+  ],
+  "related": [
+   "docker"
+  ],
+  "objectives": [
+   "Describe pods, deployments and services",
+   "Write manifests and apply them",
+   "Configure apps with ConfigMaps and Secrets"
+  ],
+  "runtimes": [
+   "config"
+  ],
+  "exerciseKinds": [
+   "choice"
+  ],
+  "resources": [
+   {
+    "title": "Kubernetes documentation",
+    "url": "https://kubernetes.io/docs/home/"
+   }
+  ],
+  "completionCriteria": [
+   "Deploy a multi-service app to a local cluster"
+  ],
+  "outline": [
+   {
+    "title": "Concepts",
+    "topics": [
+     "Cluster",
+     "Pods",
+     "Deployments",
+     "Services"
+    ]
+   },
+   {
+    "title": "Configuration",
+    "topics": [
+     "Manifests",
+     "ConfigMaps",
+     "Secrets"
+    ]
+   },
+   {
+    "title": "Operations",
+    "topics": [
+     "Scaling",
+     "Rollouts",
+     "Observability"
+    ]
+   }
+  ]
+ }
+]

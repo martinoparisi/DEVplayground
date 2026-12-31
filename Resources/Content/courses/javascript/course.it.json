@@ -1,0 +1,38 @@
+{
+  "title": "JavaScript Essentials",
+  "summary": "JavaScript moderno dalle fondamenta: valori e tipi, funzioni e closure, array e oggetti, codice asincrono con promise e async/await, e aggiornamento delle pagine web tramite il DOM.",
+  "modules": {
+    "js-m1": {"title": "Il linguaggio", "summary": "Valori, tipi e funzioni."},
+    "js-m2": {"title": "Dati", "summary": "Array, oggetti e classi."},
+    "js-m3": {"title": "JavaScript asincrono e il browser", "summary": "Aspettare senza bloccare, e rendere interattive le pagine."}
+  },
+  "lessons": {
+    "js-intro": {"title": "Eseguire JavaScript", "objectives": ["Eseguire JavaScript con Node.js e nel browser", "Stampare con `console.log`", "Scrivere istruzioni e commenti"]},
+    "js-values": {"title": "Variabili, tipi e uguaglianza", "objectives": ["Scegliere tra `const` e `let`", "Nominare i tipi primitivi di JavaScript", "Spiegare perché `===` è preferibile a `==`", "Costruire stringhe con i template literal"]},
+    "js-functions": {"title": "Funzioni", "objectives": ["Scrivere dichiarazioni di funzione e arrow function", "Usare i parametri predefiniti", "Passare funzioni come valori"]},
+    "js-scope": {"title": "Ambito e closure", "objectives": ["Spiegare l'ambito di blocco", "Descrivere cosa cattura una closure", "Usare le closure per mantenere uno stato privato"]},
+    "js-arrays": {"title": "Gli array e i loro metodi", "objectives": ["Trasformare array con `map`, `filter` e `reduce`", "Cercare con `find` e `includes`", "Usare spread e destrutturazione"]},
+    "js-objects": {"title": "Oggetti, JSON e classi", "objectives": ["Creare e aggiornare oggetti letterali", "Convertire oggetti da e verso JSON", "Definire una classe con costruttore e metodi"]},
+    "js-async": {"title": "Promise e async/await", "objectives": ["Descrivere a grandi linee l'event loop", "Creare e consumare promise", "Scrivere funzioni async con `await` e `try`/`catch`"]},
+    "js-dom": {"title": "Il DOM e gli eventi", "objectives": ["Selezionare elementi con `querySelector`", "Cambiare testo, attributi e classi", "Reagire agli eventi dell'utente con `addEventListener`"]}
+  },
+  "skills": {
+    "js-basics": "Sintassi e tipi",
+    "js-functions": "Funzioni",
+    "js-scope": "Ambito e closure",
+    "js-arrays": "Array",
+    "js-objects": "Oggetti e classi",
+    "js-async": "Codice asincrono",
+    "js-dom": "DOM ed eventi"
+  },
+  "flashcards": {
+    "js-fc-const": {"front": "`const` contro `let`?", "back": "`const` non si può **riassegnare** (ma l'oggetto che contiene può ancora cambiare); `let` sì. Parti da `const`."},
+    "js-fc-eq": {"front": "Perché usare `===` invece di `==`?", "back": "`==` converte i tipi prima di confrontare (`\"0\" == 0` è vero). `===` confronta valore **e** tipo."},
+    "js-fc-arrow": {"front": "Arrow function che raddoppia un numero?", "back": "`const double = n => n * 2;`"},
+    "js-fc-closure": {"front": "Che cos'è una closure?", "back": "Una funzione insieme alle variabili dell'ambito in cui è stata **creata**, a cui continua ad accedere anche dopo che quell'ambito è terminato."},
+    "js-fc-map": {"front": "`map` contro `filter` contro `reduce`?", "back": "`map` trasforma ogni elemento (stessa lunghezza), `filter` tiene alcuni elementi, `reduce` combina tutti gli elementi in un solo valore."},
+    "js-fc-json": {"front": "Oggetto → testo JSON → oggetto?", "back": "`JSON.stringify(obj)` e `JSON.parse(text)`."},
+    "js-fc-await": {"front": "Che cosa fa `await`?", "back": "Mette in pausa la **funzione async** finché la promise non si risolve, senza bloccare il resto del programma; restituisce il valore risolto oppure solleva il rifiuto."},
+    "js-fc-listener": {"front": "Eseguire codice quando si clicca un pulsante?", "back": "`button.addEventListener(\"click\", () => { ... })`"}
+  }
+}

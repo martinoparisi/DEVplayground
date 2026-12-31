@@ -1,0 +1,31 @@
+{
+  "id": "pytorch-essentials", "technology": "pytorch", "title": "PyTorch Essentials", "level": "advanced", "status": "complete",
+  "summary": "The PyTorch toolkit: tensors and devices, automatic differentiation, building models with nn.Module and optimizers, and feeding data with Dataset/DataLoader — run on the CPU with the optional PyTorch package (Settings › Runtimes).",
+  "skills": [
+    {"id": "pt-tensors", "name": "Tensors"},
+    {"id": "pt-autograd", "name": "Autograd"},
+    {"id": "pt-modules", "name": "nn.Module and optimizers"},
+    {"id": "pt-data", "name": "Datasets, loaders and saving"}
+  ],
+  "modules": [
+    {"id": "pt-m1", "title": "Foundations", "summary": "Tensors and gradients.",
+     "lessons": [
+       {"id": "pt-tensors", "title": "Tensors", "file": "lessons/01-tensors.md", "minutes": 20, "skills": ["pt-tensors"],
+        "objectives": ["Create tensors and read shape/dtype/device", "Index, reshape and combine tensors", "Convert between NumPy and PyTorch"]},
+       {"id": "pt-autograd", "title": "Automatic differentiation", "file": "lessons/02-autograd.md", "minutes": 25, "skills": ["pt-autograd"],
+        "objectives": ["Track gradients with requires_grad", "Call backward and read .grad", "Use no_grad for inference"]}
+     ]},
+    {"id": "pt-m2", "title": "Training", "summary": "Models, optimizers and data pipelines.",
+     "lessons": [
+       {"id": "pt-modules", "title": "nn.Module, losses and optimizers", "file": "lessons/03-modules.md", "minutes": 30, "skills": ["pt-modules"],
+        "objectives": ["Define a model with nn.Module", "Write the standard training loop", "Choose a loss and an optimizer"]},
+       {"id": "pt-data", "title": "Datasets, DataLoaders and checkpoints", "file": "lessons/04-data.md", "minutes": 25, "skills": ["pt-data"],
+        "objectives": ["Implement a Dataset", "Batch and shuffle with DataLoader", "Save and load state_dict"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "pt-fc-view", "lesson": "pt-tensors", "front": "`x.view(-1)` vs `x.reshape(-1)`?", "back": "Both flatten; view requires contiguous memory and always shares it, reshape copies if needed."},
+    {"id": "pt-fc-zero", "lesson": "pt-modules", "front": "Why call `optimizer.zero_grad()` each step?", "back": "Gradients accumulate in .grad; without zeroing, each step would add to the previous gradients."},
+    {"id": "pt-fc-eval", "lesson": "pt-autograd", "front": "How do you run inference without building a graph?", "back": "Inside `with torch.no_grad():` (and call `model.eval()` for dropout/batch-norm)."}
+  ]
+}

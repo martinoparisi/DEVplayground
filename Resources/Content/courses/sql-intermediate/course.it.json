@@ -1,0 +1,39 @@
+{
+  "title": "SQL Intermediate",
+  "summary": "SQL analitico su domande reali: CASE e gestione dei NULL, funzioni finestra per classifiche e totali progressivi, CTE ricorsive, EXISTS e operazioni sugli insiemi, date e testo, poi viste, upsert, RETURNING, trigger e vincoli che mantengono corretti i dati.",
+  "modules": {
+    "sql2-m1": {"title": "Query analitiche", "summary": "Rispondere a domande di business con una sola query."},
+    "sql2-m2": {"title": "Strutturare query complesse", "summary": "Generare dati, verificare l'esistenza e combinare insiemi di risultati."},
+    "sql2-m3": {"title": "Modificare i dati in sicurezza", "summary": "Query riutilizzabili e dati che restano corretti."}
+  },
+  "lessons": {
+    "sql2-case": {"title": "CASE, NULL e aggregazione condizionale", "objectives": ["Classificare le righe con CASE", "Gestire i valori mancanti con COALESCE e NULLIF", "Contare e sommare per condizione in un unico GROUP BY"]},
+    "sql2-ranking": {"title": "Funzioni finestra: classifiche", "objectives": ["Calcolare valori su una finestra senza comprimere le righe", "Classificare le righe con ROW_NUMBER, RANK e DENSE_RANK", "Far ripartire la numerazione per gruppo con PARTITION BY"]},
+    "sql2-running": {"title": "Totali progressivi, LAG e LEAD", "objectives": ["Accumulare valori con SUM() OVER (ORDER BY …)", "Confrontare una riga con la precedente usando LAG", "Controllare la finestra con i frame"]},
+    "sql2-recursive": {"title": "CTE ricorsive", "objectives": ["Concatenare più CTE per costruire una query passo dopo passo", "Generare sequenze con WITH RECURSIVE", "Riempire i buchi nei report con un calendario generato"]},
+    "sql2-exists": {"title": "EXISTS, anti-join e operazioni sugli insiemi", "objectives": ["Filtrare con EXISTS e NOT EXISTS correlati", "Trovare le corrispondenze mancanti con un anti-join", "Combinare risultati con UNION, INTERSECT ed EXCEPT"]},
+    "sql2-dates": {"title": "Date e testo", "objectives": ["Formattare e calcolare date con strftime e date()", "Raggruppare per mese e misurare intervalli", "Pulire e cercare testo con le funzioni sulle stringhe"]},
+    "sql2-upsert": {"title": "Viste, upsert e RETURNING", "objectives": ["Salvare una query come vista", "Inserire o aggiornare in una sola istruzione con ON CONFLICT", "Rileggere le righe modificate con RETURNING"]},
+    "sql2-integrity": {"title": "Vincoli e trigger", "objectives": ["Far rispettare le regole con CHECK, UNIQUE e chiavi esterne", "Propagare le cancellazioni in modo consapevole", "Tenere un registro di audit con un trigger"]}
+  },
+  "skills": {
+    "sql2-case": "CASE e gestione dei NULL",
+    "sql2-windows": "Funzioni finestra",
+    "sql2-cte": "CTE ricorsive",
+    "sql2-exists": "EXISTS e operazioni sugli insiemi",
+    "sql2-functions": "Date e testo",
+    "sql2-modify": "Viste, upsert e RETURNING",
+    "sql2-integrity": "Vincoli e trigger"
+  },
+  "flashcards": {
+    "sql2-fc-null": {"front": "Perché `WHERE city = NULL` non restituisce righe?", "back": "Qualsiasi confronto con NULL è **sconosciuto**, mai vero. Usa `city IS NULL` (o `IS NOT NULL`)."},
+    "sql2-fc-condagg": {"front": "Come conti solo gli ordini consegnati dentro un GROUP BY?", "back": "Aggregazione condizionale: `SUM(CASE WHEN status = 'delivered' THEN 1 ELSE 0 END)` (o `COUNT(*) FILTER (WHERE …)`)."},
+    "sql2-fc-window": {"front": "GROUP BY contro funzione finestra?", "back": "GROUP BY comprime le righe in una per gruppo; una funzione finestra calcola su righe collegate ma **mantiene ogni riga**."},
+    "sql2-fc-rank": {"front": "ROW_NUMBER, RANK e DENSE_RANK con le parità?", "back": "ROW_NUMBER: 1,2,3 (parità risolte arbitrariamente). RANK: 1,1,3 (salti). DENSE_RANK: 1,1,2 (nessun salto)."},
+    "sql2-fc-lag": {"front": "Che cosa restituisce `LAG(revenue) OVER (ORDER BY month)`?", "back": "L'incasso della riga precedente in ordine di mese — NULL per la prima riga."},
+    "sql2-fc-recursive": {"front": "Quali sono le due parti di una CTE ricorsiva?", "back": "Una query **ancora** (le righe di partenza) `UNION ALL` una query **ricorsiva** che fa riferimento alla CTE stessa, con una condizione che prima o poi la ferma."},
+    "sql2-fc-antijoin": {"front": "Perché preferire NOT EXISTS a NOT IN con una subquery?", "back": "Se la subquery restituisce un NULL, `NOT IN` dà sconosciuto per ogni riga e non restituisce nulla. `NOT EXISTS` non risente dei NULL."},
+    "sql2-fc-upsert": {"front": "Che cosa significa `excluded.stock` in `ON CONFLICT … DO UPDATE`?", "back": "Il valore della riga che hai **provato** a inserire; il nome della colonna da solo si riferisce alla riga esistente."},
+    "sql2-fc-trigger": {"front": "In un trigger `AFTER UPDATE`, che cosa sono `OLD` e `NEW`?", "back": "La riga prima e dopo l'aggiornamento. I trigger di INSERT hanno solo NEW, quelli di DELETE solo OLD."}
+  }
+}

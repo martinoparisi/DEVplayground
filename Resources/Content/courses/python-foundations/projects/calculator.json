@@ -1,0 +1,12 @@
+{
+  "id": "py-proj-calculator",
+  "title": "Command-line calculator",
+  "technology": "python",
+  "level": "beginner",
+  "summary": "Build a calculator that reads expressions like “3 * 4”, handles bad input gracefully and keeps running until you type quit.",
+  "objectives": ["Parse structured text input", "Turn every failure mode into a clear message", "Structure a program with functions and a main loop"],
+  "requirements": ["Supports `+`, `-`, `*` and `/` on integers and decimals", "Prints whole results without decimals and others rounded to 2 decimals", "Never crashes on invalid input", "Ends on `quit` with a summary"],
+  "milestones": ["py-proj-calc-1", "py-proj-calc-2", "py-proj-calc-3"],
+  "review": ["Each function does one job (parse, compute, format)", "No bare `except:` — only specific exceptions are caught", "Names explain intent (`operator`, `left`, `right`)", "The main loop is short and readable"],
+  "skills": ["py-functions", "py-errors", "py-loops"]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "PostgreSQL Essentials",
+  "summary": "PostgreSQL oltre il SQL di base: il suo sistema di tipi, CTE e funzioni finestra, JSONB e array, indici, transazioni e upsert — eseguito su un vero server PostgreSQL 16 in Docker (facoltativo; attivalo in Impostazioni › Runtime).",
+  "modules": {
+    "pg-m1": {"title": "Modellare e interrogare", "summary": "Tipi, CTE e funzioni finestra."},
+    "pg-m2": {"title": "I superpoteri di PostgreSQL", "summary": "Dati semi-strutturati, prestazioni e sicurezza."}
+  },
+  "lessons": {
+    "pg-types": {"title": "Tipi, colonne identity e vincoli", "objectives": ["Scegliere i tipi di PostgreSQL (numeric, text, timestamptz, boolean)", "Generare le chiavi con le colonne identity", "Proteggere i dati con i vincoli"]},
+    "pg-analytics": {"title": "CTE e funzioni finestra", "objectives": ["Strutturare le query con WITH", "Classificare e numerare le righe con le funzioni finestra", "Calcolare totali progressivi"]},
+    "pg-json": {"title": "JSONB e array", "objectives": ["Memorizzare e interrogare JSONB", "Usare colonne array e ANY", "Capire quando invece normalizzare"]},
+    "pg-performance": {"title": "Indici, transazioni e upsert", "objectives": ["Leggere l'output di EXPLAIN", "Scegliere indici B-tree e GIN", "Scrivere upsert con ON CONFLICT dentro le transazioni"]}
+  },
+  "skills": {
+    "pg-types": "Tipi e vincoli",
+    "pg-analytics": "CTE e funzioni finestra",
+    "pg-json": "JSONB e array",
+    "pg-performance": "Indici, transazioni e upsert"
+  },
+  "flashcards": {
+    "pg-fc-identity": {"front": "La chiave primaria auto-incrementale moderna in PostgreSQL?", "back": "`id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY`"},
+    "pg-fc-window": {"front": "Classificare i prodotti per prezzo dentro ogni categoria?", "back": "`RANK() OVER (PARTITION BY category ORDER BY price DESC)`"},
+    "pg-fc-jsonb": {"front": "`->` contro `->>` su JSONB?", "back": "`->` restituisce JSONB, `->>` restituisce testo."},
+    "pg-fc-upsert": {"front": "Inserire o aggiornare su una chiave unica?", "back": "`INSERT … ON CONFLICT (key) DO UPDATE SET col = EXCLUDED.col`"}
+  }
+}

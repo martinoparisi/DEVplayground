@@ -1,0 +1,7 @@
+{
+  "title": "Report di vendita con SQL",
+  "summary": "Rispondi alle domande che fa davvero il titolare di un negozio — chi sono i clienti migliori, come va l'incasso mese per mese, quali clienti hanno bisogno di attenzione — con un SQL sempre più ricco sul dataset del negozio.",
+  "objectives": ["Unire e aggregare dati da quattro tabelle", "Usare CTE e funzioni finestra per le tendenze", "Segmentare i clienti con CASE"],
+  "requirements": ["Gli ordini annullati non contano mai come incasso", "Gli importi vengono arrotondati a 2 decimali solo nell'output finale", "Ogni query è leggibile: CTE con nomi significativi, colonne con alias"],
+  "review": ["Ogni CTE ha un solo scopo chiaro", "Nessuna logica di incasso duplicata", "L'ordinamento è esplicito e deterministico"]
+}

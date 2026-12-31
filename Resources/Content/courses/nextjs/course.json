@@ -1,0 +1,31 @@
+{
+  "id": "nextjs-essentials", "technology": "nextjs", "title": "Next.js Essentials", "level": "intermediate", "status": "complete",
+  "summary": "The App Router mental model: file-based routing and layouts, Server and Client Components, data fetching and caching, Route Handlers and middleware. Exercises run the real building blocks — React components in the preview and Web-standard Request/Response handlers in Node; creating a full Next.js project needs npm in your own terminal (lesson 4 shows how).",
+  "skills": [
+    {"id": "next-routing", "name": "File-based routing and layouts"},
+    {"id": "next-components", "name": "Server and Client Components"},
+    {"id": "next-data", "name": "Data fetching and Route Handlers"},
+    {"id": "next-deploy", "name": "Middleware, building and deploying"}
+  ],
+  "modules": [
+    {"id": "next-m1", "title": "The App Router", "summary": "Routes, layouts and component types.",
+     "lessons": [
+       {"id": "next-routing", "title": "Routing with the file system", "file": "lessons/01-routing.md", "minutes": 25, "skills": ["next-routing"],
+        "objectives": ["Map folders to URLs", "Use dynamic segments and layouts", "Navigate with Link"]},
+       {"id": "next-components", "title": "Server and Client Components", "file": "lessons/02-components.md", "minutes": 25, "skills": ["next-components"],
+        "objectives": ["Decide what runs on the server and what in the browser", "Mark interactive components with 'use client'", "Pass data from server to client components"]}
+     ]},
+    {"id": "next-m2", "title": "Data and production", "summary": "Fetching, APIs, middleware and deployment.",
+     "lessons": [
+       {"id": "next-data", "title": "Data fetching and Route Handlers", "file": "lessons/03-data.md", "minutes": 30, "skills": ["next-data"],
+        "objectives": ["Fetch data in async Server Components", "Control caching and revalidation", "Write GET/POST Route Handlers"]},
+       {"id": "next-deploy", "title": "Middleware, building and deploying", "file": "lessons/04-deploy.md", "minutes": 25, "skills": ["next-deploy"],
+        "objectives": ["Redirect and rewrite with middleware", "Understand static vs dynamic rendering", "Create, build and deploy a project"]}
+     ]}
+  ],
+  "flashcards": [
+    {"id": "next-fc-route", "lesson": "next-routing", "front": "Which file makes `/blog/hello` render?", "back": "`app/blog/[slug]/page.tsx` (with params.slug = \"hello\") or `app/blog/hello/page.tsx`."},
+    {"id": "next-fc-client", "lesson": "next-components", "front": "When do you need 'use client'?", "back": "When a component uses state, effects, event handlers or browser APIs. Everything else can stay a Server Component."},
+    {"id": "next-fc-handler", "lesson": "next-data", "front": "Route Handler for GET /api/hello?", "back": "`app/api/hello/route.ts` exporting `export async function GET(request) { return Response.json({...}) }`"}
+  ]
+}
